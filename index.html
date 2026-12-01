@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="th" data-theme="wine"><head><meta charset="utf-8"><script>try{var _t=localStorage.getItem("pkTheme");if(_t)document.documentElement.setAttribute("data-theme",_t)}catch(e){}</script><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="th" data-theme="wine" class="reno"><head><meta charset="utf-8"><script>try{var _t=localStorage.getItem("pkTheme");if(_t)document.documentElement.setAttribute("data-theme",_t)}catch(e){}</script><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>PK Failure Monitor สายสีชมพู</title>
 <script>/*!
@@ -2042,7 +2042,37 @@ body.present #railBtn,body.present #railBack{display:none}
 #tsG .txplay{display:inline-flex;gap:7px;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;border:1px solid var(--g300);background:#fff;color:var(--g700);box-shadow:none}
 #tsG .txplay.on{background:linear-gradient(160deg,var(--g500),var(--g800));color:#fff;border-color:transparent;box-shadow:0 0 18px rgba(194,102,116,.55)}
 </style>
-</head><body>
+<style id="v8reno">
+/* ===== V8x รีโนเวต: ทั้งเว็บใช้ภาษาภาพเดียวกัน (มดเลือกข้อ 2 ถึง 5 วันที่ 1 ธ.ค. 69 เมนูซ้ายคงแบบทองนูน) ===== */
+/* 1) ตัวอักษร 5 ขนาด: หัวหมวด 22 / หัวการ์ด 17 / เนื้อหา 14 / คำอธิบาย 13 / ป้ายเล็ก 12 ตัวเลขเด่น 30 */
+html.reno body{font-size:14px}
+html.reno .sechead .st{font-size:22px!important;letter-spacing:-.3px}
+html.reno .sechead .num{font-size:12px!important;height:28px!important;min-width:36px!important;border-radius:9px!important;box-shadow:none!important}
+html.reno .sechead .sr{height:1px!important;background:var(--line-strong)!important}
+html.reno .chd h3{font-size:17px!important;letter-spacing:-.2px}
+html.reno .card .cap,html.reno .v7note{font-size:13px!important;line-height:1.65}
+html.reno .v7k b,html.reno .hero .stat b{font-size:30px!important}
+html.reno .v7k>div>span,html.reno .v7k em{font-size:12px!important}
+/* 2) การ์ดแบบเดียวกันทั้งเว็บ: พื้นเรียบ ขอบบาง เงาเบา มุม 20 */
+html.reno .card{border-radius:20px!important;border:1px solid var(--line)!important;box-shadow:0 1px 2px rgba(var(--shr),.04),0 12px 32px -24px rgba(var(--shr),.35)!important;background:var(--surface)!important;background-image:none!important;padding:26px 28px!important}
+html.reno .card::before,html.reno .card::after{display:none!important}
+html.reno .v7k>div{border-radius:18px!important;border:1px solid var(--line)!important;box-shadow:none!important;background:var(--surface)!important}
+html.reno .chd .ci{background:var(--soft-2)!important;box-shadow:none!important;border:0!important}
+/* เวทีภาพ (3 มิติ ลำแสง ผังควบคุม) ใช้พื้นมืดแบบเดียวกัน */
+html.reno .spglass,html.reno .milglass{background:#0e0f14!important;border-color:#1f2230!important;box-shadow:0 12px 32px -24px rgba(0,0,0,.6)!important}
+html.reno .spglass .chd .ci,html.reno .milglass .chd .ci{background:rgba(255,255,255,.08)!important}
+/* 3) เว้นที่ว่างให้ข้อมูลหายใจ */
+html.reno .sechead{margin:64px 0 18px!important}
+html.reno .card{margin-bottom:22px!important}
+html.reno .v7k{gap:16px!important;margin-bottom:22px!important}
+/* 4) เมนูซ้ายทองนูน 3 มิติ คงไว้ตามเดิม (มดชอบ 1 ธ.ค. 69) */
+/* ป้าย CCR นิ่ง ไม่มีประกาย */
+html.reno .ccrx .sp{display:none!important}
+/* 5) ภาพเคลื่อนไหวเฉพาะที่มีความหมาย: ไอคอนเมนูกับประกายป้าย CCR ไม่ขยับตลอดเวลา (ไฟเรียกให้กด ภาพ 3 มิติ ลำแสง ยังทำงานเหมือนเดิม) */
+html.reno #dock *,html.reno #dock *::before,html.reno #dock *::after,html.reno .ccrx *,html.reno .ccrx::before,html.reno .ccrx::after{animation:none!important}
+/* ปุ่มเลือกแบบเดียวกัน: เลือกอยู่ = สีหลัก ไม่ได้เลือก = ขอบบาง */
+html.reno .chip,html.reno .seg button,html.reno .tsw{box-shadow:none!important}
+</style></head><body>
 <div id="prog"></div>
 
 <aside class="side" id="side">
