@@ -2519,6 +2519,20 @@ html,body{margin:0;height:100%;overflow:hidden;background:#050918;font-family:"I
 #nav{position:fixed;top:12px;left:12px;display:flex;gap:4px;padding:5px;border-radius:999px;background:rgba(10,22,58,.8);border:1px solid rgba(120,190,255,.35);z-index:7}
 #nav button{border:0;background:transparent;color:#cfe0ff;font:inherit;font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}
 #nav button.on{background:linear-gradient(160deg,#ffb35a,#ff7a1f);color:#1d0d00}
+#ctl{position:fixed;left:12px;right:352px;bottom:14px;z-index:8;display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:8px;font-size:12.5px;pointer-events:none}#ctl .g{pointer-events:auto}
+#ctl .g{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:6px;border-radius:14px;background:rgba(10,22,58,.86);border:1px solid rgba(120,190,255,.35)}
+#ctl button,#ctl select{font:inherit;font-size:12.5px;color:#e6efff;background:rgba(255,255,255,.06);border:1px solid rgba(120,190,255,.3);border-radius:10px;padding:6px 10px;cursor:pointer}
+#ctl select option{background:#0a163a}
+#ctl button.on{background:linear-gradient(160deg,#ffb35a,#ff7a1f);color:#1d0d00;border-color:transparent;font-weight:700}
+#ctl button:disabled{opacity:.4;cursor:default}
+#cRpw{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px}#cRpw[hidden]{display:none}
+#cClk{font-size:18px;color:#ffd08a;font-variant-numeric:tabular-nums;min-width:56px;text-align:center}
+#cNow{color:#a9c3f0;min-width:110px}
+#cSl{width:150px;accent-color:#ff9a3c}#cHist{display:block;width:190px;height:30px}#cDone{color:#a9c3f0}
+.nogl{margin:auto;max-width:420px;padding:24px;text-align:center;line-height:1.7}.nogl b{display:block;font-size:17px;color:#ffd08a;margin-bottom:6px}.nogl span{color:#cfe0ff;font-size:13.5px}
+#legend{bottom:auto!important;top:62px}
+#ctl.inside{position:static;margin:0 0 12px;justify-content:flex-start}#ctl.inside .g{width:100%}
+@media(max-width:900px){#cHist{display:none}#ctl .g{padding:4px}#cSl{width:100px}#cNow{display:none}}
 @media(max-width:900px){#wrap{flex-direction:column}#c{flex:none;height:62vh}#side{width:auto;flex:1;padding:12px 14px;border-left:0;border-top:1px solid rgba(120,190,255,.3)}
  #legend{display:none}.leg2{display:flex}#nav{top:10px;left:10px;right:10px;overflow-x:auto}.hd b{font-size:17px}}
 </style></head><body>
@@ -5797,8 +5811,1110 @@ void main() {
 
 			gl_FragColor = LinearTosRGB( tex );
 
-		}`};var xc={st:{PK07:{b:{w:20,s:45,b:13,l:8},e:{s:32,w:17,l:6,u:3,b:23}},PK16:{b:{s:311,w:201,b:108,l:59,u:8},e:{w:211,s:329,l:45,b:138,u:8}},PK19:{b:{w:29,s:49,b:3,l:6},e:{s:29,w:32,l:10,u:1}},PK23:{b:{s:42,w:9,l:9,u:1,b:17},e:{s:55,l:10,w:5,u:1}},PK04:{b:{s:27,w:5,b:9},e:{s:24,w:7,b:3,l:2}},PK01:{b:{w:44,b:174,s:94,l:19,u:1},e:{s:94,w:65,u:2,b:66,l:11}},PK25:{b:{s:110,l:10,w:20,u:2,b:3},e:{s:132,l:12,w:21,u:1}},PK24:{b:{s:40,w:47,l:3,u:1},e:{s:45,w:29,l:5,u:1}},PK08:{b:{w:39,s:54,u:21,b:16,l:3},e:{s:64,l:20,w:34,b:39,u:2}},PK10:{b:{w:46,s:57,l:5,b:6,u:1},e:{w:52,s:69,l:1,b:3}},PK05:{b:{s:63,w:60,b:84,l:2},e:{s:24,b:172,w:40,l:4,u:2}},MT01:{b:{w:8,b:3,s:6},e:{w:13,s:12,b:3,l:1}},PK12:{b:{w:28,s:18,l:2,u:1},e:{w:20,s:14,l:3}},PK30:{b:{s:30,w:55,l:4,b:4},e:{s:63,w:87,u:4,l:2}},PK22:{b:{s:40,w:48,l:5},e:{w:26,s:34,l:4}},PK03:{b:{l:3,s:10,w:5},e:{w:9,s:8,l:3}},PK29:{b:{s:73,l:16,b:10,w:18,u:3},e:{s:76,l:15,w:18,b:11,u:1}},PK21:{b:{s:35,l:4,w:10,u:2},e:{s:42,l:13,w:14,u:1}},PK06:{b:{w:21,b:84,s:7,l:2},e:{w:15,b:41,s:10,u:20,l:3}},PK02:{b:{s:26,u:1,l:7,w:2},e:{s:13,l:2,w:2}},PK13:{b:{s:23,w:11,u:1,l:1},e:{w:13,s:15,l:2}},PK26:{b:{s:27,u:1,w:6,l:2},e:{w:6,s:19,u:1,l:1}},PK09:{b:{w:14,s:7,l:2,b:6},e:{b:19,w:11,s:16,l:2}},PK27:{b:{s:7,w:2,l:1},e:{s:9,w:12,u:2,l:1}},PK14:{b:{s:70,u:2,l:14,w:15,b:6},e:{s:57,l:11,w:13}},PK11:{b:{w:31,s:28,l:10,u:2},e:{w:28,s:27,l:4}},MT02:{b:{s:11},e:{s:19,l:1,w:1}},PK18:{b:{w:8,s:11},e:{s:13,l:2,w:4}},PK20:{b:{s:42,l:6,w:15},e:{s:27,l:5,w:19}},PK28:{b:{s:21,w:14},e:{w:3,l:2,s:6,b:1}},PK15:{b:{u:2,w:9,s:9,l:2},e:{s:13,w:11}},PK17:{b:{w:7,l:1,s:14},e:{w:9,s:17,l:3}}},meta:{d0:"2026-10-01",d1:"2026-10-29",total:3056,rows:2540,missing:["2026-10-26"],groups:[["2026-10-17","17:01","PK01","PK05",20],["2026-10-17","17:11","PK01","PK05",35],["2026-10-17","17:22","PK01","PK05",15],["2026-10-17","17:31","PK01","PK05",20],["2026-10-23","17:54","PK08","PK06",19],["2026-10-27","09:17","PK05","PK25",30]]}};function zm(r){let e={},t=new Set,n=0,i=[];r.forEach(a=>{n+=a.n,t.add(a.d),["b","e"].forEach(l=>{let c=a[l];if(!c)return;let h=e[c]=e[c]||{b:{},e:{}};h[l][a.y]=(h[l][a.y]||0)+a.n}),a.n>=15&&i.push([a.d,a.t||"",a.b,a.e||"",a.n])});let s=[...t].sort(),o=[];for(let a=new Date(s[0]+"T00:00:00");;a.setDate(a.getDate()+1)){let l=a.getFullYear()+"-"+String(a.getMonth()+1).padStart(2,"0")+"-"+String(a.getDate()).padStart(2,"0");if(t.has(l)||o.push(l),l>=s[s.length-1])break}return i.sort((a,l)=>a[0]+a[1]<l[0]+l[1]?-1:1),{st:e,meta:{d0:s[0],d1:s[s.length-1],total:n,rows:r.length,missing:o,groups:i}}}var Gn=window.PKSP&&window.PKSP.length?zm(window.PKSP):xc;ot.legacyMode=!1;var Fm='"IBM Plex Sans Thai","Noto Sans Thai","Leelawadee UI","Sukhumvit Set",Tahoma,sans-serif',Om=["","\u0E21.\u0E04.","\u0E01.\u0E1E.","\u0E21\u0E35.\u0E04.","\u0E40\u0E21.\u0E22.","\u0E1E.\u0E04.","\u0E21\u0E34.\u0E22.","\u0E01.\u0E04.","\u0E2A.\u0E04.","\u0E01.\u0E22.","\u0E15.\u0E04.","\u0E1E.\u0E22.","\u0E18.\u0E04."],br=r=>{let[e,t,n]=r.split("-").map(Number);return n+" "+Om[t]+" "+(e+543)%100},yo=["","\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E23\u0E32\u0E0A\u0E01\u0E32\u0E23\u0E19\u0E19\u0E17\u0E1A\u0E38\u0E23\u0E35","\u0E41\u0E04\u0E23\u0E32\u0E22","\u0E2A\u0E19\u0E32\u0E21\u0E1A\u0E34\u0E19\u0E19\u0E49\u0E33","\u0E2A\u0E32\u0E21\u0E31\u0E04\u0E04\u0E35","\u0E01\u0E23\u0E21\u0E0A\u0E25\u0E1B\u0E23\u0E30\u0E17\u0E32\u0E19","\u0E41\u0E22\u0E01\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14","\u0E40\u0E25\u0E35\u0E48\u0E22\u0E07\u0E40\u0E21\u0E37\u0E2D\u0E07\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14","\u0E41\u0E08\u0E49\u0E07\u0E27\u0E31\u0E12\u0E19\u0E30-\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14 28","\u0E28\u0E23\u0E35\u0E23\u0E31\u0E0A","\u0E40\u0E21\u0E37\u0E2D\u0E07\u0E17\u0E2D\u0E07\u0E18\u0E32\u0E19\u0E35","\u0E41\u0E08\u0E49\u0E07\u0E27\u0E31\u0E12\u0E19\u0E30 14","\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E23\u0E32\u0E0A\u0E01\u0E32\u0E23\u0E40\u0E09\u0E25\u0E34\u0E21\u0E1E\u0E23\u0E30\u0E40\u0E01\u0E35\u0E22\u0E23\u0E15\u0E34","\u0E42\u0E17\u0E23\u0E04\u0E21\u0E19\u0E32\u0E04\u0E21\u0E41\u0E2B\u0E48\u0E07\u0E0A\u0E32\u0E15\u0E34","\u0E2B\u0E25\u0E31\u0E01\u0E2A\u0E35\u0E48","\u0E23\u0E32\u0E0A\u0E20\u0E31\u0E0F\u0E1E\u0E23\u0E30\u0E19\u0E04\u0E23","\u0E27\u0E31\u0E14\u0E1E\u0E23\u0E30\u0E28\u0E23\u0E35\u0E21\u0E2B\u0E32\u0E18\u0E32\u0E15\u0E38","\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32 3","\u0E25\u0E32\u0E14\u0E1B\u0E25\u0E32\u0E40\u0E04\u0E49\u0E32","\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32 \u0E01\u0E21.4","\u0E21\u0E31\u0E22\u0E25\u0E32\u0E20","\u0E27\u0E31\u0E0A\u0E23\u0E1E\u0E25","\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32 \u0E01\u0E21.6","\u0E04\u0E39\u0E49\u0E1A\u0E2D\u0E19","\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32 \u0E01\u0E21.9","\u0E27\u0E07\u0E41\u0E2B\u0E27\u0E19\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32","\u0E19\u0E1E\u0E23\u0E31\u0E15\u0E19\u0E4C","\u0E1A\u0E32\u0E07\u0E0A\u0E31\u0E19","\u0E40\u0E28\u0E23\u0E29\u0E10\u0E1A\u0E38\u0E15\u0E23\u0E1A\u0E33\u0E40\u0E1E\u0E47\u0E0D","\u0E15\u0E25\u0E32\u0E14\u0E21\u0E35\u0E19\u0E1A\u0E38\u0E23\u0E35","\u0E21\u0E35\u0E19\u0E1A\u0E38\u0E23\u0E35"],Ri=[["w","\u0E27\u0E35\u0E25\u0E41\u0E0A\u0E23\u0E4C",3902463],["l","Birdy Slow \u0E02\u0E2D\u0E27\u0E35\u0E25\u0E41\u0E0A\u0E23\u0E4C\u0E20\u0E32\u0E22\u0E2B\u0E25\u0E31\u0E07",10185727],["s","Birdy Slow",16747050],["b","\u0E1E\u0E34\u0E40\u0E28\u0E29\u0E15\u0E32",2282394],["u","\u0E2D\u0E37\u0E48\u0E19 \u0E46",11055293]],Um=[{s:5,k:"blind",t:"\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E1E\u0E31\u0E12\u0E19\u0E32\u0E2A\u0E21\u0E23\u0E23\u0E16\u0E20\u0E32\u0E1E\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14",d:"\u0E21\u0E39\u0E25\u0E19\u0E34\u0E18\u0E34\u0E0A\u0E48\u0E27\u0E22\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14\u0E41\u0E2B\u0E48\u0E07\u0E1B\u0E23\u0E30\u0E40\u0E17\u0E28\u0E44\u0E17\u0E22 \u0E0B.\u0E15\u0E34\u0E27\u0E32\u0E19\u0E19\u0E17\u0E4C-\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14 1 \u0E43\u0E01\u0E25\u0E49\u0E01\u0E23\u0E21\u0E0A\u0E25\u0E1B\u0E23\u0E30\u0E17\u0E32\u0E19 \u0E1D\u0E36\u0E01\u0E2D\u0E32\u0E0A\u0E35\u0E1E\u0E19\u0E27\u0E14\u0E41\u0E1C\u0E19\u0E44\u0E17\u0E22\u0E43\u0E2B\u0E49\u0E1C\u0E39\u0E49\u0E0A\u0E32\u0E22\u0E1E\u0E34\u0E40\u0E28\u0E29\u0E15\u0E32\u0E2D\u0E32\u0E22\u0E38 15 \u0E16\u0E36\u0E07 45 \u0E1B\u0E35 \u0E44\u0E21\u0E48\u0E40\u0E2A\u0E35\u0E22\u0E04\u0E48\u0E32\u0E43\u0E0A\u0E49\u0E08\u0E48\u0E32\u0E22 \u0E2B\u0E25\u0E31\u0E01\u0E2A\u0E39\u0E15\u0E23 2 \u0E1B\u0E35 \u0E21\u0E35\u0E2B\u0E2D\u0E1E\u0E31\u0E01",why:"b"},{s:5,k:"school",t:"\u0E42\u0E23\u0E07\u0E40\u0E23\u0E35\u0E22\u0E19\u0E28\u0E23\u0E35\u0E2A\u0E31\u0E07\u0E27\u0E32\u0E25\u0E22\u0E4C",d:"\u0E42\u0E23\u0E07\u0E40\u0E23\u0E35\u0E22\u0E19\u0E2A\u0E33\u0E2B\u0E23\u0E31\u0E1A\u0E40\u0E14\u0E47\u0E01\u0E1E\u0E34\u0E01\u0E32\u0E23\u0E17\u0E32\u0E07\u0E23\u0E48\u0E32\u0E07\u0E01\u0E32\u0E22 \u0E2D\u0E22\u0E39\u0E48\u0E15\u0E34\u0E14\u0E01\u0E31\u0E1A\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E1E\u0E31\u0E12\u0E19\u0E32\u0E2A\u0E21\u0E23\u0E23\u0E16\u0E20\u0E32\u0E1E\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14 \u0E16\u0E19\u0E19\u0E15\u0E34\u0E27\u0E32\u0E19\u0E19\u0E17\u0E4C",why:"w"},{s:5,k:"hosp",t:"\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E01\u0E32\u0E23\u0E41\u0E1E\u0E17\u0E22\u0E4C\u0E1B\u0E31\u0E0D\u0E0D\u0E32\u0E19\u0E31\u0E19\u0E17\u0E20\u0E34\u0E01\u0E02\u0E38 \u0E0A\u0E25\u0E1B\u0E23\u0E30\u0E17\u0E32\u0E19",d:"\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E01\u0E32\u0E23\u0E41\u0E1E\u0E17\u0E22\u0E4C\u0E02\u0E2D\u0E07\u0E04\u0E13\u0E30\u0E41\u0E1E\u0E17\u0E22\u0E28\u0E32\u0E2A\u0E15\u0E23\u0E4C \u0E21\u0E28\u0E27 \u0E2A\u0E16\u0E32\u0E19\u0E35\u0E01\u0E23\u0E21\u0E0A\u0E25\u0E1B\u0E23\u0E30\u0E17\u0E32\u0E19\u0E43\u0E2B\u0E49\u0E1A\u0E23\u0E34\u0E01\u0E32\u0E23\u0E42\u0E14\u0E22\u0E15\u0E23\u0E07",why:"w"},{s:6,k:"blind",t:"\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E1E\u0E31\u0E12\u0E19\u0E32\u0E2D\u0E32\u0E0A\u0E35\u0E1E\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14",d:"\u0E21\u0E39\u0E25\u0E19\u0E34\u0E18\u0E34\u0E0A\u0E48\u0E27\u0E22\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14\u0E41\u0E2B\u0E48\u0E07\u0E1B\u0E23\u0E30\u0E40\u0E17\u0E28\u0E44\u0E17\u0E22 \u0E0B.\u0E1E\u0E23\u0E30\u0E21\u0E2B\u0E32\u0E01\u0E32\u0E23\u0E38\u0E13\u0E22\u0E4C \u0E15.\u0E1A\u0E49\u0E32\u0E19\u0E43\u0E2B\u0E21\u0E48 \u0E2D.\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14 (\u0E22\u0E31\u0E07\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E22\u0E37\u0E19\u0E22\u0E31\u0E19\u0E27\u0E48\u0E32\u0E43\u0E01\u0E25\u0E49\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E44\u0E2B\u0E19\u0E17\u0E35\u0E48\u0E2A\u0E38\u0E14 \u0E27\u0E32\u0E07\u0E44\u0E27\u0E49\u0E22\u0E48\u0E32\u0E19\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14)",why:"b",approx:!0},{s:2,k:"hosp",t:"\u0E2A\u0E16\u0E32\u0E1A\u0E31\u0E19\u0E42\u0E23\u0E04\u0E17\u0E23\u0E27\u0E07\u0E2D\u0E01",d:"\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E41\u0E04\u0E23\u0E32\u0E22\u0E15\u0E31\u0E49\u0E07\u0E2D\u0E22\u0E39\u0E48\u0E1A\u0E23\u0E34\u0E40\u0E27\u0E13\u0E14\u0E49\u0E32\u0E19\u0E2B\u0E19\u0E49\u0E32\u0E2A\u0E16\u0E32\u0E1A\u0E31\u0E19\u0E42\u0E23\u0E04\u0E17\u0E23\u0E27\u0E07\u0E2D\u0E01 \u0E16\u0E19\u0E19\u0E15\u0E34\u0E27\u0E32\u0E19\u0E19\u0E17\u0E4C",why:"w"},{s:1,k:"link",t:"\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19\u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E21\u0E48\u0E27\u0E07",d:"\u0E17\u0E32\u0E07\u0E40\u0E14\u0E34\u0E19\u0E25\u0E2D\u0E22\u0E1F\u0E49\u0E32\u0E44\u0E1B\u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E21\u0E48\u0E27\u0E07 \u0E15\u0E48\u0E2D\u0E44\u0E1B\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E01\u0E23\u0E30\u0E17\u0E23\u0E27\u0E07\u0E2A\u0E32\u0E18\u0E32\u0E23\u0E13\u0E2A\u0E38\u0E02 \u0E43\u0E01\u0E25\u0E49\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E28\u0E23\u0E35\u0E18\u0E31\u0E0D\u0E0D\u0E32",why:"w"},{s:14,k:"link",t:"\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19\u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E41\u0E14\u0E07",d:"\u0E17\u0E32\u0E07\u0E40\u0E14\u0E34\u0E19\u0E25\u0E2D\u0E22\u0E1F\u0E49\u0E32\u0E44\u0E1B\u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E41\u0E14\u0E07 \u0E2A\u0E16\u0E32\u0E19\u0E35\u0E2B\u0E25\u0E31\u0E01\u0E2A\u0E35\u0E48",why:"s"},{s:16,k:"link",t:"\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19 BTS \u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E40\u0E02\u0E35\u0E22\u0E27",d:"\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19\u0E2A\u0E32\u0E22\u0E43\u0E19\u0E1E\u0E37\u0E49\u0E19\u0E17\u0E35\u0E48\u0E0A\u0E33\u0E23\u0E30\u0E04\u0E48\u0E32\u0E42\u0E14\u0E22\u0E2A\u0E32\u0E23 \u0E21\u0E35\u0E17\u0E32\u0E07\u0E40\u0E14\u0E34\u0E19\u0E25\u0E2D\u0E22\u0E1F\u0E49\u0E32\u0E44\u0E1B\u0E42\u0E25\u0E15\u0E31\u0E2A\u0E2B\u0E25\u0E31\u0E01\u0E2A\u0E35\u0E48 \u0E27\u0E31\u0E14\u0E1E\u0E23\u0E30\u0E28\u0E23\u0E35\u0E21\u0E2B\u0E32\u0E18\u0E32\u0E15\u0E38 \u0E41\u0E25\u0E30\u0E2A\u0E33\u0E19\u0E31\u0E01\u0E07\u0E32\u0E19\u0E40\u0E02\u0E15\u0E1A\u0E32\u0E07\u0E40\u0E02\u0E19 \u0E15\u0E48\u0E2D BTS \u0E44\u0E1B\u0E17\u0E32\u0E07\u0E04\u0E39\u0E04\u0E15\u0E16\u0E36\u0E07\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E20\u0E39\u0E21\u0E34\u0E1E\u0E25\u0E2D\u0E14\u0E38\u0E25\u0E22\u0E40\u0E14\u0E0A",why:"w"},{s:24,k:"hosp",t:"\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E2A\u0E34\u0E19\u0E41\u0E1E\u0E17\u0E22\u0E4C",d:"\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32 \u0E01\u0E21.9 \u0E2D\u0E22\u0E39\u0E48\u0E43\u0E01\u0E25\u0E49\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E2A\u0E34\u0E19\u0E41\u0E1E\u0E17\u0E22\u0E4C",why:"s"},{s:26,k:"hosp",t:"\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E19\u0E1E\u0E23\u0E31\u0E15\u0E19\u0E23\u0E32\u0E0A\u0E18\u0E32\u0E19\u0E35",d:"\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E19\u0E1E\u0E23\u0E31\u0E15\u0E19\u0E4C \u0E2D\u0E22\u0E39\u0E48\u0E43\u0E01\u0E25\u0E49\u0E0B\u0E2D\u0E22\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32 103/1 \u0E41\u0E25\u0E30\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E19\u0E1E\u0E23\u0E31\u0E15\u0E19\u0E23\u0E32\u0E0A\u0E18\u0E32\u0E19\u0E35",why:"s"}],Er={blind:["\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14",2282394,"\u0E15\u0E32"],school:["\u0E42\u0E23\u0E07\u0E40\u0E23\u0E35\u0E22\u0E19",3902463,"\u0E23.\u0E23."],hosp:["\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25",16731501,"+"],link:["\u0E08\u0E38\u0E14\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19\u0E2A\u0E32\u0E22",16761418,"\u21C4"]},at=document.getElementById("c"),us=new ho({canvas:at,antialias:!0});us.setPixelRatio(Math.min(devicePixelRatio||1,2));us.toneMapping=lo;us.toneMappingExposure=1.05;var wt=new js;wt.background=new be(330008);wt.fog=new $s(330008,60,140);var Lt=new vt(36,1,.1,400),pt=new mr(Lt,at);pt.enableDamping=!0;pt.dampingFactor=.08;pt.screenSpacePanning=!1;pt.listenToKeyEvents(window);pt.keyPanSpeed=22;pt.minDistance=8;pt.maxDistance=140;pt.maxPolarAngle=1.3;pt.minPolarAngle=.3;wt.add(new cr(10271999,660016,.8));var _c=new rs(16771012,1.4);_c.position.set(14,30,20);wt.add(_c);var yc=new rs(4029951,.9);yc.position.set(-20,12,-14);wt.add(yc);var Ar=new dr(200,100,2843647,1256034);Ar.material.transparent=!0;Ar.material.opacity=.28;Ar.position.y=-.6;wt.add(Ar);var Bm=[[-40,6],[-36,-2],[-30,-6],[-20,-8],[-8,-8],[2,-6],[10,-2],[16,4],[24,8],[34,9],[42,6]],vo=new Mi(Bm.map(r=>new C(r[0],0,r[1])),!1,"catmullrom",.3),Xn=[null];for(let r=1;r<=30;r++)Xn.push(vo.getPointAt((r-1)/29));var vc=new We(new wi(vo,300,.32,12,!1),new vn({color:16727447,emissive:16719747,emissiveIntensity:.7,roughness:.3}));vc.position.y=.2;wt.add(vc);var bc=new We(new wi(vo,300,.9,10,!1),new $t({color:16727447,transparent:!0,opacity:.08,depthWrite:!1}));bc.position.y=.2;wt.add(bc);var xo=Xn[10].clone(),km=new Mi([xo,xo.clone().add(new C(1.5,0,4)),xo.clone().add(new C(4,0,7))]),Mc=new We(new wi(km,60,.22,10,!1),new vn({color:16743615,emissive:16727447,emissiveIntensity:.4}));Mc.position.y=.2;wt.add(Mc);function wr(r,e){e=e||{};let t=e.size||44,n=22,i=document.createElement("canvas"),s=i.getContext("2d"),o=(e.weight||700)+" "+t+"px "+Fm;s.font=o;let a=Math.ceil(s.measureText(r).width)+n*2;i.width=a,i.height=t+30,e.bg&&(s.fillStyle=e.bg,s.beginPath(),s.roundRect(2,2,a-4,i.height-4,i.height/2-2),s.fill(),e.stroke&&(s.strokeStyle=e.stroke,s.lineWidth=3,s.stroke())),s.font=o,s.fillStyle=e.color||"#fff",s.textAlign="center",s.textBaseline="middle",s.fillText(r,a/2,i.height/2+2);let l=new tr(i);l.encoding=Be;let c=new er(new es({map:l,transparent:!0,depthWrite:!1,depthTest:!e.front}));e.front&&(c.renderOrder=20);let h=e.scale||.012;return c.scale.set(i.width*h,i.height*h,1),c}var cs=[],Li=[],Vm=r=>Object.values(r||{}).reduce((e,t)=>e+t,0),wc=r=>{let e=Gn.st["PK"+String(r).padStart(2,"0")]||{b:{},e:{}},t={};return Ri.forEach(n=>t[n[0]]=(e.b[n[0]]||0)+(e.e[n[0]]||0)),{d:e,t,all:Vm(t)}},Hm=Math.max(...Array.from({length:30},(r,e)=>wc(e+1).all)),Gm=14;for(let r=1;r<=30;r++){let e=Xn[r],t="PK"+String(r).padStart(2,"0"),n=wc(r),i=new on;i.position.copy(e),wt.add(i);let s=new We(new is(.75,.85,.35,32),new vn({color:16777215,emissive:16743615,emissiveIntensity:.25,roughness:.4}));s.position.y=.25,i.add(s);let o=.45,a=[];Ri.forEach(h=>{let d=n.t[h[0]];if(!d)return;let u=d/Hm*Gm,m=new be(h[2]),g=new gr(1,1,1,2,.08);g.translate(0,.5,0);let p=new We(g,new ar({color:m,roughness:.28,clearcoat:1,emissive:m,emissiveIntensity:.25}));p.position.y=o,p.userData={h:u,y0:o,st:r,ty:h[0]},p.scale.y=.001,i.add(p),a.push(p),cs.push(p),o+=u});let l=wr(t,{size:34,color:"#ffd6ea",scale:.011});l.position.set(0,-.2,1.6),i.add(l);let c=wr(n.all.toLocaleString()+" \u0E04\u0E19",{size:38,color:"#fff",bg:"rgba(10,25,60,.75)",scale:.0105,front:!0});c.visible=n.all>=150,i.add(c),s.userData={st:r},cs.push(s),Li.push({i:r,g:i,segs:a,num:c,top:o,info:n,code:t})}var bo=[],hs={};Um.forEach(r=>{(hs[r.s]=hs[r.s]||[]).push(r)});Object.keys(hs).forEach(r=>{let e=hs[r],t=Xn[r];e.forEach((n,i)=>{let s=r<=11?-1:1,o=new C((i-(e.length-1)/2)*3.4,0,s*(5.5+i*2.2)),a=t.clone().add(o),[l,c,h]=Er[n.k],d=new on;d.position.copy(a),wt.add(d);let u=2.9+i*1.3,m=new We(new is(.05,.05,u-.3,8),new $t({color:c,transparent:!0,opacity:.7}));m.position.y=(u-.3)/2,d.add(m);let g=new We(new rr(.55,24,16),new vn({color:c,emissive:c,emissiveIntensity:.8}));g.position.y=u,d.add(g);let p=new We(new sr(.6,.85,40),new $t({color:c,transparent:!0,opacity:.7,side:Jt}));p.rotation.x=-Math.PI/2,p.position.y=.02,d.add(p);let f=wr(h,{size:44,color:"#081028",scale:.011,front:!0});f.position.y=u,d.add(f);let x=wr(n.t+(n.approx?" (\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07\u0E42\u0E14\u0E22\u0E1B\u0E23\u0E30\u0E21\u0E32\u0E13)":""),{size:32,color:"#fff",bg:"rgba(12,24,58,.85)",stroke:"#"+c.toString(16).padStart(6,"0"),scale:.0095,front:!0});x.position.y=u+1.2,d.add(x);let S=new rt().setFromPoints([new C(0,.05,0),t.clone().sub(a).setY(.05)]);d.add(new ns(S,new or({color:c,dashSize:.4,gapSize:.3,transparent:!0,opacity:.8})).computeLineDistances()),g.userData={poi:n},cs.push(g),bo.push({g:d,head:g,ring:p,lb:x,p:n,PH:u,icon:f})})});var ds=new yr(us);ds.addPass(new vr(wt,Lt));var Sc=new Pi(new te(1,1),.5,.5,.82);ds.addPass(Sc);ds.addPass(new Ci(gc));var Ke=document.getElementById("pop"),Tc=document.getElementById("side"),Wm=Object.fromEntries(Ri.map(r=>[r[0],r[1]])),Ec=Object.fromEntries(Ri.map(r=>[r[0],"#"+r[2].toString(16).padStart(6,"0")]));function Ac(r){let e=Li[r-1],t=e.info.d,n=Ri.filter(s=>e.info.t[s[0]]).map(s=>'<div class="lr"><span><i style="background:'+Ec[s[0]]+'"></i>'+s[1]+"</span><b>\u0E02\u0E36\u0E49\u0E19 "+(t.b[s[0]]||0)+" / \u0E25\u0E07 "+(t.e[s[0]]||0)+"</b></div>").join(""),i=(hs[r]||[]).map(s=>'<div class="poi"><b>'+Er[s.k][0]+": "+s.t+"</b><span>"+s.d+"</span></div>").join("");return'<div class="pt">'+e.code+" "+yo[r]+'</div><div class="ps">\u0E02\u0E36\u0E49\u0E19\u0E41\u0E25\u0E30\u0E25\u0E07\u0E23\u0E27\u0E21 '+e.info.all.toLocaleString()+" \u0E04\u0E19</div>"+n+(i?'<div class="ph">\u0E2A\u0E16\u0E32\u0E19\u0E17\u0E35\u0E48\u0E43\u0E01\u0E25\u0E49\u0E2A\u0E16\u0E32\u0E19\u0E35</div>'+i:'<div class="ph muted">\u0E22\u0E31\u0E07\u0E44\u0E21\u0E48\u0E1E\u0E1A\u0E2A\u0E16\u0E32\u0E19\u0E17\u0E35\u0E48\u0E17\u0E35\u0E48\u0E22\u0E37\u0E19\u0E22\u0E31\u0E19\u0E44\u0E14\u0E49\u0E43\u0E01\u0E25\u0E49\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E19\u0E35\u0E49</div>')}function _o(r,e,t){Ke.innerHTML='<button class="px" aria-label="\u0E1B\u0E34\u0E14">\xD7</button>'+r,Ke.style.display="block",Ke.querySelector(".px").onclick=()=>{Ke.style.display="none"};let n=at.getBoundingClientRect();if(n.width<700){Ke.style.left=n.left+8+"px",Ke.style.width=n.width-16+"px",Ke.style.maxWidth="none",Ke.style.top=Math.max(n.top+110,n.bottom-Ke.offsetHeight-8)+"px",Ke.style.maxHeight=n.height-120+"px";return}Ke.style.width="",Ke.style.maxWidth="",Ke.style.maxHeight="";let i=innerWidth,s=innerHeight,o=Ke.offsetWidth,a=Ke.offsetHeight,l=at.getBoundingClientRect();Ke.style.left=Math.min(l.right-o-12,Math.max(12,e+14))+"px",Ke.style.top=Math.min(s-a-12,Math.max(70,t-a/2))+"px"}var Xm=Li.slice().sort((r,e)=>e.info.all-r.info.all).slice(0,6),qm=Gn.meta.groups.map(r=>br(r[0])+" "+r[1]+" "+r[2]+" \u0E44\u0E1B "+r[3]+" "+r[4]+" \u0E04\u0E19").join("<br>");Tc.innerHTML='<div class="sh">\u0E17\u0E33\u0E44\u0E21\u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E0A\u0E21\u0E1E\u0E39\u0E21\u0E35\u0E1C\u0E39\u0E49\u0E42\u0E14\u0E22\u0E2A\u0E32\u0E23\u0E1E\u0E34\u0E40\u0E28\u0E29\u0E40\u0E22\u0E2D\u0E30</div><div class="sp">\u0E02\u0E49\u0E2D\u0E21\u0E39\u0E25\u0E08\u0E32\u0E01\u0E43\u0E1A Check list '+br(Gn.meta.d0)+" \u0E16\u0E36\u0E07 "+br(Gn.meta.d1)+" \u0E23\u0E27\u0E21 "+Gn.meta.total.toLocaleString()+" \u0E04\u0E19"+(Gn.meta.missing.length?" (\u0E22\u0E31\u0E07\u0E44\u0E21\u0E48\u0E21\u0E35\u0E43\u0E1A\u0E27\u0E31\u0E19\u0E17\u0E35\u0E48 "+Gn.meta.missing.map(br).join(", ")+")":"")+' \u0E04\u0E27\u0E32\u0E21\u0E2A\u0E39\u0E07\u0E41\u0E17\u0E48\u0E07 = \u0E02\u0E36\u0E49\u0E19\u0E1A\u0E27\u0E01\u0E25\u0E07\u0E17\u0E35\u0E48\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E19\u0E31\u0E49\u0E19</div><div class="why"><b>PK05 \u0E01\u0E23\u0E21\u0E0A\u0E25\u0E1B\u0E23\u0E30\u0E17\u0E32\u0E19 \u0E41\u0E25\u0E30\u0E22\u0E48\u0E32\u0E19\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14</b><span>\u0E21\u0E35\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E1D\u0E36\u0E01\u0E2D\u0E32\u0E0A\u0E35\u0E1E\u0E02\u0E2D\u0E07\u0E21\u0E39\u0E25\u0E19\u0E34\u0E18\u0E34\u0E0A\u0E48\u0E27\u0E22\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14 2 \u0E41\u0E2B\u0E48\u0E07 \u0E42\u0E23\u0E07\u0E40\u0E23\u0E35\u0E22\u0E19\u0E28\u0E23\u0E35\u0E2A\u0E31\u0E07\u0E27\u0E32\u0E25\u0E22\u0E4C \u0E41\u0E25\u0E30\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E01\u0E32\u0E23\u0E41\u0E1E\u0E17\u0E22\u0E4C\u0E1B\u0E31\u0E0D\u0E0D\u0E32\u0E19\u0E31\u0E19\u0E17\u0E20\u0E34\u0E01\u0E02\u0E38 \u0E1E\u0E34\u0E40\u0E28\u0E29\u0E15\u0E32\u0E25\u0E07\u0E17\u0E35\u0E48 PK05 \u0E21\u0E32\u0E01\u0E17\u0E35\u0E48\u0E2A\u0E38\u0E14\u0E02\u0E2D\u0E07\u0E2A\u0E32\u0E22</span><a data-go="5">\u0E44\u0E1B\u0E14\u0E39 PK05</a></div><div class="why"><b>PK16 \u0E27\u0E31\u0E14\u0E1E\u0E23\u0E30\u0E28\u0E23\u0E35\u0E21\u0E2B\u0E32\u0E18\u0E32\u0E15\u0E38</b><span>\u0E08\u0E38\u0E14\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19 BTS \u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E40\u0E02\u0E35\u0E22\u0E27 \u0E1C\u0E39\u0E49\u0E42\u0E14\u0E22\u0E2A\u0E32\u0E23\u0E1E\u0E34\u0E40\u0E28\u0E29\u0E21\u0E32\u0E01\u0E17\u0E35\u0E48\u0E2A\u0E38\u0E14\u0E17\u0E38\u0E01\u0E1B\u0E23\u0E30\u0E40\u0E20\u0E17 \u0E2A\u0E48\u0E27\u0E19\u0E2B\u0E19\u0E36\u0E48\u0E07\u0E15\u0E48\u0E2D\u0E44\u0E1B\u0E17\u0E32\u0E07\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E20\u0E39\u0E21\u0E34\u0E1E\u0E25\u0E2D\u0E14\u0E38\u0E25\u0E22\u0E40\u0E14\u0E0A</span><a data-go="16">\u0E44\u0E1B\u0E14\u0E39 PK16</a></div><div class="why"><b>\u0E1D\u0E31\u0E48\u0E07\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32</b><span>\u0E43\u0E01\u0E25\u0E49\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E2A\u0E34\u0E19\u0E41\u0E1E\u0E17\u0E22\u0E4C (PK24) \u0E41\u0E25\u0E30\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E19\u0E1E\u0E23\u0E31\u0E15\u0E19\u0E23\u0E32\u0E0A\u0E18\u0E32\u0E19\u0E35 (PK26) Birdy Slow \u0E02\u0E36\u0E49\u0E19\u0E25\u0E07\u0E21\u0E32\u0E01</span><a data-go="24">\u0E44\u0E1B\u0E14\u0E39 PK24</a></div><div class="why"><b>\u0E27\u0E31\u0E19\u0E17\u0E35\u0E48\u0E21\u0E35\u0E01\u0E34\u0E08\u0E01\u0E23\u0E23\u0E21</b><span>\u0E04\u0E13\u0E30\u0E43\u0E2B\u0E0D\u0E48\u0E15\u0E31\u0E49\u0E07\u0E41\u0E15\u0E48 15 \u0E04\u0E19\u0E02\u0E36\u0E49\u0E19\u0E44\u0E1B<br>'+qm+'</span></div><div class="sh2">\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E17\u0E35\u0E48\u0E21\u0E35\u0E21\u0E32\u0E01\u0E2A\u0E38\u0E14</div>'+Xm.map(r=>'<a class="tp" data-go="'+r.i+'"><span>'+r.code+" "+yo[r.i]+"</span><b>"+r.info.all.toLocaleString()+"</b></a>").join("")+'<div class="note">\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07\u0E43\u0E19\u0E20\u0E32\u0E1E\u0E40\u0E1B\u0E47\u0E19\u0E41\u0E1C\u0E19\u0E1C\u0E31\u0E07\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E48\u0E32\u0E22 \u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E23\u0E30\u0E22\u0E30\u0E08\u0E23\u0E34\u0E07 \u0E2A\u0E16\u0E32\u0E19\u0E17\u0E35\u0E48\u0E22\u0E37\u0E19\u0E22\u0E31\u0E19\u0E08\u0E32\u0E01\u0E40\u0E27\u0E47\u0E1A\u0E21\u0E39\u0E25\u0E19\u0E34\u0E18\u0E34\u0E0A\u0E48\u0E27\u0E22\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14 Wikipedia \u0E41\u0E25\u0E30 Thai PBS \u0E2A\u0E48\u0E27\u0E19\u0E40\u0E2B\u0E15\u0E38\u0E1C\u0E25\u0E17\u0E35\u0E48\u0E42\u0E22\u0E07\u0E01\u0E31\u0E1A\u0E15\u0E31\u0E27\u0E40\u0E25\u0E02\u0E40\u0E1B\u0E47\u0E19\u0E01\u0E32\u0E23\u0E04\u0E32\u0E14\u0E01\u0E32\u0E23\u0E13\u0E4C\u0E02\u0E2D\u0E07\u0E1A\u0E2D\u0E21</div>';var Cc=Ri.map(r=>'<span><i style="background:'+Ec[r[0]]+'"></i>'+r[1]+"</span>").join("")+Object.values(Er).map(r=>'<span><i class="dot" style="background:#'+r[1].toString(16).padStart(6,"0")+'"></i>'+r[0]+"</span>").join("");document.getElementById("legend").innerHTML=Cc;Tc.insertAdjacentHTML("afterbegin",'<div class="leg2">'+Cc+"</div>");var Sr=new ur,Wn=new te(9,9),Hn=null,Mr=null,Pc=-1e9,hn=null;at.addEventListener("pointermove",r=>{let e=at.getBoundingClientRect();Wn.x=(r.clientX-e.left)/e.width*2-1,Wn.y=-(r.clientY-e.top)/e.height*2+1});at.addEventListener("pointerleave",()=>Wn.set(9,9));at.addEventListener("pointerdown",r=>{Mr=[r.clientX,r.clientY]});at.addEventListener("pointerup",r=>{if(!Mr||Math.hypot(r.clientX-Mr[0],r.clientY-Mr[1])>6)return;let e=at.getBoundingClientRect();Wn.x=(r.clientX-e.left)/e.width*2-1,Wn.y=-(r.clientY-e.top)/e.height*2+1,Sr.setFromCamera(Wn,Lt);let t=Sr.intersectObjects(cs,!1)[0];if(!t){Ke.style.display="none";return}let n=t.object.userData;if(n.poi){let i=n.poi;_o('<div class="pt">'+i.t+'</div><div class="ps">'+Er[i.k][0]+" \u0E43\u0E01\u0E25\u0E49 PK"+String(i.s).padStart(2,"0")+" "+yo[i.s]+'</div><div class="pd">'+i.d+'</div><div class="ph">\u0E1C\u0E39\u0E49\u0E42\u0E14\u0E22\u0E2A\u0E32\u0E23\u0E17\u0E35\u0E48\u0E19\u0E48\u0E32\u0E08\u0E30\u0E40\u0E01\u0E35\u0E48\u0E22\u0E27\u0E02\u0E49\u0E2D\u0E07: '+Wm[i.why]+"</div>",r.clientX,r.clientY)}else n.st&&_o(Ac(n.st),r.clientX,r.clientY)});function Mo(r,e){Pc=performance.now(),Ke.style.display="none";let t=r?Xn[r].clone().setY(3.5).add(new C(0,0,r<=11?-2.5:2.5)):new C(1,2,-1),n=r?at.clientWidth/at.clientHeight<.9?44:31:Tr(),i=r?new C(.25,.75,.62).normalize():new C(0,.78,.62).normalize();hn={t0:performance.now(),ft:pt.target.clone(),fp:Lt.position.clone(),t,p:t.clone().add(i.multiplyScalar(n))},r&&setTimeout(()=>{let s=Li[r-1];s.g.position.clone().setY(s.top/2).project(Lt)},0),document.querySelectorAll("#nav button").forEach(s=>s.classList.toggle("on",+s.dataset.go===(r||0))),r&&setTimeout(()=>{let s=Xn[r].clone().setY(2);s.project(Lt);let o=at.getBoundingClientRect();_o(Ac(r),o.left+(s.x+1)/2*o.width+40,o.top+(1-s.y)/2*o.height)},1450)}window.pkGo=Mo;document.addEventListener("click",r=>{let e=r.target.closest("[data-go]");e&&Mo(+e.dataset.go)});pt.addEventListener("start",()=>{Pc=performance.now(),hn=null,Ke.style.display="none"});var Tr=()=>{let r=(at.clientWidth||innerWidth)/(at.clientHeight||innerHeight),e=Lt.fov*Math.PI/360,t=Math.atan(Math.tan(e)*r);return Math.max(52/Math.tan(t),22/Math.tan(e))};function Rc(){let r=at.clientWidth,e=at.clientHeight;us.setSize(r,e,!1),ds.setSize(r,e),Sc.setSize(r,e),Lt.aspect=r/e,Lt.updateProjectionMatrix(),wt.fog.near=Tr()*.9,wt.fog.far=Tr()*2.2}addEventListener("resize",Rc);Rc();pt.target.set(0,2,-1);Lt.position.copy(pt.target).add(new C(0,.78,.62).normalize().multiplyScalar(Tr()*1.25));pt.update();Mo(0);var Ym=performance.now(),Zm=r=>1-Math.pow(1-Math.min(1,Math.max(0,r)),3);function Lc(r){if(requestAnimationFrame(Lc),window.PKPAUSE)return;let e=(r-Ym)/1e3;if(Li.forEach(i=>{let s=Zm((e-.6-i.i*.04)/1.1),o=.45;i.segs.forEach(a=>{a.scale.y=Math.max(.001,a.userData.h*s),a.position.y=o,o+=a.userData.h*s}),i.num.position.set(0,o+1,0),i.num.material.opacity=s}),bo.forEach((i,s)=>{i.head.position.y=i.PH+Math.sin(e*2+s)*.15,i.icon.position.y=i.head.position.y;let o=(e*.5+s*.27)%1;i.ring.scale.setScalar(1+o*1.2),i.ring.material.opacity=.7*(1-o)}),hn){let i=Math.min(1,(r-hn.t0)/1400),s=i<.5?4*i*i*i:1-Math.pow(-2*i+2,3)/2;pt.target.lerpVectors(hn.ft,hn.t,s),Lt.position.lerpVectors(hn.fp,hn.p,s),i>=1&&(hn=null)}Sr.setFromCamera(Wn,Lt);let t=Sr.intersectObjects(cs,!1)[0],n=t?t.object:null;n!==Hn&&(Hn&&Hn.material&&Hn.material.emissiveIntensity!=null&&Hn.userData.ty&&(Hn.material.emissiveIntensity=.25),Hn=n,n&&n.userData.ty&&(n.material.emissiveIntensity=.9),at.style.cursor=n?"pointer":"grab"),pt.update(),ds.render()}requestAnimationFrame(Lc);window.__pk={C:Lt,POS:Xn,stationObjs:Li,pins:bo};})();
-/**
+		}`};if (!(function () { try { var c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")) } catch (e) { return !1 } })()) { document.getElementById("wrap").innerHTML = '<div class="nogl"><b>เครื่องนี้เปิดภาพ 3 มิติไม่ได้</b><span>เบราว์เซอร์ปิดการเร่งกราฟิกอยู่ ลองเปิดใน Chrome แล้วตั้งค่า ระบบ ใช้การเร่งกราฟิกเมื่อพร้อมใช้งาน ข้อมูลตัวเลขในหมวดนี้ยังดูได้ครบตามปกติ</span></div>'; return }
+var xc = {
+    st: {
+        PK07: {
+            b: {
+                w: 20,
+                s: 45,
+                b: 13,
+                l: 8
+            },
+            e: {
+                s: 32,
+                w: 17,
+                l: 6,
+                u: 3,
+                b: 23
+            }
+        },
+        PK16: {
+            b: {
+                s: 311,
+                w: 201,
+                b: 108,
+                l: 59,
+                u: 8
+            },
+            e: {
+                w: 211,
+                s: 329,
+                l: 45,
+                b: 138,
+                u: 8
+            }
+        },
+        PK19: {
+            b: {
+                w: 29,
+                s: 49,
+                b: 3,
+                l: 6
+            },
+            e: {
+                s: 29,
+                w: 32,
+                l: 10,
+                u: 1
+            }
+        },
+        PK23: {
+            b: {
+                s: 42,
+                w: 9,
+                l: 9,
+                u: 1,
+                b: 17
+            },
+            e: {
+                s: 55,
+                l: 10,
+                w: 5,
+                u: 1
+            }
+        },
+        PK04: {
+            b: {
+                s: 27,
+                w: 5,
+                b: 9
+            },
+            e: {
+                s: 24,
+                w: 7,
+                b: 3,
+                l: 2
+            }
+        },
+        PK01: {
+            b: {
+                w: 44,
+                b: 174,
+                s: 94,
+                l: 19,
+                u: 1
+            },
+            e: {
+                s: 94,
+                w: 65,
+                u: 2,
+                b: 66,
+                l: 11
+            }
+        },
+        PK25: {
+            b: {
+                s: 110,
+                l: 10,
+                w: 20,
+                u: 2,
+                b: 3
+            },
+            e: {
+                s: 132,
+                l: 12,
+                w: 21,
+                u: 1
+            }
+        },
+        PK24: {
+            b: {
+                s: 40,
+                w: 47,
+                l: 3,
+                u: 1
+            },
+            e: {
+                s: 45,
+                w: 29,
+                l: 5,
+                u: 1
+            }
+        },
+        PK08: {
+            b: {
+                w: 39,
+                s: 54,
+                u: 21,
+                b: 16,
+                l: 3
+            },
+            e: {
+                s: 64,
+                l: 20,
+                w: 34,
+                b: 39,
+                u: 2
+            }
+        },
+        PK10: {
+            b: {
+                w: 46,
+                s: 57,
+                l: 5,
+                b: 6,
+                u: 1
+            },
+            e: {
+                w: 52,
+                s: 69,
+                l: 1,
+                b: 3
+            }
+        },
+        PK05: {
+            b: {
+                s: 63,
+                w: 60,
+                b: 84,
+                l: 2
+            },
+            e: {
+                s: 24,
+                b: 172,
+                w: 40,
+                l: 4,
+                u: 2
+            }
+        },
+        MT01: {
+            b: {
+                w: 8,
+                b: 3,
+                s: 6
+            },
+            e: {
+                w: 13,
+                s: 12,
+                b: 3,
+                l: 1
+            }
+        },
+        PK12: {
+            b: {
+                w: 28,
+                s: 18,
+                l: 2,
+                u: 1
+            },
+            e: {
+                w: 20,
+                s: 14,
+                l: 3
+            }
+        },
+        PK30: {
+            b: {
+                s: 30,
+                w: 55,
+                l: 4,
+                b: 4
+            },
+            e: {
+                s: 63,
+                w: 87,
+                u: 4,
+                l: 2
+            }
+        },
+        PK22: {
+            b: {
+                s: 40,
+                w: 48,
+                l: 5
+            },
+            e: {
+                w: 26,
+                s: 34,
+                l: 4
+            }
+        },
+        PK03: {
+            b: {
+                l: 3,
+                s: 10,
+                w: 5
+            },
+            e: {
+                w: 9,
+                s: 8,
+                l: 3
+            }
+        },
+        PK29: {
+            b: {
+                s: 73,
+                l: 16,
+                b: 10,
+                w: 18,
+                u: 3
+            },
+            e: {
+                s: 76,
+                l: 15,
+                w: 18,
+                b: 11,
+                u: 1
+            }
+        },
+        PK21: {
+            b: {
+                s: 35,
+                l: 4,
+                w: 10,
+                u: 2
+            },
+            e: {
+                s: 42,
+                l: 13,
+                w: 14,
+                u: 1
+            }
+        },
+        PK06: {
+            b: {
+                w: 21,
+                b: 84,
+                s: 7,
+                l: 2
+            },
+            e: {
+                w: 15,
+                b: 41,
+                s: 10,
+                u: 20,
+                l: 3
+            }
+        },
+        PK02: {
+            b: {
+                s: 26,
+                u: 1,
+                l: 7,
+                w: 2
+            },
+            e: {
+                s: 13,
+                l: 2,
+                w: 2
+            }
+        },
+        PK13: {
+            b: {
+                s: 23,
+                w: 11,
+                u: 1,
+                l: 1
+            },
+            e: {
+                w: 13,
+                s: 15,
+                l: 2
+            }
+        },
+        PK26: {
+            b: {
+                s: 27,
+                u: 1,
+                w: 6,
+                l: 2
+            },
+            e: {
+                w: 6,
+                s: 19,
+                u: 1,
+                l: 1
+            }
+        },
+        PK09: {
+            b: {
+                w: 14,
+                s: 7,
+                l: 2,
+                b: 6
+            },
+            e: {
+                b: 19,
+                w: 11,
+                s: 16,
+                l: 2
+            }
+        },
+        PK27: {
+            b: {
+                s: 7,
+                w: 2,
+                l: 1
+            },
+            e: {
+                s: 9,
+                w: 12,
+                u: 2,
+                l: 1
+            }
+        },
+        PK14: {
+            b: {
+                s: 70,
+                u: 2,
+                l: 14,
+                w: 15,
+                b: 6
+            },
+            e: {
+                s: 57,
+                l: 11,
+                w: 13
+            }
+        },
+        PK11: {
+            b: {
+                w: 31,
+                s: 28,
+                l: 10,
+                u: 2
+            },
+            e: {
+                w: 28,
+                s: 27,
+                l: 4
+            }
+        },
+        MT02: {
+            b: {
+                s: 11
+            },
+            e: {
+                s: 19,
+                l: 1,
+                w: 1
+            }
+        },
+        PK18: {
+            b: {
+                w: 8,
+                s: 11
+            },
+            e: {
+                s: 13,
+                l: 2,
+                w: 4
+            }
+        },
+        PK20: {
+            b: {
+                s: 42,
+                l: 6,
+                w: 15
+            },
+            e: {
+                s: 27,
+                l: 5,
+                w: 19
+            }
+        },
+        PK28: {
+            b: {
+                s: 21,
+                w: 14
+            },
+            e: {
+                w: 3,
+                l: 2,
+                s: 6,
+                b: 1
+            }
+        },
+        PK15: {
+            b: {
+                u: 2,
+                w: 9,
+                s: 9,
+                l: 2
+            },
+            e: {
+                s: 13,
+                w: 11
+            }
+        },
+        PK17: {
+            b: {
+                w: 7,
+                l: 1,
+                s: 14
+            },
+            e: {
+                w: 9,
+                s: 17,
+                l: 3
+            }
+        }
+    },
+    meta: {
+        d0: "2026-10-01",
+        d1: "2026-10-29",
+        total: 3056,
+        rows: 2540,
+        missing: ["2026-10-26"],
+        groups: [
+            ["2026-10-17", "17:01", "PK01", "PK05", 20],
+            ["2026-10-17", "17:11", "PK01", "PK05", 35],
+            ["2026-10-17", "17:22", "PK01", "PK05", 15],
+            ["2026-10-17", "17:31", "PK01", "PK05", 20],
+            ["2026-10-23", "17:54", "PK08", "PK06", 19],
+            ["2026-10-27", "09:17", "PK05", "PK25", 30]
+        ]
+    }
+};
+
+function zm(r) {
+    let e = {},
+        t = new Set,
+        n = 0,
+        i = [];
+    r.forEach(a => {
+        n += a.n, t.add(a.d), ["b", "e"].forEach(l => {
+            let c = a[l];
+            if (!c) return;
+            let h = e[c] = e[c] || {
+                b: {},
+                e: {}
+            };
+            h[l][a.y] = (h[l][a.y] || 0) + a.n
+        }), a.n >= 15 && i.push([a.d, a.t || "", a.b, a.e || "", a.n])
+    });
+    let s = [...t].sort(),
+        o = [];
+    for (let a = new Date(s[0] + "T00:00:00");; a.setDate(a.getDate() + 1)) {
+        let l = a.getFullYear() + "-" + String(a.getMonth() + 1).padStart(2, "0") + "-" + String(a.getDate()).padStart(2, "0");
+        if (t.has(l) || o.push(l), l >= s[s.length - 1]) break
+    }
+    return i.sort((a, l) => a[0] + a[1] < l[0] + l[1] ? -1 : 1), {
+        st: e,
+        meta: {
+            d0: s[0],
+            d1: s[s.length - 1],
+            total: n,
+            rows: r.length,
+            missing: o,
+            groups: i
+        }
+    }
+}
+var Gn = window.PKSP && window.PKSP.length ? zm(window.PKSP) : xc;
+ot.legacyMode = !1;
+var Fm = '"IBM Plex Sans Thai","Noto Sans Thai","Leelawadee UI","Sukhumvit Set",Tahoma,sans-serif',
+    Om = ["", "\u0E21.\u0E04.", "\u0E01.\u0E1E.", "\u0E21\u0E35.\u0E04.", "\u0E40\u0E21.\u0E22.", "\u0E1E.\u0E04.", "\u0E21\u0E34.\u0E22.", "\u0E01.\u0E04.", "\u0E2A.\u0E04.", "\u0E01.\u0E22.", "\u0E15.\u0E04.", "\u0E1E.\u0E22.", "\u0E18.\u0E04."],
+    br = r => {
+        let [e, t, n] = r.split("-").map(Number);
+        return n + " " + Om[t] + " " + (e + 543) % 100
+    },
+    yo = ["", "\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E23\u0E32\u0E0A\u0E01\u0E32\u0E23\u0E19\u0E19\u0E17\u0E1A\u0E38\u0E23\u0E35", "\u0E41\u0E04\u0E23\u0E32\u0E22", "\u0E2A\u0E19\u0E32\u0E21\u0E1A\u0E34\u0E19\u0E19\u0E49\u0E33", "\u0E2A\u0E32\u0E21\u0E31\u0E04\u0E04\u0E35", "\u0E01\u0E23\u0E21\u0E0A\u0E25\u0E1B\u0E23\u0E30\u0E17\u0E32\u0E19", "\u0E41\u0E22\u0E01\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14", "\u0E40\u0E25\u0E35\u0E48\u0E22\u0E07\u0E40\u0E21\u0E37\u0E2D\u0E07\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14", "\u0E41\u0E08\u0E49\u0E07\u0E27\u0E31\u0E12\u0E19\u0E30-\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14 28", "\u0E28\u0E23\u0E35\u0E23\u0E31\u0E0A", "\u0E40\u0E21\u0E37\u0E2D\u0E07\u0E17\u0E2D\u0E07\u0E18\u0E32\u0E19\u0E35", "\u0E41\u0E08\u0E49\u0E07\u0E27\u0E31\u0E12\u0E19\u0E30 14", "\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E23\u0E32\u0E0A\u0E01\u0E32\u0E23\u0E40\u0E09\u0E25\u0E34\u0E21\u0E1E\u0E23\u0E30\u0E40\u0E01\u0E35\u0E22\u0E23\u0E15\u0E34", "\u0E42\u0E17\u0E23\u0E04\u0E21\u0E19\u0E32\u0E04\u0E21\u0E41\u0E2B\u0E48\u0E07\u0E0A\u0E32\u0E15\u0E34", "\u0E2B\u0E25\u0E31\u0E01\u0E2A\u0E35\u0E48", "\u0E23\u0E32\u0E0A\u0E20\u0E31\u0E0F\u0E1E\u0E23\u0E30\u0E19\u0E04\u0E23", "\u0E27\u0E31\u0E14\u0E1E\u0E23\u0E30\u0E28\u0E23\u0E35\u0E21\u0E2B\u0E32\u0E18\u0E32\u0E15\u0E38", "\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32 3", "\u0E25\u0E32\u0E14\u0E1B\u0E25\u0E32\u0E40\u0E04\u0E49\u0E32", "\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32 \u0E01\u0E21.4", "\u0E21\u0E31\u0E22\u0E25\u0E32\u0E20", "\u0E27\u0E31\u0E0A\u0E23\u0E1E\u0E25", "\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32 \u0E01\u0E21.6", "\u0E04\u0E39\u0E49\u0E1A\u0E2D\u0E19", "\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32 \u0E01\u0E21.9", "\u0E27\u0E07\u0E41\u0E2B\u0E27\u0E19\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32", "\u0E19\u0E1E\u0E23\u0E31\u0E15\u0E19\u0E4C", "\u0E1A\u0E32\u0E07\u0E0A\u0E31\u0E19", "\u0E40\u0E28\u0E23\u0E29\u0E10\u0E1A\u0E38\u0E15\u0E23\u0E1A\u0E33\u0E40\u0E1E\u0E47\u0E0D", "\u0E15\u0E25\u0E32\u0E14\u0E21\u0E35\u0E19\u0E1A\u0E38\u0E23\u0E35", "\u0E21\u0E35\u0E19\u0E1A\u0E38\u0E23\u0E35"],
+    Ri = [
+        ["w", "\u0E27\u0E35\u0E25\u0E41\u0E0A\u0E23\u0E4C", 3902463],
+        ["l", "Birdy Slow \u0E02\u0E2D\u0E27\u0E35\u0E25\u0E41\u0E0A\u0E23\u0E4C\u0E20\u0E32\u0E22\u0E2B\u0E25\u0E31\u0E07", 10185727],
+        ["s", "Birdy Slow", 16747050],
+        ["b", "\u0E1E\u0E34\u0E40\u0E28\u0E29\u0E15\u0E32", 2282394],
+        ["u", "\u0E2D\u0E37\u0E48\u0E19 \u0E46", 11055293]
+    ],
+    Um = [{
+        s: 5,
+        k: "blind",
+        t: "\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E1E\u0E31\u0E12\u0E19\u0E32\u0E2A\u0E21\u0E23\u0E23\u0E16\u0E20\u0E32\u0E1E\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14",
+        d: "\u0E21\u0E39\u0E25\u0E19\u0E34\u0E18\u0E34\u0E0A\u0E48\u0E27\u0E22\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14\u0E41\u0E2B\u0E48\u0E07\u0E1B\u0E23\u0E30\u0E40\u0E17\u0E28\u0E44\u0E17\u0E22 \u0E0B.\u0E15\u0E34\u0E27\u0E32\u0E19\u0E19\u0E17\u0E4C-\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14 1 \u0E43\u0E01\u0E25\u0E49\u0E01\u0E23\u0E21\u0E0A\u0E25\u0E1B\u0E23\u0E30\u0E17\u0E32\u0E19 \u0E1D\u0E36\u0E01\u0E2D\u0E32\u0E0A\u0E35\u0E1E\u0E19\u0E27\u0E14\u0E41\u0E1C\u0E19\u0E44\u0E17\u0E22\u0E43\u0E2B\u0E49\u0E1C\u0E39\u0E49\u0E0A\u0E32\u0E22\u0E1E\u0E34\u0E40\u0E28\u0E29\u0E15\u0E32\u0E2D\u0E32\u0E22\u0E38 15 \u0E16\u0E36\u0E07 45 \u0E1B\u0E35 \u0E44\u0E21\u0E48\u0E40\u0E2A\u0E35\u0E22\u0E04\u0E48\u0E32\u0E43\u0E0A\u0E49\u0E08\u0E48\u0E32\u0E22 \u0E2B\u0E25\u0E31\u0E01\u0E2A\u0E39\u0E15\u0E23 2 \u0E1B\u0E35 \u0E21\u0E35\u0E2B\u0E2D\u0E1E\u0E31\u0E01",
+        why: "b"
+    }, {
+        s: 5,
+        k: "school",
+        t: "\u0E42\u0E23\u0E07\u0E40\u0E23\u0E35\u0E22\u0E19\u0E28\u0E23\u0E35\u0E2A\u0E31\u0E07\u0E27\u0E32\u0E25\u0E22\u0E4C",
+        d: "\u0E42\u0E23\u0E07\u0E40\u0E23\u0E35\u0E22\u0E19\u0E2A\u0E33\u0E2B\u0E23\u0E31\u0E1A\u0E40\u0E14\u0E47\u0E01\u0E1E\u0E34\u0E01\u0E32\u0E23\u0E17\u0E32\u0E07\u0E23\u0E48\u0E32\u0E07\u0E01\u0E32\u0E22 \u0E2D\u0E22\u0E39\u0E48\u0E15\u0E34\u0E14\u0E01\u0E31\u0E1A\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E1E\u0E31\u0E12\u0E19\u0E32\u0E2A\u0E21\u0E23\u0E23\u0E16\u0E20\u0E32\u0E1E\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14 \u0E16\u0E19\u0E19\u0E15\u0E34\u0E27\u0E32\u0E19\u0E19\u0E17\u0E4C",
+        why: "w"
+    }, {
+        s: 5,
+        k: "hosp",
+        t: "\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E01\u0E32\u0E23\u0E41\u0E1E\u0E17\u0E22\u0E4C\u0E1B\u0E31\u0E0D\u0E0D\u0E32\u0E19\u0E31\u0E19\u0E17\u0E20\u0E34\u0E01\u0E02\u0E38 \u0E0A\u0E25\u0E1B\u0E23\u0E30\u0E17\u0E32\u0E19",
+        d: "\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E01\u0E32\u0E23\u0E41\u0E1E\u0E17\u0E22\u0E4C\u0E02\u0E2D\u0E07\u0E04\u0E13\u0E30\u0E41\u0E1E\u0E17\u0E22\u0E28\u0E32\u0E2A\u0E15\u0E23\u0E4C \u0E21\u0E28\u0E27 \u0E2A\u0E16\u0E32\u0E19\u0E35\u0E01\u0E23\u0E21\u0E0A\u0E25\u0E1B\u0E23\u0E30\u0E17\u0E32\u0E19\u0E43\u0E2B\u0E49\u0E1A\u0E23\u0E34\u0E01\u0E32\u0E23\u0E42\u0E14\u0E22\u0E15\u0E23\u0E07",
+        why: "w"
+    }, {
+        s: 6,
+        k: "blind",
+        t: "\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E1E\u0E31\u0E12\u0E19\u0E32\u0E2D\u0E32\u0E0A\u0E35\u0E1E\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14",
+        d: "\u0E21\u0E39\u0E25\u0E19\u0E34\u0E18\u0E34\u0E0A\u0E48\u0E27\u0E22\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14\u0E41\u0E2B\u0E48\u0E07\u0E1B\u0E23\u0E30\u0E40\u0E17\u0E28\u0E44\u0E17\u0E22 \u0E0B.\u0E1E\u0E23\u0E30\u0E21\u0E2B\u0E32\u0E01\u0E32\u0E23\u0E38\u0E13\u0E22\u0E4C \u0E15.\u0E1A\u0E49\u0E32\u0E19\u0E43\u0E2B\u0E21\u0E48 \u0E2D.\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14 (\u0E22\u0E31\u0E07\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E22\u0E37\u0E19\u0E22\u0E31\u0E19\u0E27\u0E48\u0E32\u0E43\u0E01\u0E25\u0E49\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E44\u0E2B\u0E19\u0E17\u0E35\u0E48\u0E2A\u0E38\u0E14 \u0E27\u0E32\u0E07\u0E44\u0E27\u0E49\u0E22\u0E48\u0E32\u0E19\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14)",
+        why: "b",
+        approx: !0
+    }, {
+        s: 2,
+        k: "hosp",
+        t: "\u0E2A\u0E16\u0E32\u0E1A\u0E31\u0E19\u0E42\u0E23\u0E04\u0E17\u0E23\u0E27\u0E07\u0E2D\u0E01",
+        d: "\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E41\u0E04\u0E23\u0E32\u0E22\u0E15\u0E31\u0E49\u0E07\u0E2D\u0E22\u0E39\u0E48\u0E1A\u0E23\u0E34\u0E40\u0E27\u0E13\u0E14\u0E49\u0E32\u0E19\u0E2B\u0E19\u0E49\u0E32\u0E2A\u0E16\u0E32\u0E1A\u0E31\u0E19\u0E42\u0E23\u0E04\u0E17\u0E23\u0E27\u0E07\u0E2D\u0E01 \u0E16\u0E19\u0E19\u0E15\u0E34\u0E27\u0E32\u0E19\u0E19\u0E17\u0E4C",
+        why: "w"
+    }, {
+        s: 1,
+        k: "link",
+        t: "\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19\u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E21\u0E48\u0E27\u0E07",
+        d: "\u0E17\u0E32\u0E07\u0E40\u0E14\u0E34\u0E19\u0E25\u0E2D\u0E22\u0E1F\u0E49\u0E32\u0E44\u0E1B\u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E21\u0E48\u0E27\u0E07 \u0E15\u0E48\u0E2D\u0E44\u0E1B\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E01\u0E23\u0E30\u0E17\u0E23\u0E27\u0E07\u0E2A\u0E32\u0E18\u0E32\u0E23\u0E13\u0E2A\u0E38\u0E02 \u0E43\u0E01\u0E25\u0E49\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E28\u0E23\u0E35\u0E18\u0E31\u0E0D\u0E0D\u0E32",
+        why: "w"
+    }, {
+        s: 14,
+        k: "link",
+        t: "\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19\u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E41\u0E14\u0E07",
+        d: "\u0E17\u0E32\u0E07\u0E40\u0E14\u0E34\u0E19\u0E25\u0E2D\u0E22\u0E1F\u0E49\u0E32\u0E44\u0E1B\u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E41\u0E14\u0E07 \u0E2A\u0E16\u0E32\u0E19\u0E35\u0E2B\u0E25\u0E31\u0E01\u0E2A\u0E35\u0E48",
+        why: "s"
+    }, {
+        s: 16,
+        k: "link",
+        t: "\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19 BTS \u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E40\u0E02\u0E35\u0E22\u0E27",
+        d: "\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19\u0E2A\u0E32\u0E22\u0E43\u0E19\u0E1E\u0E37\u0E49\u0E19\u0E17\u0E35\u0E48\u0E0A\u0E33\u0E23\u0E30\u0E04\u0E48\u0E32\u0E42\u0E14\u0E22\u0E2A\u0E32\u0E23 \u0E21\u0E35\u0E17\u0E32\u0E07\u0E40\u0E14\u0E34\u0E19\u0E25\u0E2D\u0E22\u0E1F\u0E49\u0E32\u0E44\u0E1B\u0E42\u0E25\u0E15\u0E31\u0E2A\u0E2B\u0E25\u0E31\u0E01\u0E2A\u0E35\u0E48 \u0E27\u0E31\u0E14\u0E1E\u0E23\u0E30\u0E28\u0E23\u0E35\u0E21\u0E2B\u0E32\u0E18\u0E32\u0E15\u0E38 \u0E41\u0E25\u0E30\u0E2A\u0E33\u0E19\u0E31\u0E01\u0E07\u0E32\u0E19\u0E40\u0E02\u0E15\u0E1A\u0E32\u0E07\u0E40\u0E02\u0E19 \u0E15\u0E48\u0E2D BTS \u0E44\u0E1B\u0E17\u0E32\u0E07\u0E04\u0E39\u0E04\u0E15\u0E16\u0E36\u0E07\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E20\u0E39\u0E21\u0E34\u0E1E\u0E25\u0E2D\u0E14\u0E38\u0E25\u0E22\u0E40\u0E14\u0E0A",
+        why: "w"
+    }, {
+        s: 24,
+        k: "hosp",
+        t: "\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E2A\u0E34\u0E19\u0E41\u0E1E\u0E17\u0E22\u0E4C",
+        d: "\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32 \u0E01\u0E21.9 \u0E2D\u0E22\u0E39\u0E48\u0E43\u0E01\u0E25\u0E49\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E2A\u0E34\u0E19\u0E41\u0E1E\u0E17\u0E22\u0E4C",
+        why: "s"
+    }, {
+        s: 26,
+        k: "hosp",
+        t: "\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E19\u0E1E\u0E23\u0E31\u0E15\u0E19\u0E23\u0E32\u0E0A\u0E18\u0E32\u0E19\u0E35",
+        d: "\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E19\u0E1E\u0E23\u0E31\u0E15\u0E19\u0E4C \u0E2D\u0E22\u0E39\u0E48\u0E43\u0E01\u0E25\u0E49\u0E0B\u0E2D\u0E22\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32 103/1 \u0E41\u0E25\u0E30\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E19\u0E1E\u0E23\u0E31\u0E15\u0E19\u0E23\u0E32\u0E0A\u0E18\u0E32\u0E19\u0E35",
+        why: "s"
+    }],
+    Er = {
+        blind: ["\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14", 2282394, "\u0E15\u0E32"],
+        school: ["\u0E42\u0E23\u0E07\u0E40\u0E23\u0E35\u0E22\u0E19", 3902463, "\u0E23.\u0E23."],
+        hosp: ["\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25", 16731501, "+"],
+        link: ["\u0E08\u0E38\u0E14\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19\u0E2A\u0E32\u0E22", 16761418, "\u21C4"]
+    },
+    at = document.getElementById("c"),
+    us = new ho({
+        canvas: at,
+        antialias: !0
+    });
+us.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+us.toneMapping = lo;
+us.toneMappingExposure = 1.05;
+var wt = new js;
+wt.background = new be(330008);
+wt.fog = new $s(330008, 60, 140);
+var Lt = new vt(36, 1, .1, 400),
+    pt = new mr(Lt, at);
+pt.enableDamping = !0;
+pt.dampingFactor = .08;
+pt.screenSpacePanning = !1;
+pt.listenToKeyEvents(window);
+pt.keyPanSpeed = 22;
+pt.minDistance = 8;
+pt.maxDistance = 140;
+pt.maxPolarAngle = 1.3;
+pt.minPolarAngle = .3;
+wt.add(new cr(10271999, 660016, .8));
+var _c = new rs(16771012, 1.4);
+_c.position.set(14, 30, 20);
+wt.add(_c);
+var yc = new rs(4029951, .9);
+yc.position.set(-20, 12, -14);
+wt.add(yc);
+var Ar = new dr(200, 100, 2843647, 1256034);
+Ar.material.transparent = !0;
+Ar.material.opacity = .28;
+Ar.position.y = -.6;
+wt.add(Ar);
+var Bm = [
+        [-40, 6],
+        [-36, -2],
+        [-30, -6],
+        [-20, -8],
+        [-8, -8],
+        [2, -6],
+        [10, -2],
+        [16, 4],
+        [24, 8],
+        [34, 9],
+        [42, 6]
+    ],
+    vo = new Mi(Bm.map(r => new C(r[0], 0, r[1])), !1, "catmullrom", .3),
+    Xn = [null];
+for (let r = 1; r <= 30; r++) Xn.push(vo.getPointAt((r - 1) / 29));
+var vc = new We(new wi(vo, 300, .32, 12, !1), new vn({
+    color: 16727447,
+    emissive: 16719747,
+    emissiveIntensity: .7,
+    roughness: .3
+}));
+vc.position.y = .2;
+wt.add(vc);
+var bc = new We(new wi(vo, 300, .9, 10, !1), new $t({
+    color: 16727447,
+    transparent: !0,
+    opacity: .08,
+    depthWrite: !1
+}));
+bc.position.y = .2;
+wt.add(bc);
+var xo = Xn[10].clone(),
+    km = new Mi([xo, xo.clone().add(new C(1.5, 0, 4)), xo.clone().add(new C(4, 0, 7))]),
+    Mc = new We(new wi(km, 60, .22, 10, !1), new vn({
+        color: 16743615,
+        emissive: 16727447,
+        emissiveIntensity: .4
+    }));
+Mc.position.y = .2;
+wt.add(Mc);
+
+function wr(r, e) {
+    e = e || {};
+    let t = e.size || 44,
+        n = 22,
+        i = document.createElement("canvas"),
+        s = i.getContext("2d"),
+        o = (e.weight || 700) + " " + t + "px " + Fm;
+    s.font = o;
+    let a = Math.ceil(s.measureText(r).width) + n * 2;
+    i.width = a, i.height = t + 30, e.bg && (s.fillStyle = e.bg, s.beginPath(), s.roundRect(2, 2, a - 4, i.height - 4, i.height / 2 - 2), s.fill(), e.stroke && (s.strokeStyle = e.stroke, s.lineWidth = 3, s.stroke())), s.font = o, s.fillStyle = e.color || "#fff", s.textAlign = "center", s.textBaseline = "middle", s.fillText(r, a / 2, i.height / 2 + 2);
+    let l = new tr(i);
+    l.encoding = Be;
+    let c = new er(new es({
+        map: l,
+        transparent: !0,
+        depthWrite: !1,
+        depthTest: !e.front
+    }));
+    e.front && (c.renderOrder = 20);
+    let h = e.scale || .012;
+    return c.scale.set(i.width * h, i.height * h, 1), c
+}
+var cs = [],
+    Li = [],
+    Vm = r => Object.values(r || {}).reduce((e, t) => e + t, 0),
+    wc = r => {
+        let e = Gn.st["PK" + String(r).padStart(2, "0")] || {
+                b: {},
+                e: {}
+            },
+            t = {};
+        return Ri.forEach(n => t[n[0]] = (e.b[n[0]] || 0) + (e.e[n[0]] || 0)), {
+            d: e,
+            t,
+            all: Vm(t)
+        }
+    },
+    Hm = Math.max(...Array.from({
+        length: 30
+    }, (r, e) => wc(e + 1).all)),
+    Gm = 14;
+for (let r = 1; r <= 30; r++) {
+    let e = Xn[r],
+        t = "PK" + String(r).padStart(2, "0"),
+        n = wc(r),
+        i = new on;
+    i.position.copy(e), wt.add(i);
+    let s = new We(new is(.75, .85, .35, 32), new vn({
+        color: 16777215,
+        emissive: 16743615,
+        emissiveIntensity: .25,
+        roughness: .4
+    }));
+    s.position.y = .25, i.add(s);
+    let o = .45,
+        a = [];
+    Ri.forEach(h => {
+        let d = n.t[h[0]];
+        if (!d) return;
+        let u = d / Hm * Gm,
+            m = new be(h[2]),
+            g = new gr(1, 1, 1, 2, .08);
+        g.translate(0, .5, 0);
+        let p = new We(g, new ar({
+            color: m,
+            roughness: .28,
+            clearcoat: 1,
+            emissive: m,
+            emissiveIntensity: .25
+        }));
+        p.position.y = o, p.userData = {
+            h: u,
+            y0: o,
+            st: r,
+            ty: h[0]
+        }, p.scale.y = .001, i.add(p), a.push(p), cs.push(p), o += u
+    });
+    let l = wr(t, {
+        size: 34,
+        color: "#ffd6ea",
+        scale: .011
+    });
+    l.position.set(0, -.2, 1.6), i.add(l);
+    let c = wr(n.all.toLocaleString() + " \u0E04\u0E19", {
+        size: 38,
+        color: "#fff",
+        bg: "rgba(10,25,60,.75)",
+        scale: .0105,
+        front: !0
+    });
+    c.visible = n.all >= 150, i.add(c), s.userData = {
+        st: r
+    }, cs.push(s), Li.push({
+        i: r,
+        g: i,
+        segs: a,
+        num: c,
+        top: o,
+        info: n,
+        code: t
+    })
+}
+var bo = [],
+    hs = {};
+Um.forEach(r => {
+    (hs[r.s] = hs[r.s] || []).push(r)
+});
+Object.keys(hs).forEach(r => {
+    let e = hs[r],
+        t = Xn[r];
+    e.forEach((n, i) => {
+        let s = r <= 11 ? -1 : 1,
+            o = new C((i - (e.length - 1) / 2) * 3.4, 0, s * (5.5 + i * 2.2)),
+            a = t.clone().add(o),
+            [l, c, h] = Er[n.k],
+            d = new on;
+        d.position.copy(a), wt.add(d);
+        let u = 2.9 + i * 1.3,
+            m = new We(new is(.05, .05, u - .3, 8), new $t({
+                color: c,
+                transparent: !0,
+                opacity: .7
+            }));
+        m.position.y = (u - .3) / 2, d.add(m);
+        let g = new We(new rr(.55, 24, 16), new vn({
+            color: c,
+            emissive: c,
+            emissiveIntensity: .8
+        }));
+        g.position.y = u, d.add(g);
+        let p = new We(new sr(.6, .85, 40), new $t({
+            color: c,
+            transparent: !0,
+            opacity: .7,
+            side: Jt
+        }));
+        p.rotation.x = -Math.PI / 2, p.position.y = .02, d.add(p);
+        let f = wr(h, {
+            size: 44,
+            color: "#081028",
+            scale: .011,
+            front: !0
+        });
+        f.position.y = u, d.add(f);
+        let x = wr(n.t + (n.approx ? " (\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07\u0E42\u0E14\u0E22\u0E1B\u0E23\u0E30\u0E21\u0E32\u0E13)" : ""), {
+            size: 32,
+            color: "#fff",
+            bg: "rgba(12,24,58,.85)",
+            stroke: "#" + c.toString(16).padStart(6, "0"),
+            scale: .0095,
+            front: !0
+        });
+        x.position.y = u + 1.2, d.add(x);
+        let S = new rt().setFromPoints([new C(0, .05, 0), t.clone().sub(a).setY(.05)]);
+        d.add(new ns(S, new or({
+            color: c,
+            dashSize: .4,
+            gapSize: .3,
+            transparent: !0,
+            opacity: .8
+        })).computeLineDistances()), g.userData = {
+            poi: n
+        }, cs.push(g), bo.push({
+            g: d,
+            head: g,
+            ring: p,
+            lb: x,
+            p: n,
+            PH: u,
+            icon: f
+        })
+    })
+});
+var ds = new yr(us);
+ds.addPass(new vr(wt, Lt));
+var Sc = new Pi(new te(1, 1), .5, .5, .82);
+ds.addPass(Sc);
+ds.addPass(new Ci(gc));
+var Ke = document.getElementById("pop"),
+    Tc = document.getElementById("side"),
+    Wm = Object.fromEntries(Ri.map(r => [r[0], r[1]])),
+    Ec = Object.fromEntries(Ri.map(r => [r[0], "#" + r[2].toString(16).padStart(6, "0")]));
+
+function Ac(r) {
+    let e = Li[r - 1],
+        t = e.info.d,
+        n = Ri.filter(s => e.info.t[s[0]]).map(s => '<div class="lr"><span><i style="background:' + Ec[s[0]] + '"></i>' + s[1] + "</span><b>\u0E02\u0E36\u0E49\u0E19 " + (t.b[s[0]] || 0) + " / \u0E25\u0E07 " + (t.e[s[0]] || 0) + "</b></div>").join(""),
+        i = (hs[r] || []).map(s => '<div class="poi"><b>' + Er[s.k][0] + ": " + s.t + "</b><span>" + s.d + "</span></div>").join("");
+    return '<div class="pt">' + e.code + " " + yo[r] + '</div><div class="ps">\u0E02\u0E36\u0E49\u0E19\u0E41\u0E25\u0E30\u0E25\u0E07\u0E23\u0E27\u0E21 ' + e.info.all.toLocaleString() + " \u0E04\u0E19</div>" + n + stSummary(e.code) + (i ? '<div class="ph">\u0E2A\u0E16\u0E32\u0E19\u0E17\u0E35\u0E48\u0E43\u0E01\u0E25\u0E49\u0E2A\u0E16\u0E32\u0E19\u0E35</div>' + i : '<div class="ph muted">\u0E22\u0E31\u0E07\u0E44\u0E21\u0E48\u0E1E\u0E1A\u0E2A\u0E16\u0E32\u0E19\u0E17\u0E35\u0E48\u0E17\u0E35\u0E48\u0E22\u0E37\u0E19\u0E22\u0E31\u0E19\u0E44\u0E14\u0E49\u0E43\u0E01\u0E25\u0E49\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E19\u0E35\u0E49</div>')
+}
+
+function _o(r, e, t) {
+    Ke.innerHTML = '<button class="px" aria-label="\u0E1B\u0E34\u0E14">\xD7</button>' + r, Ke.style.display = "block", Ke.querySelector(".px").onclick = () => {
+        Ke.style.display = "none"
+    };
+    let n = at.getBoundingClientRect();
+    if (n.width < 700) {
+        Ke.style.left = n.left + 8 + "px", Ke.style.width = n.width - 16 + "px", Ke.style.maxWidth = "none", Ke.style.top = Math.max(n.top + 110, n.bottom - Ke.offsetHeight - 8) + "px", Ke.style.maxHeight = n.height - 120 + "px";
+        return
+    }
+    Ke.style.width = "", Ke.style.maxWidth = "", Ke.style.maxHeight = "";
+    let i = innerWidth,
+        s = innerHeight,
+        o = Ke.offsetWidth,
+        a = Ke.offsetHeight,
+        l = at.getBoundingClientRect();
+    Ke.style.left = Math.min(l.right - o - 12, Math.max(12, e + 14)) + "px", Ke.style.top = Math.min(s - a - 12, Math.max(70, t - a / 2)) + "px"
+}
+var Xm = Li.slice().sort((r, e) => e.info.all - r.info.all).slice(0, 6),
+    qm = Gn.meta.groups.map(r => br(r[0]) + " " + r[1] + " " + r[2] + " \u0E44\u0E1B " + r[3] + " " + r[4] + " \u0E04\u0E19").join("<br>");
+Tc.innerHTML = '<div class="sh">\u0E17\u0E33\u0E44\u0E21\u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E0A\u0E21\u0E1E\u0E39\u0E21\u0E35\u0E1C\u0E39\u0E49\u0E42\u0E14\u0E22\u0E2A\u0E32\u0E23\u0E1E\u0E34\u0E40\u0E28\u0E29\u0E40\u0E22\u0E2D\u0E30</div><div class="sp">\u0E02\u0E49\u0E2D\u0E21\u0E39\u0E25\u0E08\u0E32\u0E01\u0E43\u0E1A Check list ' + br(Gn.meta.d0) + " \u0E16\u0E36\u0E07 " + br(Gn.meta.d1) + " \u0E23\u0E27\u0E21 " + Gn.meta.total.toLocaleString() + " \u0E04\u0E19" + (Gn.meta.missing.length ? " (\u0E22\u0E31\u0E07\u0E44\u0E21\u0E48\u0E21\u0E35\u0E43\u0E1A\u0E27\u0E31\u0E19\u0E17\u0E35\u0E48 " + Gn.meta.missing.map(br).join(", ") + ")" : "") + ' \u0E04\u0E27\u0E32\u0E21\u0E2A\u0E39\u0E07\u0E41\u0E17\u0E48\u0E07 = \u0E02\u0E36\u0E49\u0E19\u0E1A\u0E27\u0E01\u0E25\u0E07\u0E17\u0E35\u0E48\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E19\u0E31\u0E49\u0E19</div><div class="why"><b>PK05 \u0E01\u0E23\u0E21\u0E0A\u0E25\u0E1B\u0E23\u0E30\u0E17\u0E32\u0E19 \u0E41\u0E25\u0E30\u0E22\u0E48\u0E32\u0E19\u0E1B\u0E32\u0E01\u0E40\u0E01\u0E23\u0E47\u0E14</b><span>\u0E21\u0E35\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E1D\u0E36\u0E01\u0E2D\u0E32\u0E0A\u0E35\u0E1E\u0E02\u0E2D\u0E07\u0E21\u0E39\u0E25\u0E19\u0E34\u0E18\u0E34\u0E0A\u0E48\u0E27\u0E22\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14 2 \u0E41\u0E2B\u0E48\u0E07 \u0E42\u0E23\u0E07\u0E40\u0E23\u0E35\u0E22\u0E19\u0E28\u0E23\u0E35\u0E2A\u0E31\u0E07\u0E27\u0E32\u0E25\u0E22\u0E4C \u0E41\u0E25\u0E30\u0E28\u0E39\u0E19\u0E22\u0E4C\u0E01\u0E32\u0E23\u0E41\u0E1E\u0E17\u0E22\u0E4C\u0E1B\u0E31\u0E0D\u0E0D\u0E32\u0E19\u0E31\u0E19\u0E17\u0E20\u0E34\u0E01\u0E02\u0E38 \u0E1E\u0E34\u0E40\u0E28\u0E29\u0E15\u0E32\u0E25\u0E07\u0E17\u0E35\u0E48 PK05 \u0E21\u0E32\u0E01\u0E17\u0E35\u0E48\u0E2A\u0E38\u0E14\u0E02\u0E2D\u0E07\u0E2A\u0E32\u0E22</span><a data-go="5">\u0E44\u0E1B\u0E14\u0E39 PK05</a></div><div class="why"><b>PK16 \u0E27\u0E31\u0E14\u0E1E\u0E23\u0E30\u0E28\u0E23\u0E35\u0E21\u0E2B\u0E32\u0E18\u0E32\u0E15\u0E38</b><span>\u0E08\u0E38\u0E14\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19 BTS \u0E2A\u0E32\u0E22\u0E2A\u0E35\u0E40\u0E02\u0E35\u0E22\u0E27 \u0E1C\u0E39\u0E49\u0E42\u0E14\u0E22\u0E2A\u0E32\u0E23\u0E1E\u0E34\u0E40\u0E28\u0E29\u0E21\u0E32\u0E01\u0E17\u0E35\u0E48\u0E2A\u0E38\u0E14\u0E17\u0E38\u0E01\u0E1B\u0E23\u0E30\u0E40\u0E20\u0E17 \u0E2A\u0E48\u0E27\u0E19\u0E2B\u0E19\u0E36\u0E48\u0E07\u0E15\u0E48\u0E2D\u0E44\u0E1B\u0E17\u0E32\u0E07\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E20\u0E39\u0E21\u0E34\u0E1E\u0E25\u0E2D\u0E14\u0E38\u0E25\u0E22\u0E40\u0E14\u0E0A</span><a data-go="16">\u0E44\u0E1B\u0E14\u0E39 PK16</a></div><div class="why"><b>\u0E1D\u0E31\u0E48\u0E07\u0E23\u0E32\u0E21\u0E2D\u0E34\u0E19\u0E17\u0E23\u0E32</b><span>\u0E43\u0E01\u0E25\u0E49\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E2A\u0E34\u0E19\u0E41\u0E1E\u0E17\u0E22\u0E4C (PK24) \u0E41\u0E25\u0E30\u0E42\u0E23\u0E07\u0E1E\u0E22\u0E32\u0E1A\u0E32\u0E25\u0E19\u0E1E\u0E23\u0E31\u0E15\u0E19\u0E23\u0E32\u0E0A\u0E18\u0E32\u0E19\u0E35 (PK26) Birdy Slow \u0E02\u0E36\u0E49\u0E19\u0E25\u0E07\u0E21\u0E32\u0E01</span><a data-go="24">\u0E44\u0E1B\u0E14\u0E39 PK24</a></div><div class="why"><b>\u0E27\u0E31\u0E19\u0E17\u0E35\u0E48\u0E21\u0E35\u0E01\u0E34\u0E08\u0E01\u0E23\u0E23\u0E21</b><span>\u0E04\u0E13\u0E30\u0E43\u0E2B\u0E0D\u0E48\u0E15\u0E31\u0E49\u0E07\u0E41\u0E15\u0E48 15 \u0E04\u0E19\u0E02\u0E36\u0E49\u0E19\u0E44\u0E1B<br>' + qm + '</span></div><div class="sh2">\u0E2A\u0E16\u0E32\u0E19\u0E35\u0E17\u0E35\u0E48\u0E21\u0E35\u0E21\u0E32\u0E01\u0E2A\u0E38\u0E14</div>' + Xm.map(r => '<a class="tp" data-go="' + r.i + '"><span>' + r.code + " " + yo[r.i] + "</span><b>" + r.info.all.toLocaleString() + "</b></a>").join("") + '<div class="note">\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07\u0E43\u0E19\u0E20\u0E32\u0E1E\u0E40\u0E1B\u0E47\u0E19\u0E41\u0E1C\u0E19\u0E1C\u0E31\u0E07\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E48\u0E32\u0E22 \u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E23\u0E30\u0E22\u0E30\u0E08\u0E23\u0E34\u0E07 \u0E2A\u0E16\u0E32\u0E19\u0E17\u0E35\u0E48\u0E22\u0E37\u0E19\u0E22\u0E31\u0E19\u0E08\u0E32\u0E01\u0E40\u0E27\u0E47\u0E1A\u0E21\u0E39\u0E25\u0E19\u0E34\u0E18\u0E34\u0E0A\u0E48\u0E27\u0E22\u0E04\u0E19\u0E15\u0E32\u0E1A\u0E2D\u0E14 Wikipedia \u0E41\u0E25\u0E30 Thai PBS \u0E2A\u0E48\u0E27\u0E19\u0E40\u0E2B\u0E15\u0E38\u0E1C\u0E25\u0E17\u0E35\u0E48\u0E42\u0E22\u0E07\u0E01\u0E31\u0E1A\u0E15\u0E31\u0E27\u0E40\u0E25\u0E02\u0E40\u0E1B\u0E47\u0E19\u0E01\u0E32\u0E23\u0E04\u0E32\u0E14\u0E01\u0E32\u0E23\u0E13\u0E4C\u0E02\u0E2D\u0E07\u0E1A\u0E2D\u0E21</div>';
+var Cc = Ri.map(r => '<span><i style="background:' + Ec[r[0]] + '"></i>' + r[1] + "</span>").join("") + Object.values(Er).map(r => '<span><i class="dot" style="background:#' + r[1].toString(16).padStart(6, "0") + '"></i>' + r[0] + "</span>").join("");
+document.getElementById("legend").innerHTML = Cc;
+Tc.insertAdjacentHTML("afterbegin", '<div class="leg2">' + Cc + "</div>");
+var Sr = new ur,
+    Wn = new te(9, 9),
+    Hn = null,
+    Mr = null,
+    Pc = -1e9,
+    hn = null;
+at.addEventListener("pointermove", r => {
+    let e = at.getBoundingClientRect();
+    Wn.x = (r.clientX - e.left) / e.width * 2 - 1, Wn.y = -(r.clientY - e.top) / e.height * 2 + 1
+});
+at.addEventListener("pointerleave", () => Wn.set(9, 9));
+at.addEventListener("pointerdown", r => {
+    Mr = [r.clientX, r.clientY]
+});
+at.addEventListener("pointerup", r => {
+    if (!Mr || Math.hypot(r.clientX - Mr[0], r.clientY - Mr[1]) > 6) return;
+    let e = at.getBoundingClientRect();
+    Wn.x = (r.clientX - e.left) / e.width * 2 - 1, Wn.y = -(r.clientY - e.top) / e.height * 2 + 1, Sr.setFromCamera(Wn, Lt);
+    let t = Sr.intersectObjects(cs, !1)[0];
+    if (!t) {
+        Ke.style.display = "none";
+        return
+    }
+    let n = t.object.userData;
+    if (n.poi) {
+        let i = n.poi;
+        _o('<div class="pt">' + i.t + '</div><div class="ps">' + Er[i.k][0] + " \u0E43\u0E01\u0E25\u0E49 PK" + String(i.s).padStart(2, "0") + " " + yo[i.s] + '</div><div class="pd">' + i.d + '</div><div class="ph">\u0E1C\u0E39\u0E49\u0E42\u0E14\u0E22\u0E2A\u0E32\u0E23\u0E17\u0E35\u0E48\u0E19\u0E48\u0E32\u0E08\u0E30\u0E40\u0E01\u0E35\u0E48\u0E22\u0E27\u0E02\u0E49\u0E2D\u0E07: ' + Wm[i.why] + "</div>", r.clientX, r.clientY)
+    } else if (n.od) _o(odHtml(n.od), r.clientX, r.clientY);
+    else n.st && _o(Ac(n.st), r.clientX, r.clientY)
+});
+
+function Mo(r, e) {
+    Pc = performance.now(), Ke.style.display = "none";
+    let t = r ? Xn[r].clone().setY(3.5).add(new C(0, 0, r <= 11 ? -2.5 : 2.5)) : new C(1, 2, -1),
+        n = r ? at.clientWidth / at.clientHeight < .9 ? 44 : 31 : Tr(),
+        i = r ? new C(.25, .75, .62).normalize() : new C(0, .78, .62).normalize();
+    hn = {
+        t0: performance.now(),
+        ft: pt.target.clone(),
+        fp: Lt.position.clone(),
+        t,
+        p: t.clone().add(i.multiplyScalar(n))
+    }, r && setTimeout(() => {
+        let s = Li[r - 1];
+        s.g.position.clone().setY(s.top / 2).project(Lt)
+    }, 0), document.querySelectorAll("#nav button").forEach(s => s.classList.toggle("on", +s.dataset.go === (r || 0))), r && setTimeout(() => {
+        let s = Xn[r].clone().setY(2);
+        s.project(Lt);
+        let o = at.getBoundingClientRect();
+        _o(Ac(r), o.left + (s.x + 1) / 2 * o.width + 40, o.top + (1 - s.y) / 2 * o.height)
+    }, 1450)
+}
+window.pkGo = Mo;
+document.addEventListener("click", r => {
+    let e = r.target.closest("[data-go]");
+    e && Mo(+e.dataset.go)
+});
+pt.addEventListener("start", () => {
+    Pc = performance.now(), hn = null, Ke.style.display = "none"
+});
+var Tr = () => {
+    let r = (at.clientWidth || innerWidth) / (at.clientHeight || innerHeight),
+        e = Lt.fov * Math.PI / 360,
+        t = Math.atan(Math.tan(e) * r);
+    return Math.max(52 / Math.tan(t), 22 / Math.tan(e))
+};
+
+function Rc() {
+    let r = at.clientWidth,
+        e = at.clientHeight;
+    us.setSize(r, e, !1), ds.setSize(r, e), Sc.setSize(r, e), Lt.aspect = r / e, Lt.updateProjectionMatrix(), wt.fog.near = Tr() * .9, wt.fog.far = Tr() * 2.2
+}
+addEventListener("resize", Rc);
+Rc();
+pt.target.set(0, 2, -1);
+Lt.position.copy(pt.target).add(new C(0, .78, .62).normalize().multiplyScalar(Tr() * 1.25));
+pt.update();
+Mo(0);
+var Ym = performance.now(),
+    Zm = r => 1 - Math.pow(1 - Math.min(1, Math.max(0, r)), 3);
+
+function Lc(r) {
+    if (requestAnimationFrame(Lc), window.PKPAUSE) { if (!Lc.drawn) { pt.update(), ds.render(), Lc.drawn = 1 } window.__pkTickReset && window.__pkTickReset(); return }
+    Lc.drawn = 1;
+    let e = (r - Ym) / 1e3;
+    if (Li.forEach(i => {
+            let s = Zm((e - .6 - i.i * .04) / 1.1),
+                o = .45;
+            i.segs.forEach(a => {
+                a.scale.y = Math.max(.001, a.userData.h * s), a.position.y = o, o += a.userData.h * s
+            }), i.num.position.set(0, o + 1, 0), i.num.material.opacity = s
+        }), bo.forEach((i, s) => {
+            i.head.position.y = i.PH + Math.sin(e * 2 + s) * .15, i.icon.position.y = i.head.position.y;
+            let o = (e * .5 + s * .27) % 1;
+            i.ring.scale.setScalar(1 + o * 1.2), i.ring.material.opacity = .7 * (1 - o)
+        }), hn) {
+        let i = Math.min(1, (r - hn.t0) / 1400),
+            s = i < .5 ? 4 * i * i * i : 1 - Math.pow(-2 * i + 2, 3) / 2;
+        pt.target.lerpVectors(hn.ft, hn.t, s), Lt.position.lerpVectors(hn.fp, hn.p, s), i >= 1 && (hn = null)
+    }
+    Sr.setFromCamera(Wn, Lt);
+    let t = Sr.intersectObjects(cs, !1)[0],
+        n = t ? t.object : null;
+    n !== Hn && (Hn && Hn.material && Hn.material.emissiveIntensity != null && Hn.userData.ty && (Hn.material.emissiveIntensity = Hn.userData.ty === "arc" ? .55 : .25), Hn = n, n && n.userData.ty && (n.material.emissiveIntensity = .9), at.style.cursor = n ? "pointer" : "grab"), window.__pkTick && window.__pkTick(r), pt.update(), ds.render()
+}
+requestAnimationFrame(Lc);
+
+/* ===== V8z (1 ธ.ค. 69): เส้นเดินทางจากสถานีขึ้นไปสถานีลง + เล่นย้อนดูทั้งวัน + สรุปปลายทางของแต่ละสถานี ===== */
+var PKR = (window.PKSP && window.PKSP.length) ? window.PKSP : [];
+var TYC = Object.fromEntries(Ri.map(r => [r[0], r[2]]));
+var MTP = { MT01: km.getPointAt(.55), MT02: km.getPointAt(1) };
+function stPos(c) { if (MTP[c]) return MTP[c].clone(); var i = +String(c).slice(2); return Xn[i] ? Xn[i].clone() : null }
+function stNum(c) { return MTP[c] ? 10 : +String(c).slice(2) }
+function stName(c) { return MTP[c] ? c : c + " " + (yo[+c.slice(2)] || "") }
+/* เส้นทางวิ่งจริงเป็นลำดับจุดสถานี (สาย MT แยกจาก PK10) */
+function route(b, e) {
+    var P = [], add = c => { var p = stPos(c); p && P.push(p) };
+    var bm = !!MTP[b], em = !!MTP[e], br = c => c === "MT01" ? ["MT01"] : ["MT01", "MT02"];
+    if (bm && em) { (b === "MT02" ? ["MT02", "MT01"] : ["MT01", "MT02"]).forEach(add); if (b === e) P = [stPos(b), stPos(b)]; return P }
+    var main = (x, y) => { var a = [], s = x <= y ? 1 : -1; for (var i = x; s > 0 ? i <= y : i >= y; i += s) a.push("PK" + String(i).padStart(2, "0")); return a };
+    if (bm) { br(b).reverse().forEach(add); main(10, stNum(e)).forEach(add); return P }
+    if (em) { main(stNum(b), 10).forEach(add); br(e).forEach(add); return P }
+    main(stNum(b), stNum(e)).forEach(add); return P
+}
+/* ---------- 1) คู่สถานีขึ้นและลง ---------- */
+var OD = {}, ODT = {};
+PKR.forEach(x => {
+    if (!x.b || !x.e || x.b === x.e) return;
+    var k = x.b + ">" + x.e, o = OD[k];
+    if (!o) { o = OD[k] = { b: x.b, e: x.e, n: 0, y: {}, h: {} }; (ODT[x.b] = ODT[x.b] || []).push(o) }
+    o.n += x.n; o.y[x.y] = (o.y[x.y] || 0) + x.n;
+    var hh = x.t ? x.t.slice(0, 2) : ""; if (hh) o.h[hh] = (o.h[hh] || 0) + x.n;
+});
+var ODL = Object.values(OD).sort((a, b) => b.n - a.n);
+var arcs = [], arcOn = true, arcTy = "all", ARCMAX = 40;
+function domTy(o, ty) { if (ty !== "all") return ty; var m = "u", v = -1; for (var k in o.y) if (o.y[k] > v) { v = o.y[k]; m = k } return m }
+function buildArcs() {
+    arcs.forEach(a => { wt.remove(a); a.geometry.dispose(); a.material.dispose(); var i = cs.indexOf(a); i >= 0 && cs.splice(i, 1) }); arcs = [];
+    if (!arcOn) return;
+    var L = ODL.map(o => ({ o: o, n: arcTy === "all" ? o.n : (o.y[arcTy] || 0) })).filter(x => x.n > 0).sort((a, b) => b.n - a.n).slice(0, ARCMAX);
+    if (!L.length) return;
+    var mx = L[0].n;
+    L.forEach(x => {
+        var a = stPos(x.o.b), b = stPos(x.o.e); if (!a || !b) return;
+        var d = a.distanceTo(b), mid = a.clone().add(b).multiplyScalar(.5);
+        mid.y += 2.5 + d * .35;
+        var side = stNum(x.o.b) <= stNum(x.o.e) ? -1 : 1; mid.z += side * Math.min(4, d * .08);
+        var cv = new Mi([a.clone().setY(.9), mid, b.clone().setY(.9)], !1, "catmullrom", .5);
+        var r = .05 + .22 * Math.sqrt(x.n / mx), col = TYC[domTy(x.o, arcTy)];
+        var m = new We(new wi(cv, 48, r, 6, !1), new vn({ color: col, emissive: col, emissiveIntensity: .55, transparent: !0, opacity: .55 + .4 * x.n / mx, roughness: .4 }));
+        m.userData = { od: x.o, odn: x.n, base: .55 + .4 * x.n / mx, ty: "arc" };
+        wt.add(m); arcs.push(m); cs.push(m)
+    })
+}
+function odHtml(o) {
+    var rows = Ri.filter(t => o.y[t[0]]).map(t => '<div class="lr"><span><i style="background:' + Ec[t[0]] + '"></i>' + t[1] + "</span><b>" + o.y[t[0]] + " คน</b></div>").join("");
+    var H = Object.entries(o.h).sort((a, b) => b[1] - a[1]).slice(0, 3).map(h => h[0] + ":00 ถึง " + h[0] + ":59 (" + h[1] + " คน)").join("<br>");
+    return '<div class="pt">' + o.b + " ไป " + o.e + '</div><div class="ps">' + stName(o.b) + " ไป " + stName(o.e) + " รวม " + o.n.toLocaleString() + " คน</div>" + rows + (H ? '<div class="ph">ช่วงเวลาที่เดินทางมากสุด</div><div class="pd">' + H + "</div>" : "") + '<div class="ph muted">สถานีปลายทางควรเตรียมคนช่วยรับไว้ก่อน</div>'
+}
+/* ---------- 4) สรุปของสถานี: ไปลงที่ไหนมากสุด ช่วงไหนแน่นสุด ---------- */
+function stSummary(code) {
+    var L = (ODT[code] || []).slice().sort((a, b) => b.n - a.n).slice(0, 3), H = {};
+    PKR.forEach(x => { if ((x.b === code || x.e === code) && x.t) { var h = x.t.slice(0, 2); H[h] = (H[h] || 0) + x.n } });
+    var hb = Object.entries(H).sort((a, b) => b[1] - a[1])[0];
+    var out = "";
+    if (L.length) out += '<div class="ph">ขึ้นที่นี่แล้วไปลงที่ไหนมากสุด</div>' + L.map(o => '<div class="lr"><span>' + o.e + " " + (MTP[o.e] ? "" : yo[stNum(o.e)]) + "</span><b>" + o.n + " คน</b></div>").join("");
+    if (hb) out += '<div class="ph">ช่วงที่มีผู้โดยสารพิเศษขึ้นลงมากสุด</div><div class="pd">' + hb[0] + ":00 ถึง " + hb[0] + ":59 รวม " + hb[1] + " คน</div>";
+    return out
+}
+/* ---------- 3) เล่นย้อนดูทั้งวัน ---------- */
+var DAYS = [...new Set(PKR.filter(x => x.t).map(x => x.d))].sort();
+var RP = { on: !1, run: !1, day: DAYS[DAYS.length - 1] || "", min: 300, spd: 6, dots: [], last: 0 }, MPS = 2.2;
+var dotGeo = new rr(1, 14, 10);
+function clearDots() { RP.dots.forEach(d => { wt.remove(d.m); d.m.material.dispose() }); RP.dots = [] }
+function buildDots() {
+    clearDots();
+    PKR.forEach(x => {
+        if (x.d !== RP.day || !x.t || !x.b || !x.e) return;
+        var hm = x.t.split(":"), t0 = +hm[0] * 60 + +hm[1], P = route(x.b, x.e); if (P.length < 2) return;
+        var dur = Math.max(2, (P.length - 1) * MPS), col = TYC[x.y] || 11055293;
+        var m = new We(dotGeo, new vn({ color: col, emissive: col, emissiveIntensity: 1.6, transparent: !0, opacity: 0 })); var s = .5 + .14 * Math.min(6, Math.sqrt(x.n)); m.scale.setScalar(s); m.visible = !1; wt.add(m);
+        RP.dots.push({ m: m, P: P, t0: t0, dur: dur, n: x.n, b: x.b, e: x.e, y: x.y })
+    })
+}
+function placeDots() {
+    var now = RP.min, on = 0, pp = 0;
+    RP.dots.forEach(d => {
+        var f = (now - d.t0) / d.dur;
+        var lg = 3 / d.dur;
+        if (f < -.25 || f > 1 + lg) { d.m.visible = !1; return }
+        d.m.visible = !0;
+        var ff = Math.min(1, Math.max(0, f)), seg = ff * (d.P.length - 1), i = Math.min(d.P.length - 2, Math.floor(seg)), k = seg - i;
+        d.m.position.lerpVectors(d.P[i], d.P[i + 1], k).setY(1.25 + Math.sin(Math.PI * ff) * .6);
+        d.m.material.opacity = f < 0 ? (1 + f * 4) * .9 : f > 1 ? (1 - (f - 1) / lg) * .9 : .95;
+        if (f >= 0 && f <= 1) { on++; pp += d.n }
+    });
+    var done = 0, tot = 0; RP.dots.forEach(d => { tot += d.n; if (now >= d.t0) done += d.n });
+    return { on: on, pp: pp, done: done, tot: tot }
+}
+function drawHist() {
+    var c = document.getElementById("cHist"); if (!c || !c.getContext) return; var g = c.getContext("2d"), W = c.width, H = c.height, B = new Array(19).fill(0);
+    RP.dots.forEach(d => { var h = Math.floor(d.t0 / 60) - 5; if (h >= 0 && h < 19) B[h] += d.n }); var mx = Math.max(1, ...B), bw = W / 19;
+    g.clearRect(0, 0, W, H); B.forEach((v, i) => { var hh = (H - 10) * v / mx, cur = Math.floor(RP.min / 60) - 5 === i; g.fillStyle = cur ? "#ffb35a" : "rgba(127,166,232,.55)"; g.fillRect(i * bw + 2, H - 8 - hh, bw - 4, hh) });
+    var x = (RP.min - 300) / 1140 * W; g.fillStyle = "#ffd08a"; g.fillRect(x - 1, 0, 2, H - 6); g.fillStyle = "rgba(255,255,255,.35)"; g.fillRect(0, H - 6, W, 1)
+}
+function hhmm(m) { m = Math.max(0, Math.round(m)); return String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0") }
+/* ---------- แผงควบคุม ---------- */
+var ctl = document.createElement("div"); ctl.id = "ctl";
+ctl.innerHTML = '<div class="g"><button type="button" id="cArc" class="on">เส้นเดินทาง</button><select id="cTy" aria-label="ประเภทผู้โดยสาร"><option value="all">ทุกประเภท</option>' + Ri.map(t => '<option value="' + t[0] + '">' + t[1] + "</option>").join("") + '</select></div>' +
+    '<div class="g"><button type="button" id="cRp">เล่นย้อนดูทั้งวัน</button><span id="cRpw" hidden><select id="cDay" aria-label="วันที่">' + DAYS.slice().reverse().map(d => '<option value="' + d + '">' + br(d) + "</option>").join("") + '</select><button type="button" id="cPl">หยุด</button><button type="button" id="cSp">เร็ว x1</button><b id="cClk">05:00</b><span id="cNow"></span><canvas id="cHist" width="380" height="60"></canvas><span id="cDone"></span><input type="range" id="cSl" min="300" max="1440" step="1" value="300" aria-label="เวลา"></span></div>';
+document.body.appendChild(ctl);
+if (matchMedia("(max-width:900px)").matches) { ctl.classList.add("inside"); Tc.insertBefore(ctl, Tc.firstChild) }
+var qid = i => document.getElementById(i), SPD = [[6, "x1"], [15, "x2"], [30, "x4"]], spi = 0;
+qid("cArc").onclick = function () { arcOn = !arcOn; this.classList.toggle("on", arcOn); buildArcs() };
+qid("cTy").onchange = function () { arcTy = this.value; buildArcs() };
+function rpUI() { qid("cRpw").hidden = !RP.on; qid("cRp").classList.toggle("on", RP.on); qid("cRp").textContent = RP.on ? "ปิดการเล่นย้อน" : "เล่นย้อนดูทั้งวัน"; qid("cPl").textContent = RP.run ? "หยุด" : "เล่น" }
+qid("cRp").onclick = function () { RP.on = !RP.on; if (RP.on) { RP.min = 300; RP.run = !0; buildDots(); arcs.forEach(a => a.material.opacity = .12) } else { RP.run = !1; clearDots(); arcs.forEach(a => a.material.opacity = a.userData.base) } rpUI() };
+qid("cDay").onchange = function () { RP.day = this.value; RP.min = 300; RP.run = !0; buildDots(); rpUI() };
+qid("cPl").onclick = function () { if (RP.min >= 1440) RP.min = 300; RP.run = !RP.run; rpUI() };
+qid("cSp").onclick = function () { spi = (spi + 1) % SPD.length; RP.spd = SPD[spi][0]; this.textContent = "เร็ว " + SPD[spi][1] };
+qid("cSl").oninput = function () { RP.min = +this.value; RP.run = !1; rpUI() };
+if (!DAYS.length) qid("cRp").disabled = !0;
+window.__pkTick = function (ts) {
+    if (!RP.on) return;
+    var dt = RP.last ? Math.min(.1, (ts - RP.last) / 1e3) : 0; RP.last = ts;
+    if (RP.run) { RP.min += dt * RP.spd; if (RP.min >= 1440) { RP.min = 1440; RP.run = !1; rpUI() } }
+    var s = placeDots(); qid("cClk").textContent = hhmm(RP.min); qid("cSl").value = Math.round(RP.min);
+    qid("cNow").textContent = s.on ? "กำลังเดินทาง " + s.pp + " คน" : "ไม่มีใครอยู่บนรถตอนนี้"; qid("cDone").textContent = "ขึ้นแล้ว " + s.done + " จาก " + s.tot + " คนของวันนี้"; drawHist();
+};
+window.__pkTickReset = function () { RP.last = 0 };
+buildArcs();
+
+window.__pk = {
+C: Lt,
+POS: Xn,
+stationObjs: Li,
+pins: bo
+};
+})();/**
  * @license
  * Copyright 2010-2023 Three.js Authors
  * SPDX-License-Identifier: MIT
