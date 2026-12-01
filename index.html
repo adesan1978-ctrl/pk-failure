@@ -6884,13 +6884,10 @@ function drawHist() {
 function hhmm(m) { m = Math.max(0, Math.round(m)); return String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0") }
 /* ---------- แผงควบคุม ---------- */
 var ctl = document.createElement("div"); ctl.id = "ctl";
-ctl.innerHTML = '<div class="g"><button type="button" id="cArc" class="on">เส้นเดินทาง</button><select id="cTy" aria-label="ประเภทผู้โดยสาร"><option value="all">ทุกประเภท</option>' + Ri.map(t => '<option value="' + t[0] + '">' + t[1] + "</option>").join("") + '</select></div>' +
-    '<div class="g"><button type="button" id="cRp">เล่นย้อนดูทั้งวัน</button><span id="cRpw" hidden><select id="cDay" aria-label="วันที่">' + DAYS.slice().reverse().map(d => '<option value="' + d + '">' + br(d) + "</option>").join("") + '</select><button type="button" id="cPl">หยุด</button><button type="button" id="cSp">เร็ว x1</button><b id="cClk">05:00</b><span id="cNow"></span><canvas id="cHist" width="380" height="60"></canvas><span id="cDone"></span><input type="range" id="cSl" min="300" max="1440" step="1" value="300" aria-label="เวลา"></span></div>';
+ctl.innerHTML = '<div class="g"><button type="button" id="cRp">เล่นย้อนดูทั้งวัน</button><span id="cRpw" hidden><select id="cDay" aria-label="วันที่">' + DAYS.slice().reverse().map(d => '<option value="' + d + '">' + br(d) + "</option>").join("") + '</select><button type="button" id="cPl">หยุด</button><button type="button" id="cSp">เร็ว x1</button><b id="cClk">05:00</b><span id="cNow"></span><canvas id="cHist" width="380" height="60"></canvas><span id="cDone"></span><input type="range" id="cSl" min="300" max="1440" step="1" value="300" aria-label="เวลา"></span></div>';
 document.body.appendChild(ctl);
 if (matchMedia("(max-width:900px)").matches) { ctl.classList.add("inside"); Tc.insertBefore(ctl, Tc.firstChild) }
 var qid = i => document.getElementById(i), SPD = [[6, "x1"], [15, "x2"], [30, "x4"]], spi = 0;
-qid("cArc").onclick = function () { arcOn = !arcOn; this.classList.toggle("on", arcOn); buildArcs() };
-qid("cTy").onchange = function () { arcTy = this.value; buildArcs() };
 function rpUI() { qid("cRpw").hidden = !RP.on; qid("cRp").classList.toggle("on", RP.on); qid("cRp").textContent = RP.on ? "ปิดการเล่นย้อน" : "เล่นย้อนดูทั้งวัน"; qid("cPl").textContent = RP.run ? "หยุด" : "เล่น" }
 qid("cRp").onclick = function () { RP.on = !RP.on; if (RP.on) { RP.min = 300; RP.run = !0; buildDots(); arcs.forEach(a => a.material.opacity = .12) } else { RP.run = !1; clearDots(); arcs.forEach(a => a.material.opacity = a.userData.base) } rpUI() };
 qid("cDay").onchange = function () { RP.day = this.value; RP.min = 300; RP.run = !0; buildDots(); rpUI() };
@@ -6906,7 +6903,7 @@ window.__pkTick = function (ts) {
     qid("cNow").textContent = s.on ? "กำลังเดินทาง " + s.pp + " คน" : "ไม่มีใครอยู่บนรถตอนนี้"; qid("cDone").textContent = "ขึ้นแล้ว " + s.done + " จาก " + s.tot + " คนของวันนี้"; drawHist();
 };
 window.__pkTickReset = function () { RP.last = 0 };
-buildArcs();
+/* มดให้เอาเส้นโค้งเดินทางออก 1 ธ.ค. 69 (ดูยาก) ไม่เรียก buildArcs แล้ว */
 
 window.__pk = {
 C: Lt,
