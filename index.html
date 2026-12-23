@@ -1870,6 +1870,24 @@ html.pk3p #d3 *,html.pk3p #d3 *::before,html.pk3p #d3 *::after{animation-play-st
 @media(max-width:900px){.d3bot .hleg{display:none}}
 @media(max-width:640px){.ccard{width:250px;padding:11px 12px}.ccard .cn b{font-size:26px}.ctag{font-size:11px}}
 
+.txstage{position:relative}
+@media(min-width:1240px){.txstage .txdet{position:absolute;left:18px;bottom:16px;width:30.5%;max-height:49%;overflow:auto;margin:0;z-index:2;color:#f8e6ec;background:rgba(38,12,23,.94);border:1px solid rgba(255,150,185,.38);border-radius:16px;box-shadow:0 18px 40px -18px #000;scrollbar-width:thin;scrollbar-color:#8b4a60 transparent}
+ .txstage .txdet .sw{color:#ffd0dd}.txstage .txdet .wh,.txstage .txdet .ev .fx{color:#dcb6c2}.txstage .txdet .ev .dt,.txstage .txdet .ev .fx b{color:#fff}.txstage .txdet .ev .sy{color:#f3dbe2}.txstage .txdet .evs{grid-template-columns:1fr;max-height:none;overflow:visible}.txstage .txdet .ev .dt .tg{background:rgba(255,255,255,.12)!important;color:#fff!important}
+ .txstage .txdet .bt{margin-left:0}.txstage .txdet .bt button{background:rgba(255,255,255,.08);border-color:rgba(255,160,190,.4);color:#ffe3ec}}
+.txdet .wh{font-size:14px}.txdet .ev .dt,.txdet .ev .sy{font-size:14px}.txdet .ev .fx{font-size:13.5px}.txdet .sw{font-size:24px}
+.txdet.brief .bh{font-size:15px;font-weight:700;margin-bottom:8px}.txdet.brief .br{display:grid;grid-template-columns:auto auto;gap:0 10px;width:100%;text-align:left;font:inherit;color:inherit;background:rgba(255,120,160,.09);border:1px solid rgba(255,150,185,.25);border-radius:12px;padding:8px 12px;margin-bottom:7px;cursor:pointer}
+.txdet.brief .br:hover,.txdet.brief .br:focus-visible{background:rgba(255,120,160,.2);outline:none;border-color:#ff9cbf}.txdet.brief .br b{font:800 18px/1.4 var(--num)}.txdet.brief .br .ct{justify-self:end;font-weight:700;font-size:15px}.txdet.brief .br .ds{grid-column:1/-1;font-size:13.5px;line-height:1.5;opacity:.85}.txdet.brief .bn{font-size:13px;opacity:.75}
+.txn .lbl{font-size:16px;letter-spacing:.2px;text-transform:none;display:inline;min-width:0}.txn.off .lbl{font-size:14px}.txtop .tag{background:#3a1222}.txtop .sel{background:rgba(23,9,16,.88);padding:5px 11px;border-radius:999px}.txtop .reset{background:#3a1222}.txleg{font-size:13.5px}@media(max-width:640px){.txmim .txswipe{position:static;display:table;margin:54px 14px 0}}.txwrap svg{min-width:1000px}
+/* ไทม์ไลน์รายตัว */
+.tstl{font-size:14.5px}.tstl .hd,.tstl .tr{display:grid;grid-template-columns:200px 62px minmax(280px,1fr) 176px;gap:14px;align-items:center;width:100%}
+.tstl .hd{color:var(--muted);font-size:13px;padding:0 10px 6px;border-bottom:1px solid var(--line)}.tstl .mo{position:relative;height:18px}.tstl .mo span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.tstl .tr{border:0;border-radius:0;background:none;font:inherit;color:inherit;text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);cursor:pointer}.tstl .tr:hover,.tstl .tr.on{background:var(--g50)}.tstl .tr:focus-visible{outline:3px solid #c9962e;outline-offset:-3px}
+.tstl .nm b{font:800 16px var(--num);color:var(--ink)}.tstl .nm small{display:block;font-size:13px;color:var(--muted);line-height:1.4}.tstl .ct{font:800 20px var(--num);color:var(--ink);text-align:right}.tstl .ct small{font:500 13px var(--font);color:var(--muted);margin-left:3px}
+.tstl .ln{position:relative;height:34px;background:repeating-linear-gradient(90deg,transparent 0 100%)}.tstl .ln::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:var(--line-strong)}.tstl .ln u{position:absolute;top:4px;bottom:4px;width:1px;background:var(--line)}
+.tstl .ln i{position:absolute;top:50%;width:15px;height:15px;margin:-7.5px 0 0 -7.5px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px #0005}.tstl .gp{font-size:14px;line-height:1.45;color:var(--ink-2)}.tstl .gp small{display:block;font-size:13px;color:var(--muted)}
+.tstl .sum{background:var(--soft);border-radius:14px;padding:11px 15px;margin-bottom:12px;font-size:15.5px;line-height:1.6;color:var(--ink)}
+@media(max-width:820px){.tstl .hd{display:none}.tstl .tr{grid-template-columns:1fr auto;gap:2px 10px}.tstl .ln{grid-column:1/-1}.tstl .gp{grid-column:1/-1}.tstl .gp small{display:inline;margin-left:8px}}
+
 /* ================= V7n: ปุ่มดาวน์โหลด Excel ================= */
 .sechead .xbtn{flex:none;display:inline-flex;align-items:center;gap:6px;padding:6px 13px 6px 10px;border-radius:999px;border:1px solid rgba(176,134,36,.55);
   background:linear-gradient(160deg,#fff7d6,#f1d68a 55%,#d9b25a);color:#4a3306;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;box-shadow:0 2px 0 rgba(110,82,18,.35);line-height:1}
@@ -2435,17 +2453,17 @@ html.reno .chip,html.reno .seg button,html.reno .tsw{box-shadow:none!important}
 <div class="tsgrp" id="tsG"></div>
 <div class="v7k" id="tsK"></div>
 <div class="card"><div class="chd"><div class="ci"><svg class="i" viewBox="0 0 24 24"><path d="M4 19L12 5l8 14"/><path d="M8 12h8M6 16h12"/></svg></div><h3>แผนผัง Track Switch บนเส้นทาง</h3><span class="more" id="tsMG"></span></div>
-  <div class="cap">วงกลมคือ Track Switch ที่มีเหตุ ขนาดตามจำนวนครั้ง ขอบวงแบ่งสีตามประเภทเหตุ วงที่เรืองส้มคือตัวที่เกิดบ่อยสุด กดวงกลมเพื่อซูมเข้าไปดูทุกเหตุของตัวนั้น ผังวาดตามแผ่นผังทางวิ่งและผัง Depot PK ระยะในภาพไม่ใช่ระยะจริง</div>
+  <div class="cap">วงกลมคือ Track Switch ที่มีเหตุ ขนาดตามจำนวนครั้ง ขอบวงแบ่งสีตามประเภทเหตุ วงที่เรืองส้มคือตัวที่เกิดบ่อยสุด กดวงกลมเพื่อซูมและดูทุกเหตุของตัวนั้นในผังเลย ผังวาดตามแผ่นผังทางวิ่งและผัง Depot PK ระยะในภาพไม่ใช่ระยะจริง</div>
   <div class="v7c" id="tsZ"></div>
   <div class="txmim"><div class="txtop"><span class="tag"><i></i>ผังทางวิ่งสายสีชมพู</span><span class="sel" id="tsxSel"></span><button class="reset" id="tsxReset" type="button">ดูทั้งสาย</button></div>
     <div class="txswipe">เลื่อนซ้ายขวาเพื่อดูทั้งสาย</div>
-    <div class="txwrap" id="tsMap"></div>
+    <div class="txstage"><div class="txwrap" id="tsMap"></div><div class="txdet" id="tsDet"></div></div>
     <div class="txleg"><span><i style="background:#ff5a5a"></i>Track Switch ขัดข้อง</span><span><i style="background:#ffb534"></i>อุปกรณ์บน Track Switch ชำรุด</span><span><i style="background:#a08cff"></i>เสียงดังขณะผ่าน</span><span><i style="background:#55a8ff"></i>เหตุอื่น</span><span><i class="k0"></i>Track Switch ที่ไม่มีเหตุในช่วงที่เลือก</span></div></div>
-  <div class="txdet" id="tsDet"></div></div>
+</div>
 <div class="grid2">
-  <div class="card"><div class="chd"><div class="ci"><svg class="i" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/></svg></div><h3>อันดับ Track Switch ที่เกิดเหตุ</h3></div>
-    <div class="cap">นับครั้งต่อ Track Switch แถบสีแยกตามประเภทเหตุ กดที่แถวเพื่อดูรายการ</div>
-    <div class="v7rk" id="tsR"></div></div>
+  <div class="card"><div class="chd"><div class="ci"><svg class="i" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/></svg></div><h3>ตัวไหนเกิดซ้ำ ห่างกันกี่วัน</h3></div>
+    <div class="cap">เรียงจากตัวที่เกิดบ่อยสุด จุดหนึ่งจุดคือหนึ่งครั้ง สีตามประเภทเหตุ จุดยิ่งชิดกันแปลว่ากลับมาเป็นอีกเร็ว คำว่าล่าสุดกี่วันก่อน นับถึงวันสุดท้ายของข้อมูล กดที่แถวเพื่อดูรายการ</div>
+    <div class="tstl" id="tsR"></div></div>
   <div class="card"><div class="chd"><div class="ci"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div><h3>ประเภทเหตุและรายเดือน</h3></div>
     <div class="cap">จัดกลุ่มจากข้อความแจ้งเหตุ กดที่ประเภทหรือแท่งเดือนเพื่อดูรายการ</div>
     <div class="tsks" id="tsT"></div><div class="v7mo" id="tsM"></div><div class="v7ml" id="tsML"></div></div>
@@ -10415,6 +10433,9 @@ function tsMapSVG(groups,depot,mt){
       +'<text x="'+(bx+14)+'" y="'+(by+45)+'" font-size="12" style="fill:var(--muted)">Track Switch ในศูนย์ซ่อม (SW1xx)</text>';
     s+=mark(depot,bx+bw-dr-16,by+31,'',1)}
   return s+'</svg>'}
+/* ระยะห่างระหว่างครั้ง (วัน) ของ Track Switch ตัวเดียวกัน */
+function tsGap(ev){var D=ev.map(function(x){return Date.parse(x.d+'T00:00:00Z')/864e5}).sort(function(a,b){return a-b}),g=[];for(var i=1;i<D.length;i++)g.push(D[i]-D[i-1]);
+  return {n:g.length,avg:g.length?Math.round(g.reduce(function(a,b){return a+b},0)/g.length):null,min:g.length?Math.min.apply(null,g):null,ago:D.length?Date.parse((DATA.upto||DATA.range[1])+'T00:00:00Z')/864e5-D[D.length-1]:null}}
 function tsBuild(){
   if(!el('secTS'))return;
   var ALL=DATA.ts||[];ALL.forEach(function(x,i){x.i=i});var T=tsG(),n=T.length;tsGUI();
@@ -10439,9 +10460,17 @@ function tsBuild(){
   var dep=T.filter(function(x){return x.zone==='Depot'});
   var depot=dep.length?{key:'zone',val:'Depot',n:dep.length,ks:cnt(dep,function(x){return x.k}),where:'Depot'}:null;
   if(window.tsxMap)tsxMap(T);
-  el('tsR').innerHTML=GL.map(function(g){
-    return '<div class="r" data-tsk="sw" data-tsv="'+esc(g.val)+'"><span class="nm">'+(g.val==='ไม่ระบุ'?'ไม่ระบุเลข Track Switch':'SW'+esc(g.val))+'<small>'+esc(g.where)+'</small></span><b>'+g.n+' ครั้ง</b>'
-      +'<span class="k">'+['A','B','C','D'].filter(function(k){return g.ks[k]}).map(function(k){return '<i title="'+TSKN[k]+' '+g.ks[k]+' ครั้ง" style="width:'+(g.ks[k]*100/top.n).toFixed(1)+'%;background:'+TSKC[k]+'"></i>'}).join('')+'</span></div>'}).join('');
+  (function(){var dy=function(d){return Date.parse(d+'T00:00:00Z')/864e5},up=DATA.upto||DATA.range[1],k0=TSM==='all'?AD[0].slice(0,7):TSM,a=dy(k0+'-01'),b=TSM==='all'?dy(up)+1:dy(new Date(Date.UTC(+TSM.slice(0,4),+TSM.slice(5,7),1)).toISOString().slice(0,10)),W=b-a,px=function(d){return ((dy(d)-a+.5)/W*100).toFixed(2)};
+    var tk=[];if(TSM==='all'){for(var y=+k0.slice(0,4),m=+k0.slice(5,7);;){var k=y+'-'+(m<10?'0':'')+m;if(dy(k+'-01')>=b)break;tk.push([((dy(k+'-01')-a)/W*100),THM[m-1]]);m++;if(m>12){m=1;y++}}}else [1,8,15,22,29].forEach(function(q){if(q-1<W)tk.push([((q-1)/W*100),q+' '+THM[+TSM.slice(5,7)-1]])});
+    var gr=tk.map(function(t){return '<u style="left:'+t[0].toFixed(2)+'%"></u>'}).join(''),half=TSM==='all'?(tk.length>1?(tk[1][0]-tk[0][0])/2:50):0;
+    var R=GL.filter(function(g){return g.val!=='ไม่ระบุ'}).map(function(g){var ev=ord.filter(function(x){return x.sw.indexOf(g.val)>=0});return {g:g,ev:ev,q:tsGap(ev)}}),rep=R.filter(function(o){return o.ev.length>1}),q7=rep.filter(function(o){return o.q.min<=7});
+    var un=GL.filter(function(g){return g.val==='ไม่ระบุ'})[0];
+    el('tsR').innerHTML='<div class="sum">เกิดซ้ำตั้งแต่ 2 ครั้งขึ้นไป <b>'+rep.length+' ตัว จาก '+R.length+' ตัว</b>'+(q7.length?' ในนี้มี <b>'+q7.length+' ตัว</b> ที่เคยกลับมาเป็นอีกภายใน 7 วัน ได้แก่ '+q7.map(function(o){return 'SW'+o.g.val}).join(', '):'')+'</div>'
+      +'<div class="hd"><span>Track Switch</span><span style="text-align:right">จำนวน</span><span class="mo">'+tk.map(function(t){return '<span style="left:'+Math.min(98,t[0]+half).toFixed(2)+'%'+(half?'':';transform:none')+'">'+t[1]+'</span>'}).join('')+'</span><span>ระยะห่าง</span></div>'
+      +R.map(function(o){var g=o.g,c={};return '<button type="button" class="tr" data-tsk="sw" data-tsv="'+esc(g.val)+'"><span class="nm"><b>SW'+esc(g.val)+'</b><small>'+esc(g.where)+'</small></span><span class="ct">'+g.n+'<small>ครั้ง</small></span><span class="ln">'+gr
+        +o.ev.map(function(x){var p0=+px(x.d),n=c.x!=null&&p0-c.x<1.6?c.n+1:1;c.x=p0;c.n=n;return '<i title="'+fmtD(x.d)+' '+x.t+' น. '+esc(TSKN[x.k])+'" style="left:'+px(x.d)+'%;background:'+TSKC[x.k]+(n>1?';margin-top:'+(-7.5+(n-1)*7)+'px':'')+'"></i>'}).join('')
+        +'</span><span class="gp">'+(o.q.n?(o.q.avg?'เฉลี่ย '+o.q.avg+' วัน':'ซ้ำในวันเดียวกัน')+(o.q.n>1&&o.q.avg?(o.q.min?' สั้นสุด '+o.q.min:' เคยซ้ำวันเดียว'):''):'เกิดครั้งเดียว')+'<small>ล่าสุด '+(o.q.ago<=0?'วันนี้':o.q.ago+' วันก่อน')+'</small></span></button>'}).join('')
+      +(un?'<div class="v7none" style="padding:10px">อีก '+un.n+' ครั้งในไลน์ไม่ได้ระบุเลข Track Switch จึงไม่อยู่ในตารางนี้</div>':'')})();
   var kc=cnt(T,function(x){return x.k});
   el('tsT').innerHTML=TSGK[TSG].map(function(k){return '<div class="r" data-tsk="k" data-tsv="'+k+'"><i style="background:'+TSKC[k]+'"></i><b>'+TSKN[k]+'</b><em>'+(kc[k]||0)+'</em><span>'+TSKD[k]+'</span></div>'}).join('');
   var ms=(DATA.months||[]).map(function(m){return m.k});ord.forEach(function(x){var k=x.d.slice(0,7);if(ms.indexOf(k)<0)ms.push(k)});ms.sort();
@@ -11155,8 +11184,8 @@ var KC={A:'#ff5a5a',B:'#ffb534',C:'#a08cff',D:'#55a8ff'};
 var KCL=window.TSKC||{A:'#dc2626',B:'#d97706',C:'#6250d6',D:'#2a78d6'};
 var SEL=null,ROWS=[],built=false,touched=false;
 /* ---------- ตำแหน่งบนผัง (อิงแผ่นผังทางวิ่งจริงที่ถ่ายไว้ 17 ต.ค. 69 และผัง Depot ที่มดส่งมา 2 พ.ย. 69) ---------- */
-var W=1200,H=640,LY=232,RW=LY-12,RE=LY+12,RM=LY;
-function X(p){return 70+(p-0.3)*(990/30.6)}
+var W=1400,H=880,LY=238,RW=LY-14,RE=LY+14,RM=LY,NY=126;
+function X(p){return 84+(p-0.3)*(1156/30.6)}
 // ประแจบนทางวิ่งหลัก p = ตำแหน่งเทียบสถานี, r = ราง (W บน, E ล่าง, M รางกลาง Pocket)
 var RAIL={'402':[0.70,'W'],'401':[0.87,'E'],'404':[1.30,'W'],'403':[1.30,'E'],'302':[4.58,'W'],'301':[4.60,'E'],'303':[4.70,'M'],
   '305':[10.40,'E'],'202':[12.28,'W'],'201':[12.40,'E'],'213':[12.43,'M'],'204':[17.41,'W'],'203':[17.41,'E'],
@@ -11168,23 +11197,22 @@ var seen={};TS.forEach(function(x){x.sw.forEach(function(s){seen[s]=1})});
 var POS={};
 // ประแจที่เคยมีเหตุ วางเป็นชั้นด้านบนไม่ให้ชื่อทับกัน
 var MAIN=Object.keys(RAIL).filter(function(s){return seen[s]}).sort(function(a,b){return RAIL[a][0]-RAIL[b][0]||(a<b?-1:1)});
-var placed=[];
-MAIN.forEach(function(s){var x=X(RAIL[s][0]),t=0;
-  while(placed.some(function(q){return q.t===t&&Math.abs(q.x-x)<96}))t++;
-  placed.push({x:x,t:t});POS[s]={x:x,y:LY-66-t*54,ax:x,ay:RY[RAIL[s][1]],lead:1,where:WHERE[s]||'',lr:x>1080?-1:1}});
+/* เรียงวงกลมเป็นแถวเดียวเหนือราง ลำดับเดียวกับบนราง เว้นระยะเท่ากันอย่างน้อย GAP แล้วโยงเส้นลงจุดจริง */
+(function(){var GAP=Math.min(112,1290/Math.max(1,MAIN.length)),B=[];MAIN.forEach(function(s,i){B.push({v:X(RAIL[s][0])-i*GAP,n:1});while(B.length>1&&B[B.length-2].v>B[B.length-1].v){var b=B.pop(),a=B[B.length-1];a.v=(a.v*a.n+b.v*b.n)/(a.n+b.n);a.n+=b.n}});
+  var i=0,mxv=1400-92-(MAIN.length-1)*GAP;B.forEach(function(b){for(var k=0;k<b.n;k++,i++){var s=MAIN[i],x=Math.max(48,Math.min(mxv,b.v))+i*GAP;POS[s]={x:x,y:NY,ax:X(RAIL[s][0]),ay:RY[RAIL[s][1]],lead:1,elb:1,where:WHERE[s]||'',lr:1}}})})();
 Object.keys(RAIL).forEach(function(s){if(!POS[s])POS[s]={x:X(RAIL[s][0]),y:RY[RAIL[s][1]],mark:1,where:'ทางวิ่งหลัก ราง '+({W:'WB',E:'EB',M:'กลาง (Pocket)'})[RAIL[s][1]],lr:1}});
 // สายสาขา MT (2 ราง IB บน OB ล่าง) แยกจาก PK10 ลงล่างแล้วไปทางซ้าย MT01 แล้ว MT02 ปลายสาย มีครอสโอเวอร์ SW502 SW503 ก่อนถึง MT02
-var MI=LY+92,MO=LY+108,mj=X(10.15),mL=X(4.9),mt1=X(8.45),mt2=X(5.35),mx2=X(5.9),mx3=X(6.3);
-POS['501']={x:mj-26,y:MI-36,ax:mj-26,ay:MI-36,where:WHERE['501']||'ทางแยกสาย MT ใกล้ PK10',lr:1,mt:1};
+var MI=LY+104,MO=LY+124,mj=X(10.15),mL=X(3.4),mt1=X(8.2),mt2=X(4),mx2=X(5),mx3=X(5.5);
+POS['501']={x:mj+74,y:MI-14,ax:X(9.95),ay:RE+42,lead:1,where:WHERE['501']||'ทางแยกสาย MT ใกล้ PK10',lr:1,mt:1};
 POS['502']={x:mx3,y:MI,mark:1,where:'สายสาขา MT ก่อนถึง MT02 ราง IB',lr:1};
-POS['503']={x:mx2,y:MO,ax:mx2,ay:MO,where:WHERE['503']||'ใกล้ MT02',lr:1,mt:1};
+POS['503']={x:mx2+30,y:MO+58,ax:mx2,ay:MO,lead:1,where:WHERE['503']||'ใกล้ MT02',lr:1,mt:1};
 // Depot วาดตามผัง Depot PK (กลับซ้ายขวาให้ทางเข้าอยู่ฝั่ง PK30)
-function DX(x){return x<370?1113-(x-104)*0.9:1113-239.4-(x-370)*0.34}
-function DY(y){return 296+(y-165)*0.45}
-var DPT={'101':[104,452],'102':[163,505],'103':[163,590],'104':[104,636],'105':[357,793],'106':[515,493],'107':[555,645],'108':[525,826],'109':[688,348],'110':[1688,617]};
+function DX(x){return x<370?1298-(x-104)*0.95:1298-252.7-(x-370)*0.395}
+function DY(y){return 372+(y-165)*0.62}
+var DPT={'101':[104,452],'102':[163,505],'103':[163,618],'104':[104,664],'105':[357,793],'106':[515,493],'107':[555,645],'108':[525,826],'109':[688,348],'110':[1688,617]};
 Object.keys(DPT).forEach(function(s){var x=DX(DPT[s][0]),y=DY(DPT[s][1]);POS[s]={x:x,y:y,ax:x,ay:y,where:'Depot มีนบุรี',lr:({'102':-1,'103':-1,'110':-1,'108':-1})[s]||1,dep:1}});
-POS['ไม่ระบุ']={x:995,y:610,ax:995,ay:610,where:'Depot มีนบุรี (ในไลน์ไม่ได้ระบุเลข)',lr:1,dep:1};
-Object.keys(seen).forEach(function(s){if(!POS[s])POS[s]={x:995,y:610,ax:995,ay:610,where:'',lr:1}});
+POS['ไม่ระบุ']={x:1110,y:838,ax:1110,ay:838,where:'Depot มีนบุรี (ในไลน์ไม่ได้ระบุเลข)',lr:1,dep:1};
+Object.keys(seen).forEach(function(s){if(!POS[s])POS[s]={x:1240,y:838,ax:1240,ay:838,where:'',lr:1}});
 var ALLSW=Object.keys(POS);
 
 /* ---------- วาดผังพื้น ---------- */
@@ -11202,7 +11230,7 @@ function base(){
   var x0=X(0.3),xWB=DX(104),xEB=DX(163);
   // รางวิ่ง WB บน EB ล่าง ปลาย PK30 โค้งลงเป็นทางกลับรถเข้า Depot (WB ด้านนอก EB ด้านใน)
   var pW='M'+x0+' '+RW+'H'+(xWB-18)+'Q'+xWB+' '+RW+' '+xWB+' '+(RW+18)+'V'+DY(728);
-  var pE='M'+x0+' '+RE+'H'+(xEB-18)+'Q'+xEB+' '+RE+' '+xEB+' '+(RE+18)+'V'+DY(660);
+  var pE='M'+x0+' '+RE+'H'+(xEB-18)+'Q'+xEB+' '+RE+' '+xEB+' '+(RE+18)+'V'+DY(668);
   // ครอสโอเวอร์บนทางวิ่งหลัก
   var XO=[[0.62,0.86],[1.22,1.38],[17.33,17.49],[25.14,25.30],[29.71,29.87],[30.16,30.31]];
   var xo='';XO.forEach(function(a){xo+='M'+X(a[0])+' '+RW+'L'+X(a[1])+' '+RE});
@@ -11210,32 +11238,32 @@ function base(){
   var pk='';[[4.35,4.62,4.8],[11.8,12.22,12.36],[21.53,21.62,22.25]].forEach(function(a){
     pk+='M'+X(a[0])+' '+RM+'H'+X(a[2]);pk+='M'+X(a[1])+' '+RM+'L'+X(a[1]+0.12)+' '+RW+'M'+X(a[1])+' '+RM+'L'+X(a[1]+0.12)+' '+RE});
   // สาย MT
-  var mt='M'+X(9.95)+' '+RE+'C'+X(9.95)+' '+(RE+40)+' '+(mj)+' '+(MI-30)+' '+(mj-30)+' '+MI+'H'+mL
-        +'M'+X(10.35)+' '+RE+'C'+X(10.35)+' '+(RE+52)+' '+(mj+12)+' '+(MO-22)+' '+(mj-20)+' '+MO+'H'+mL
+  var mt='M'+X(9.95)+' '+RE+'C'+X(9.95)+' '+(RE+52)+' '+(mj)+' '+(MI-22)+' '+(mj-40)+' '+MI+'H'+mL
+        +'M'+X(10.35)+' '+RE+'C'+X(10.35)+' '+(RE+60)+' '+(mj+14)+' '+(MO-18)+' '+(mj-28)+' '+MO+'H'+mL
         +'M'+mx3+' '+MI+'L'+mx2+' '+MO;
   var all=pW+pE+xo+pk+mt;
   s+='<path d="'+all+'" fill="none" stroke="'+tc+'" stroke-width="10" opacity=".2" filter="url(#txgl2)"/>';
   s+='<path d="M'+(x0-26)+' '+RW+'H'+x0+'M'+(x0-26)+' '+RE+'H'+x0+'" stroke="#7a3247" stroke-width="3" stroke-dasharray="4 5"/>';
   s+='<path d="M'+(x0-26)+' '+(RW-6)+'v12M'+(x0-26)+' '+(RE-6)+'v12M'+mL+' '+(MI-6)+'v12M'+mL+' '+(MO-6)+'v12" stroke="#ffb3cd" stroke-width="2.4"/>';
-  s+='<path d="'+all+'" fill="none" stroke="'+tc+'" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>';
-  s+='<text x="'+(x0-32)+'" y="'+(RW+4)+'" font-size="10.5" fill="#b9878f" font-weight="700" text-anchor="end">WB</text><text x="'+(x0-32)+'" y="'+(RE+4)+'" font-size="10.5" fill="#b9878f" font-weight="700" text-anchor="end">EB</text>';
+  s+='<path d="'+all+'" fill="none" stroke="'+tc+'" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>';
+  s+='<text x="'+(x0-32)+'" y="'+(RW+4)+'" font-size="14" fill="#d9a9b6" font-weight="700" text-anchor="end">WB</text><text x="'+(x0-32)+'" y="'+(RE+4)+'" font-size="14" fill="#d9a9b6" font-weight="700" text-anchor="end">EB</text>';
   // สถานี
   for(var i=1;i<=30;i++){var c='PK'+(i<10?'0':'')+i,xi=X(i),big=(i===1||i===10||i===16||i===30);
-    s+='<g><title>'+c+' '+PKN[c]+'</title><rect x="'+(xi-5)+'" y="'+(RW-9)+'" width="10" height="'+(RE-RW+18)+'" rx="3" fill="#2b0f19" stroke="'+(big?'#ffb3cd':'#a0526a')+'" stroke-width="'+(big?1.8:1.2)+'"/>'
-      +'<text x="'+xi+'" y="'+(RE+28)+'" text-anchor="middle" font-size="11" fill="'+(big?'#ffd2df':'#a77f88')+'" font-weight="'+(big?700:500)+'" style="font-family:var(--num)">'+(i<10?'0':'')+i+'</text></g>'}
-  s+='<text x="'+X(1)+'" y="'+(RE+46)+'" font-size="12" font-weight="700" fill="#f5c9d6">PK01 '+PKN.PK01+'</text>';
-  s+='<text x="'+X(16)+'" y="'+(RE+46)+'" font-size="12" font-weight="700" fill="#f5c9d6" text-anchor="middle">PK16 '+PKN.PK16+'</text>';
-  s+='<text x="'+X(30)+'" y="'+(RE+46)+'" font-size="12" font-weight="700" fill="#f5c9d6" text-anchor="end">PK30 '+PKN.PK30+'</text>';
+    s+='<g><title>'+c+' '+PKN[c]+'</title><rect x="'+(xi-6)+'" y="'+(RW-9)+'" width="12" height="'+(RE-RW+18)+'" rx="3" fill="#2b0f19" stroke="'+(big?'#ffb3cd':'#a0526a')+'" stroke-width="'+(big?1.8:1.2)+'"/>'
+      +'<text x="'+xi+'" y="'+(RE+30)+'" text-anchor="middle" font-size="14" fill="'+(big?'#ffd2df':'#a77f88')+'" font-weight="'+(big?700:500)+'" style="font-family:var(--num)">'+(i<10?'0':'')+i+'</text></g>'}
+  s+='<text x="'+X(1)+'" y="'+(RE+52)+'" font-size="15" font-weight="700" fill="#f5c9d6">PK01 '+PKN.PK01+'</text>';
+  s+='<text x="'+X(16)+'" y="'+(RE+52)+'" font-size="15" font-weight="700" fill="#f5c9d6" text-anchor="middle">PK16 '+PKN.PK16+'</text>';
+  s+='<text x="'+X(30)+'" y="'+(RE+52)+'" font-size="15" font-weight="700" fill="#f5c9d6" text-anchor="end">PK30 '+PKN.PK30+'</text>';
   // สถานีสาย MT
-  [['MT01',mt1],['MT02',mt2]].forEach(function(a){s+='<g><title>'+a[0]+' '+PKN[a[0]]+'</title><rect x="'+(a[1]-5)+'" y="'+(MI-8)+'" width="10" height="'+(MO-MI+16)+'" rx="3" fill="#2b0f19" stroke="#ffb3cd" stroke-width="1.5"/><text x="'+a[1]+'" y="'+(MO+26)+'" text-anchor="middle" font-size="11" fill="#e8b7c5" font-weight="700" style="font-family:var(--num)">'+a[0]+'</text></g>'});
-  s+='<text x="'+(mL-4)+'" y="'+(MI-14)+'" font-size="12" font-weight="700" fill="#ff9cbf">สายสาขา MT</text>';
+  [['MT01',mt1],['MT02',mt2]].forEach(function(a){s+='<g><title>'+a[0]+' '+PKN[a[0]]+'</title><rect x="'+(a[1]-5)+'" y="'+(MI-8)+'" width="10" height="'+(MO-MI+16)+'" rx="3" fill="#2b0f19" stroke="#ffb3cd" stroke-width="1.5"/><text x="'+a[1]+'" y="'+(MO+30)+'" text-anchor="middle" font-size="14" fill="#ffd2df" font-weight="700" style="font-family:var(--num)">'+a[0]+'</text></g>'});
+  s+='<text x="'+(mL-4)+'" y="'+(MI-18)+'" font-size="15" font-weight="700" fill="#ff9cbf">สายสาขา MT</text>';
   // Depot (ผังตามแผ่นผัง Depot PK)
   var d='',P=function(x,y){return DX(x).toFixed(1)+' '+DY(y).toFixed(1)};
   d+='M'+P(104,452)+'L'+P(60,500);                                  // SW101 ทางตัน
   d+='M'+P(104,452)+'L'+P(163,505);                                 // ครอสโอเวอร์ SW101-SW102
-  d+='M'+P(163,590)+'L'+P(104,636);                                 // ครอสโอเวอร์ SW103-SW104
+  d+='M'+P(163,618)+'L'+P(104,664);                                 // ครอสโอเวอร์ SW103-SW104
   d+='M'+P(104,728)+'L'+P(227,793)+'L'+P(357,793);                  // STT ไป SW105
-  d+='M'+P(163,660)+'L'+P(200,690)+'L'+P(285,690)+'L'+P(515,493);   // Handover ไป SW106
+  d+='M'+P(163,668)+'L'+P(200,692)+'L'+P(285,692)+'L'+P(515,493);   // Handover ไป SW106
   d+='M'+P(163,505)+'L'+P(500,190)+'L'+P(1645,195);                 // Test Track (Platform 1, 2)
   d+='M'+P(515,493)+'L'+P(688,348);                                 // SW106 ไป SW109
   [[932,242],[932,275],[932,310],[1005,349]].forEach(function(m){d+='M'+P(688,348)+'L'+P(m[0],m[1])+'L'+P(1413,m[1])});
@@ -11247,19 +11275,20 @@ function base(){
   [[720,784],[720,811],[720,861]].forEach(function(m){d+='M'+P(525,826)+'L'+P(m[0],m[1])+'L'+P(1575,m[1])});
   [[1575,524],[1585,594],[1580,655],[1580,742]].forEach(function(m){d+='M'+P(m[0],m[1])+'L'+P(1688,617)});
   d+='M'+P(1688,617)+'L'+P(1825,617);                               // Shunting Track
-  s+='<path d="'+d+'" fill="none" stroke="#c94a7b" stroke-width="2" stroke-linejoin="round" opacity=".85"/>';
+  s+='<path d="'+d+'" fill="none" stroke="#d2588a" stroke-width="2.6" stroke-linejoin="round" opacity=".85"/>';
   // ป้ายใน Depot
   var lab=function(t,x,y,a,c){s+='<text x="'+DX(x).toFixed(1)+'" y="'+DY(y).toFixed(1)+'" font-size="10.5" font-weight="700" fill="'+(c||'#c99aa8')+'" text-anchor="'+(a||'middle')+'">'+t+'</text>'};
-  [['M1',242],['M2',275],['M3',310],['M4',349],['M5',383],['M6',418],['M7',456]].forEach(function(m){lab(m[0],1440,m[1]+4,'start')});
-  [['S1',521],['S2',567],['S3',590],['S4',630],['S5',657],['S6',706],['S7',740],['S8',784],['S9',811],['S10',861]].forEach(function(m){lab(m[0],1600,m[1]+4,'start','#a77f88')});
-  s+='<rect x="'+DX(1648)+'" y="'+DY(231)+'" width="'+(DX(1128)-DX(1648))+'" height="'+(DY(469)-DY(231))+'" rx="8" fill="rgba(255,90,150,.04)" stroke="rgba(255,140,180,.28)" stroke-dasharray="5 4"/>';
-  lab('โรงซ่อม (Main Workshop)',1390,215);
-  lab('Test Track',1100,185);
-  lab('Shunting Track',1760,650);
-  lab('ล้างรถ',1120,505,'middle','#8fc7ff');
-  s+='<text x="330" y="'+DY(790)+'" font-size="13" font-weight="800" fill="#ffd2df">Depot มีนบุรี</text>';
-  s+='<text x="330" y="'+(DY(790)+16)+'" font-size="10.5" fill="#b98995">วาดตามผัง Depot PK</text>';
-  s+='<text x="'+(xWB+8)+'" y="'+DY(300)+'" font-size="10" fill="#a77f88" transform="rotate(90 '+(xWB+8)+' '+DY(300)+')">Turn Back WB</text><text x="'+(xEB-8)+'" y="'+DY(300)+'" font-size="10" fill="#a77f88" transform="rotate(90 '+(xEB-8)+' '+DY(300)+')">Turn Back EB</text>';
+  /* ชื่อรางใส่กรอบทึบ เส้นรางไม่ขีดทับตัวหนังสือ */
+  var chip=function(t,x,y,w){x=DX(x);y=DY(y);s+='<rect x="'+(x-w/2)+'" y="'+(y-9)+'" width="'+w+'" height="18" rx="5" fill="#3a1222" stroke="#c97a96" stroke-width="1"/><text x="'+x+'" y="'+(y+4.6)+'" font-size="13" font-weight="700" fill="#ffd9e5" text-anchor="middle" style="font-family:var(--num)">'+t+'</text>'};
+  var tx=function(t,x,y,a,c,z){s+='<text x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" font-size="'+(z||14)+'" font-weight="700" fill="'+(c||'#e3b3c1')+'" text-anchor="'+(a||'middle')+'">'+t+'</text>'};
+  s+='<rect x="'+DX(1680)+'" y="'+DY(224)+'" width="'+(DX(1100)-DX(1680))+'" height="'+(DY(474)-DY(224))+'" rx="12" fill="rgba(255,90,150,.06)" stroke="rgba(255,150,185,.4)" stroke-dasharray="6 5"/>';
+  s+='<rect x="'+DX(1306)+'" y="'+(DY(521)-10)+'" width="'+(DX(938)-DX(1306))+'" height="20" rx="8" fill="#12314d" stroke="#5fb0f0"/>';tx('Train Wash Plant',DX(1122),DY(521)+4.6,'middle','#d4ecff',12.5);
+  [['M1',242],['M2',275],['M3',310],['M4',349],['M5',383],['M6',418],['M7',456]].forEach(function(m){chip(m[0],1010,m[1],34)});
+  [['S1',521],['S2',567],['S3',590],['S4',630],['S5',657],['S6',706],['S7',740],['S8',784],['S9',811],['S10',861]].forEach(function(m){chip(m[0],m[0]==='S3'||m[0]==='S5'||m[0]==='S9'?860:765,m[1],38)});
+  tx('Main',DX(1548),DY(349)-14,'middle','#ffd9e5',15);tx('Workshop',DX(1548),DY(349)+5,'middle','#ffd9e5',15);tx('โรงซ่อม',DX(1548),DY(349)+24,'middle','#e3b3c1');
+  tx('Test Track',DX(700),DY(190)-9);tx('Shunting',DX(1688)+4,DY(617)-36,'end');tx('Track',DX(1688)+4,DY(617)-19,'end');tx('STT',DX(180),DY(793)+4,'middle');tx('Handover Point',DX(330),DY(560),'start');
+  tx('Turn Back',xWB+16,DY(330),'start','#c99aa8',13);tx('WB',xWB+16,DY(330)+17,'start','#c99aa8',13);tx('Turn Back',xEB-14,DY(330),'end','#c99aa8',13);tx('EB',xEB-14,DY(330)+17,'end','#c99aa8',13);
+  tx('Depot มีนบุรี',1384,846,'end','#ffe3ec',21);
   // ขบวนรถวิ่ง ไฟสแกน และวงกลม
   s+='<g id="txTrains"></g><g id="txScanL"></g><g id="txNodes"></g>';
   svg.innerHTML=s;
@@ -11274,14 +11303,15 @@ function drawNodes(){
   var g=$('txNodes'),s='';
   // เส้นโยงและ ticks
   ALLSW.forEach(function(sw){var P=POS[sw],o=A[sw];if(!P.lead)return;
-    s+='<path d="M'+P.x+' '+P.y+'L'+P.ax+' '+P.ay+'" stroke="'+(o?'#ff8fb5':'#5b2a3a')+'" stroke-width="'+(o?1.4:1)+'" stroke-dasharray="3 4" opacity="'+(o?.8:.6)+'"/>'
-     +'<circle cx="'+P.ax+'" cy="'+P.ay+'" r="'+(o?3.4:2.4)+'" fill="'+(o?'#ffd1e0':'#6d3446')+'"/>'});
+    var pa=P.elb?'M'+P.x+' '+(P.y+16)+'V'+(RW-62)+'L'+P.ax+' '+(RW-20)+'V'+P.ay:'M'+P.x+' '+P.y+'L'+P.ax+' '+P.ay;
+    s+='<path fill="none" d="'+pa+'" stroke="'+(o?'#ff8fb5':'#5b2a3a')+'" stroke-width="'+(o?2:1.2)+'" stroke-dasharray="'+(o?'none':'3 4')+'" stroke-linejoin="round" opacity="'+(o?.75:.6)+'"/>'
+     +'<circle cx="'+P.ax+'" cy="'+P.ay+'" r="'+(o?5:3)+'" fill="'+(o?'#ffd1e0':'#6d3446')+'"/>'});
   var order=ALLSW.slice().sort(function(a,b){return (A[a]?A[a].n:0)-(A[b]?A[b].n:0)});
   order.forEach(function(sw){var P=POS[sw],o=A[sw],lab=swn(sw);
     if(!o&&P.mark){s+='<g class="txn off" data-sw="'+esc(sw)+'"><rect x="'+(P.x-3.5)+'" y="'+(P.y-3.5)+'" width="7" height="7" transform="rotate(45 '+P.x+' '+P.y+')" fill="#2b0f19" stroke="#9a6372" stroke-width="1.3"/></g>';return}
     if(!o){s+='<g class="txn off" data-sw="'+esc(sw)+'"><circle cx="'+P.x+'" cy="'+P.y+'" r="6" fill="#1d0a11" stroke="#7d5560" stroke-width="1.5"/>'
-      +'<text class="lbl" x="'+(P.x+(P.lr>0?11:-11))+'" y="'+(P.y+4)+'" font-size="11" fill="#8a6670" stroke="#13070c" stroke-width="4" paint-order="stroke" text-anchor="'+(P.lr>0?'start':'end')+'" style="font-family:var(--num)">'+esc(lab)+'</text></g>';return}
-    var r=11+4.2*Math.sqrt(o.n),hot=o.n===mx&&mx>1,a=0,ring='';
+      +'<text class="lbl" x="'+(P.elb?P.x:P.x+(P.lr>0?12:-12))+'" y="'+(P.elb?P.y-16:P.y+5)+'" font-size="14" fill="#b58c98" stroke="#13070c" stroke-width="4" paint-order="stroke" text-anchor="'+(P.elb?'middle':P.lr>0?'start':'end')+'" style="font-family:var(--num)">'+esc(lab)+'</text></g>';return}
+    var r=13+4*Math.sqrt(o.n),hot=o.n===mx&&mx>1,a=0,ring='';
     ['A','B','C','D'].forEach(function(k){if(!o.k[k])return;var d=o.k[k]/o.n*Math.PI*2,gap=o.n>1&&Object.keys(o.k).length>1?.08:0;
       if(d>=Math.PI*2-1e-6)ring+='<circle cx="'+P.x+'" cy="'+P.y+'" r="'+(r+4)+'" fill="none" stroke="'+KC[k]+'" stroke-width="4"/>';
       else ring+='<path d="'+arc(P.x,P.y,r+4,a+gap/2,a+d-gap/2)+'" fill="none" stroke="'+KC[k]+'" stroke-width="4" stroke-linecap="round"/>';a+=d});
@@ -11291,9 +11321,9 @@ function drawNodes(){
       +'<circle class="pulse" cx="'+P.x+'" cy="'+P.y+'" r="'+(r+4)+'" fill="none" stroke="'+(hot?'#ffb36b':KC[ks[0]])+'" stroke-width="2"/>'
       +'<circle class="selring" cx="'+P.x+'" cy="'+P.y+'" r="'+(r+11)+'" fill="none" stroke="#fff" stroke-width="1.6" stroke-dasharray="4 4"/>'
       +'<g class="core">'+ring+'<circle cx="'+P.x+'" cy="'+P.y+'" r="'+r+'" fill="url(#'+(hot?'txcoreH':'txcore')+')"/>'
-      +'<text x="'+P.x+'" y="'+(P.y+5)+'" text-anchor="middle" font-size="'+(o.n>9?13:14)+'" font-weight="800" fill="#fff" style="font-family:var(--num)">'+o.n+'</text></g>'
-      +'<text class="lbl" x="'+(P.below?P.x:P.x+P.lr*(r+9))+'" y="'+(P.below?P.y+r+20:P.y+4.5)+'" font-size="13" font-weight="800" fill="#fff" stroke="#13070c" stroke-width="4" paint-order="stroke" text-anchor="'+(P.below?'middle':P.lr>0?'start':'end')+'" style="font-family:var(--num)">'+esc(lab)+'</text>'
-      +(hot?'<text x="'+(P.x+P.lr*(r+9))+'" y="'+(P.y+19)+'" font-size="10.5" font-weight="700" fill="#ffb36b" text-anchor="'+(P.lr>0?'start':'end')+'">เกิดบ่อยสุด</text>':'')
+      +'<text x="'+P.x+'" y="'+(P.y+6.3)+'" text-anchor="middle" font-size="'+(o.n>9?17:18)+'" font-weight="800" fill="#fff" style="font-family:var(--num)">'+o.n+'</text></g>'
+      +'<text class="lbl" x="'+(P.elb?P.x:P.x+P.lr*(r+11))+'" y="'+(P.elb?P.y-r-14:P.y+5.5)+'" font-size="16" font-weight="800" fill="#fff" stroke="#13070c" stroke-width="4" paint-order="stroke" text-anchor="'+(P.elb?'middle':P.lr>0?'start':'end')+'" style="font-family:var(--num)">'+esc(lab)+'</text>'
+      +(hot?'<text x="'+(P.elb?P.x:P.x+P.lr*(r+11))+'" y="'+(P.elb?P.y-r-34:P.y+23)+'" font-size="13.5" font-weight="700" fill="#ffb36b" text-anchor="'+(P.elb?'middle':P.lr>0?'start':'end')+'">เกิดบ่อยสุด</text>':'')
       +'</g>'});
   g.innerHTML=s;
   // ค่อยปรากฏ
@@ -11302,17 +11332,21 @@ function drawNodes(){
 }
 
 /* ---------- ไฟส่องตอนเปลี่ยนตัวกรอง ---------- */
-function scan(){var g=$('txScanL');g.innerHTML='<rect class="txscan" x="-160" y="0" width="160" height="640" fill="url(#txscanG)"/><rect class="txscan" x="-2" y="0" width="2" height="640" fill="#ffe4ee"/>';
-  [].forEach.call(g.children,function(r){r.animate([{transform:'translateX(0)'},{transform:'translateX(1400px)'}],{duration:950,easing:'cubic-bezier(.45,.05,.3,1)'})});
+function scan(){var g=$('txScanL');g.innerHTML='<rect class="txscan" x="-160" y="0" width="160" height="880" fill="url(#txscanG)"/><rect class="txscan" x="-2" y="0" width="2" height="880" fill="#ffe4ee"/>';
+  [].forEach.call(g.children,function(r){r.animate([{transform:'translateX(0)'},{transform:'translateX(1600px)'}],{duration:950,easing:'cubic-bezier(.45,.05,.3,1)'})});
   setTimeout(function(){g.innerHTML=''},980)}
 
 /* ---------- ซูม ---------- */
-var VB=[0,0,1200,640],zt=null;
+var VB=[0,0,1400,880],zt=null;
 function zoomTo(t){var f=VB.slice(),t0=performance.now();cancelAnimationFrame(zt);
   (function st(n){var k=Math.min(1,(n-t0)/700),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;VB=f.map(function(v,i){return v+(t[i]-v)*e});
     svg.setAttribute('viewBox',VB.map(function(v){return v.toFixed(1)}).join(' '));if(k<1)zt=requestAnimationFrame(st)})(t0)}
-function focus(sw){var P=POS[sw],w=780,h=390,x=Math.max(0,Math.min(1200-w,P.x-w/2)),y=Math.max(0,Math.min(640-h,P.y-h/2+20));zoomTo([x,y,w,h]);$('tsxReset').classList.add('show')}
-function unfocus(){zoomTo([0,0,1200,640]);$('tsxReset').classList.remove('show')}
+function wide(){return $('tsMap').clientWidth>=980}
+/* ซูมให้ตัวที่เลือกอยู่ฝั่งขวาบน แผงรายละเอียดอยู่ซ้ายล่างของผัง */
+function focus(sw){var P=POS[sw],k=wide()?1040:900,h=k*880/1400,x=Math.max(0,Math.min(1400-k,P.x-k*(wide()?.68:.5))),y=Math.max(0,Math.min(880-h,P.y-h*.42));zoomTo([x,y,k,h]);$('tsxReset').classList.add('show');
+  [].forEach.call(svg.querySelectorAll('.txn'),function(n){n.classList.toggle('dim',n.getAttribute('data-sw')!==sw)});
+  var bx=$('tsMap');if(bx.scrollWidth>bx.clientWidth+4)bx.scrollTo({left:(P.x-x)/k*bx.scrollWidth-bx.clientWidth/2,behavior:'smooth'})}
+function unfocus(){zoomTo([0,0,1400,880]);$('tsxReset').classList.remove('show');[].forEach.call(svg.querySelectorAll('.txn.dim'),function(n){n.classList.remove('dim')})}
 /* ---------- tooltip ---------- */
 function bindTip(){var tip=$('tsxTip');
 svg.addEventListener('mousemove',function(e){var n=e.target.closest('.txn');if(!n){tip.classList.remove('show');return}
@@ -11322,32 +11356,36 @@ svg.addEventListener('mousemove',function(e){var n=e.target.closest('.txn');if(!
 svg.addEventListener('mouseleave',function(){tip.classList.remove('show')});}
 
 /* ---------- ขบวนรถวิ่ง (ตกแต่ง) หยุดเมื่อกดหยุดภาพ หรือเลื่อนพ้นจอ ---------- */
-var TR=[{y:RW,v:-46,x:900},{y:RW,v:-46,x:360},{y:RE,v:46,x:150},{y:RE,v:46,x:700}],lastT=0,vis=true,run=false;
-function mkTrains(){var g=$('txTrains');TR.forEach(function(t){var r=document.createElementNS(NS,'rect');r.setAttribute('width',26);r.setAttribute('height',6);r.setAttribute('rx',3);r.setAttribute('fill','#ffe3ee');r.setAttribute('filter','url(#txgl)');r.setAttribute('opacity','.85');r.setAttribute('x',t.x);r.setAttribute('y',t.y-3);g.appendChild(r);t.el=r})}
+var TR=[{y:RW,v:-46,x:900},{y:RW,v:-46,x:360},{y:RE,v:46,x:150},{y:RE,v:46,x:820}],lastT=0,vis=true,run=false;
+function mkTrains(){var g=$('txTrains');TR.forEach(function(t){var r=document.createElementNS(NS,'rect');r.setAttribute('width',40);r.setAttribute('height',8);r.setAttribute('rx',4);r.setAttribute('fill','#ffe3ee');r.setAttribute('filter','url(#txgl)');r.setAttribute('opacity','.85');r.setAttribute('x',t.x);r.setAttribute('y',t.y-4);g.appendChild(r);t.el=r})}
 function anim(ts){var dt=lastT?Math.min(.05,(ts-lastT)/1000):0;lastT=ts;
-  if(vis&&!window.PK3PAUSE&&!document.hidden){var a=X(0.3),b=X(30.3);TR.forEach(function(t){if(!t.el)return;t.x+=t.v*dt;if(t.x>b)t.x=a-26;if(t.x<a-26)t.x=b;t.el.setAttribute('x',t.x)})}
+  if(vis&&!window.PK3PAUSE&&!document.hidden){var a=X(0.3),b=X(30.3);TR.forEach(function(t){if(!t.el)return;t.x+=t.v*dt;if(t.x>b)t.x=a-40;if(t.x<a-40)t.x=b;t.el.setAttribute('x',t.x)})}
   requestAnimationFrame(anim)}
 var RM_=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* ---------- วาดทั้งผังตามกลุ่มและเดือนที่เลือก (tsBuild เรียก) ---------- */
 window.tsxMap=function(T){var box=$('tsMap');if(!box)return;ROWS=T||[];
-  box.innerHTML='<svg viewBox="0 0 1200 640" role="img" aria-label="แผนผัง Track Switch บนเส้นทาง"></svg>';svg=box.firstChild;VB=[0,0,1200,640];
+  box.innerHTML='<svg viewBox="0 0 1400 880" role="img" aria-label="แผนผัง Track Switch บนเส้นทาง"></svg>';svg=box.firstChild;VB=[0,0,1400,880];
   base();mkTrains();drawNodes();bindTip();
-  SEL=null;var r=$('tsxReset');if(r)r.classList.remove('show');var d=$('tsDet');if(d){d.classList.remove('show');d.innerHTML=''}
+  SEL=null;var r=$('tsxReset');if(r)r.classList.remove('show');brief();
   var lb=(window.TSGN?TSGN[TSG]:'')+(window.TSM&&TSM!=='all'?' เดือน '+v7mon(TSM):' ทุกเดือน');if($('tsxSel'))$('tsxSel').textContent=lb+' '+ROWS.length+' ครั้ง';
   if(built&&!RM_)scan();built=true;
   if(!run&&!RM_){run=true;requestAnimationFrame(anim)}};
+function agoT(n){return n<=0?'วันนี้':n+' วันก่อน'}
+function brief(){var d=$('tsDet');if(!d)return;var A=agg(ROWS),L=Object.keys(A).filter(function(k){return k!=='ไม่ระบุ'}).map(function(k){return A[k]}).sort(function(a,b){return b.n-a.n||(a.ev.map(function(x){return x.d}).sort().pop()<b.ev.map(function(x){return x.d}).sort().pop()?1:-1)}).slice(0,3);
+  d.className='txdet brief'+(L.length?' show':'');d.innerHTML=!L.length?'':'<div class="bh">เกิดบ่อยสุดในช่วงที่เลือก</div>'+L.map(function(o){var g=tsGap(o.ev);return '<button type="button" class="br" data-tsxsw="'+esc(o.s)+'"><b>'+esc(swn(o.s))+'</b><span class="ct">'+o.n+' ครั้ง</span><span class="ds">'+esc(POS[o.s].where)+'<br>ล่าสุด '+agoT(g.ago)+(g.n?(g.avg?' เว้นห่างเฉลี่ย '+g.avg+' วัน':' ซ้ำในวันเดียวกัน'):'')+'</span></button>'}).join('')+'<div class="bn">กดวงกลมในผังหรือชื่อข้างบน เพื่อดูทุกครั้งของตัวนั้น</div>'}
 function detail(sw){var A=agg(ROWS),o=A[sw],P=POS[sw],d=$('tsDet');if(!o||!d)return;
-  var ev=o.ev.slice().sort(function(a,b){return (b.d+b.t)<(a.d+a.t)?-1:1});
-  d.innerHTML='<div class="dh"><div><div class="sw">'+esc(swn(sw))+'</div><div class="wh">'+esc(P.where)+' เกิดเหตุ '+o.n+' ครั้ง ('+(window.TSGN?TSGN[TSG]:'')+(TSM!=='all'?' เดือน '+v7mon(TSM):' ทุกเดือน')+')</div></div>'
+  var ev=o.ev.slice().sort(function(a,b){return (b.d+b.t)<(a.d+a.t)?-1:1}),g=tsGap(ev);
+  d.className='txdet show';d.scrollTop=0;d.innerHTML='<div class="dh"><div><div class="sw">'+esc(swn(sw))+'</div><div class="wh">'+esc(P.where)+' เกิดเหตุ '+o.n+' ครั้ง ('+(window.TSGN?TSGN[TSG]:'')+(TSM!=='all'?' เดือน '+v7mon(TSM):' ทุกเดือน')+') ล่าสุด '+agoT(g.ago)+(g.n&&!g.avg?' ซ้ำในวันเดียวกัน':g.n?' เว้นห่างเฉลี่ย '+g.avg+' วัน สั้นสุด '+(g.min?g.min+' วัน':'วันเดียวกัน'):'')+'</div></div>'
     +'<div class="bt"><button type="button" data-tsxlist="1">ดูในรายการด้านล่าง</button><button type="button" data-tsxback="1">ดูทั้งสาย</button></div></div>'
     +'<div class="evs">'+ev.map(function(x){var c=KCL[x.k];return '<div class="ev" style="border-color:'+c+'"><div class="dt">'+fmtD(x.d)+' '+x.t+' น.<span class="tg" style="background:'+c+'1f;color:'+c+'">'+KN[x.k]+'</span></div>'
       +'<div class="sy">'+esc(x.sym)+'</div>'+(x.imp?'<div class="fx"><b>ผลกระทบ</b> '+esc(x.imp)+'</div>':'')+(x.fix?'<div class="fx"><b>การแก้ไข</b> '+esc(x.fix)+'</div>':'')+(x.dl?'<div class="fx"><b>ล่าช้า</b> '+x.dl+' นาที</div>':'')+'</div>'}).join('')+'</div>';
   d.classList.add('show')}
 function pick(sw){SEL=sw;[].forEach.call(svg.querySelectorAll('.txn'),function(n){n.classList.toggle('sel',n.getAttribute('data-sw')===sw)});focus(sw);detail(sw);
   TSF={k:'sw',v:sw};tsRender()}
-function clear(){SEL=null;[].forEach.call(svg.querySelectorAll('.txn.sel'),function(n){n.classList.remove('sel')});unfocus();var d=$('tsDet');if(d)d.classList.remove('show');TSF={k:'all',v:null};tsRender()}
+function clear(){SEL=null;[].forEach.call(svg.querySelectorAll('.txn.sel'),function(n){n.classList.remove('sel')});unfocus();brief();TSF={k:'all',v:null};tsRender()}
 /* กดวงกลมบนผัง: ซูมและแสดงรายละเอียดในการ์ด ไม่เลื่อนหน้าไปที่อื่น */
 document.addEventListener('click',function(e){var t=e.target;if(!t.closest)return;
+  var q=t.closest('[data-tsxsw]');if(q){e.stopPropagation();e.preventDefault();pick(q.getAttribute('data-tsxsw'));return}
   var n=t.closest('#tsMap .tsm');if(n){e.stopPropagation();e.preventDefault();pick(n.getAttribute('data-sw'));return}
   if(t.closest('#tsxReset')||t.closest('[data-tsxback]')){e.stopPropagation();clear();return}
   if(t.closest('[data-tsxlist]')){e.stopPropagation();v7go('tsLC');return}
