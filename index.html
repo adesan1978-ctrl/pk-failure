@@ -1012,6 +1012,18 @@ select{border-color:var(--line);border-radius:12px;background-color:#fff;
   .backapp svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.2}}
 
 /* ================= การเคลื่อนที่ด้วย Mode Man-F ================= */
+.mfs{margin-bottom:18px}.mfs button{font:inherit;cursor:pointer}.mfg{display:grid;grid-template-columns:262px minmax(0,1fr);gap:0;border-radius:20px;overflow:hidden;color:#fbeaf0;background:radial-gradient(110% 80% at 60% 0%,#2f111d 0%,#180910 60%,#0e0509 100%);border:1px solid #3a1823;box-shadow:0 18px 40px -22px rgba(30,5,12,.9)}
+.mfcs{position:relative;overflow-y:auto;height:0;min-height:100%;box-sizing:border-box;padding:12px;border-right:1px solid rgba(255,150,185,.16);scrollbar-width:thin;scrollbar-color:#8b4a60 transparent}
+.mfcs button{display:grid;grid-template-columns:12px 1fr auto;gap:1px 9px;align-items:center;width:100%;text-align:left;color:inherit;background:none;border:1px solid transparent;border-radius:12px;padding:9px 11px;margin-bottom:3px}
+.mfcs button:hover{background:rgba(255,130,170,.09)}.mfcs button.on{background:rgba(255,130,170,.17);border-color:rgba(255,160,190,.5)}.mfcs i{width:10px;height:10px;border-radius:50%;grid-row:1/3}.mfcs .d{grid-column:2/-1;font-size:13px;color:#d9b3c0}.mfcs b{font-size:15.5px;font-weight:700}.mfcs em{font-style:normal;font-size:13px;font-weight:600}
+.mfst{min-width:0;display:flex;flex-direction:column}.mfhd{padding:16px 22px 4px}.mfhd .h1{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}.mfhd .h1 b{font:700 25px/1.35 Anuphan,var(--font)}.mfhd .tg{font-size:15px;font-weight:700}.mfhd .h2{font-size:16px;color:#f0d3dc;margin-top:2px}.mfhd .h3{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:14px;color:#d2a9b6;margin-top:4px}.mfhd .h3 b{color:#fff}
+.mfsv{overflow-x:auto}.mfsv svg{display:block;width:100%;min-width:760px;height:auto}.mfsv text{font-family:var(--font)}
+.mfms{display:grid;grid-template-columns:112px minmax(0,1fr);gap:18px;align-items:start;min-height:124px;margin:0 18px;padding:14px 18px;border-radius:14px;background:rgba(255,150,185,.08)}.mfms .mfck b{display:block;font:800 31px/1.15 var(--num);color:#ffd98a}.mfms .mfck span{font-size:13.5px;color:#d9b3c0}.mfms .tx{font-size:15.5px;line-height:1.65;overflow-wrap:anywhere}.mfms .st{display:block;font-size:13px;color:#d9b3c0}.mfms u{text-decoration:none;font-weight:700;color:#ffd98a;margin-left:6px}.mfms mark{background:rgba(255,217,138,.22);color:#ffe3a6;border-radius:4px;padding:0 3px;font-weight:700}
+.mfbar{display:flex;align-items:center;gap:9px;padding:14px 18px 18px}.mfbar>button{flex:none;color:#ffe3ec;background:rgba(255,255,255,.07);border:1px solid rgba(255,160,190,.35);border-radius:999px;padding:8px 15px;font-size:14px;font-weight:600}.mfbar>button:hover{background:rgba(255,255,255,.14)}.mfbar .pl{display:inline-flex;align-items:center;gap:7px;min-width:104px;justify-content:center;background:#ffd98a;color:#2a0f19;border-color:#ffd98a;font-weight:700}.mfbar .pl:hover{background:#ffe6b0}.mfbar .pl svg{width:17px;height:17px}
+.mfln{flex:1;min-width:80px;position:relative;height:26px}.mfln .pg{position:absolute;left:0;right:0;top:11px;height:4px;border-radius:4px;background:rgba(255,255,255,.14)}.mfln .pg i{display:block;height:100%;width:0;border-radius:4px;background:#ffd98a}.mfln .dts{position:absolute;inset:0;display:flex}.mfln .dts button{flex:1;border:0;background:none;padding:0;position:relative}.mfln .dts button::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;background:#5f3a48;border:2px solid #180910;box-sizing:border-box}.mfln .dts .mf::before{background:#ffd98a}.mfln .dts .bad::before{background:#ff5a6a}.mfln .dts .on::before{transform:scale(1.5);border-color:#fff}
+.mfs button:focus-visible{outline:3px solid #ffd98a;outline-offset:2px}
+@media(max-width:1000px){.mfg{grid-template-columns:minmax(0,1fr)}.mfcs{height:auto;min-height:0;display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid rgba(255,150,185,.16)}.mfcs button{flex:none;width:210px;margin:0}}
+@media(max-width:640px){.mfms{grid-template-columns:1fr;gap:4px;margin:0 12px;padding:12px}.mfms .mfck b{display:inline;font-size:25px;margin-right:8px}.mfbar{flex-wrap:wrap;padding:12px}.mfln{order:9;flex-basis:100%}.mfhd{padding:14px 14px 2px}.mfhd .h1 b{font-size:21px}}
 .mfnote{display:flex;gap:10px;align-items:flex-start;background:var(--g50);border:1px solid var(--g100);color:var(--ink-2);padding:12px 16px;border-radius:14px;font-size:13.5px;line-height:1.65;margin-bottom:16px}
 .mfnote svg{width:18px;height:18px;flex:none;margin-top:2px;stroke:var(--g700);fill:none;stroke-width:2;stroke-linecap:round}
 .mfk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px}
@@ -2436,6 +2448,12 @@ html.reno .chip,html.reno .seg button,html.reno .tsw{box-shadow:none!important}
 <div class="sechead" id="sec13"><span class="num">12</span><span class="st">การเคลื่อนที่ด้วย Mode Man-F</span><span class="sr"></span></div>
 <div class="mfnote"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.2v.3"/></svg><span>รวบรวมทุกครั้งที่ในกลุ่มไลน์มีการสั่งให้ขบวนรถเคลื่อนที่ด้วย Mode Man-F (ขับเคลื่อนเองด้วยมือ) ข้อความต่อเนื่องของเหตุเดียวกันรวมเป็น 1 กรณี แยกเป็น 3 ลักษณะ คือ นำขบวนที่ขัดข้องเคลื่อนที่เอง ลากจูงขบวนที่เสีย และขบวนทดสอบเส้นทาง คลิกแต่ละกรณีเพื่ออ่านข้อความต้นฉบับตามลำดับเวลา หรือกด "ดูในฉาก 3D" เพื่อดูเส้นทางที่รถเคลื่อนที่</span></div>
 <div class="mfk" id="mfK"></div>
+<div class="card mfs" id="mfS"><div class="chd"><div class="ci"><svg class="i" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></div><h3>ฉายซ้ำเหตุการณ์ทีละกรณี</h3></div>
+  <div class="cap">เลือกกรณีแล้วขบวนจะวิ่งตามข้อความในไลน์ทีละขั้น เส้นทึบเรืองแสงคือช่วงที่ใช้ Man-F เส้นประคือช่วงที่ไม่ใช่ ตำแหน่งระหว่างข้อความเป็นการประมาณ เวลาบนนาฬิกาเป็นเวลาจริงจากไลน์</div>
+  <div class="mfg"><div class="mfcs" id="mfCs"></div>
+    <div class="mfst"><div class="mfhd" id="mfHd"></div><div class="mfsv" id="mfSt"></div>
+      <div class="mfms" id="mfMs" aria-live="polite"></div>
+      <div class="mfbar"><button type="button" class="pl" id="mfPl"></button><button type="button" id="mfPv" aria-label="ขั้นก่อนหน้า">ก่อนหน้า</button><button type="button" id="mfNx" aria-label="ขั้นถัดไป">ถัดไป</button><div class="mfln"><div class="pg"><i id="mfPg"></i></div><div class="dts" id="mfDt"></div></div><button type="button" id="mfSp"></button></div></div></div></div>
 <div class="grid2">
   <div class="card"><div class="chd"><div class="ci"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div><h3>ใช้ Man-F ในกรณีไหนบ้าง</h3></div>
     <div class="cap">ลักษณะการใช้งาน และผลว่ารถเคลื่อนที่ได้หรือไม่</div>
@@ -9771,10 +9789,10 @@ function mfGroup(c){var t=c.cause||'';
   var fail=MF.filter(function(c){return /ไม่ได้หรือหยุด/.test(c.res)}).length,fix=MF.filter(function(c){return /แก้ไขแล้ว/.test(c.res)}).length;
   var resc=MF.filter(function(c){return c.kind==='rescue'}).length;
   var sp=MF.filter(function(c){return c.speed}).map(function(c){return parseInt(c.speed.split(' ')[0].split('-').pop(),10)});
-  el('mfK').innerHTML='<div><span>ใช้ Man-F ทั้งหมด</span><b>'+n+'<small>กรณี</small></b><em>'+(n?fmtD(MF[0].date)+' ถึง '+fmtD(MF[n-1].date):'')+'</em></div>'
+  el('mfK').innerHTML='<div><span>ใช้ Man-F ทั้งหมด</span><b>'+n+'<small>กรณี</small></b><em style="color:var(--ink-2);font-weight:600">ไปต่อได้ทันที '+(n-fail-fix)+' กรณี</em><em>'+(n?fmtD(MF[0].date)+' ถึง '+fmtD(MF[n-1].date):'')+'</em></div>'
     +'<div><span>ขบวนที่เกี่ยวข้อง</span><b>'+Object.keys(trains).length+'<small>ขบวน</small></b><em>รวมขบวนที่ลากและถูกลาก</em></div>'
     +'<div><span>ลากจูงขบวนที่เสีย</span><b>'+resc+'<small>กรณี</small></b><em>ต้อง Coupling ขบวนอื่นมาช่วย</em></div>'
-    +'<div><span>Man-F เคลื่อนที่ไม่ได้/หยุดกลางทาง</span><b class="r">'+fail+'<small>กรณี</small></b><em>'+(fix?'อีก '+fix+' กรณีครั้งแรกไม่ได้ แก้ไขแล้วได้':'')+(sp.length?(fix?' ':'')+'ความเร็วที่สั่งสูงสุด '+Math.max.apply(null,sp)+' กม./ชม.':'')+'</em></div>';
+    +'<div><span>Man-F ไปต่อไม่ได้ ต้องใช้วิธีอื่นช่วย</span><b class="r">'+fail+'<small>กรณี</small></b><em>'+(fix?'อีก '+fix+' กรณีครั้งแรกไม่ได้ แก้ไขแล้วได้':'')+(sp.length?(fix?' ':'')+'ความเร็วที่สั่งสูงสุด '+Math.max.apply(null,sp)+' กม./ชม.':'')+'</em></div>';
   var IC3={self:'<path d="M5 17h14M7 17V9a5 5 0 0 1 10 0v8"/><path d="M9 21l1-4M15 21l-1-4"/>',rescue:'<rect x="2" y="8" width="8" height="8" rx="2"/><rect x="14" y="8" width="8" height="8" rx="2"/><path d="M10 12h4"/>',test:'<path d="M5 12.5l4.5 4.5L19 7.5"/>'};
   var kc=cnt(MF,function(c){return c.kind});
   el('mfT').innerHTML=['self','rescue','test'].map(function(k){var a=MF.filter(function(c){return c.kind===k}),ok=a.filter(function(c){return c.res==='เคลื่อนที่ได้'}).length;
@@ -9790,7 +9808,7 @@ function mfGroup(c){var t=c.cause||'';
   el('mfL').innerHTML=L.map(function(c){
     var rt=c.kind==='rescue'?'<span class="pm">'+c.mover+'</span> ลาก <span class="pm">'+c.towed+'</span>':'<span class="pm">'+c.mover+'</span>';
     var tg='<span class="tag t-b">'+MFT[c.kind]+'</span>'+(c.res==='เคลื่อนที่ได้'?'<span class="tag t-ok">เคลื่อนที่ได้</span>':/แก้ไขแล้ว/.test(c.res)?'<span class="tag t-w">ครั้งแรกไม่ได้ แก้แล้วได้</span>':'<span class="tag t-crit">เคลื่อนที่ไม่ได้/หยุดกลางทาง</span>')
-      +'<button class="go3" data-mf3="'+c.i+'">ดูในฉาก 3D</button>';
+      +'<button class="go3" data-mfr="'+c.i+'">ฉายซ้ำ</button><button class="go3" data-mf3="'+c.i+'">ดูในฉาก 3D</button>';
     var p=c.date.split('-');
     return '<div class="mfi"><div class="hd"><div class="dt"><b>'+parseInt(p[2],10)+' '+THM[parseInt(p[1],10)-1]+'</b><span>'+c.time+' น.</span></div>'
       +'<div class="mid"><div class="mtt">'+rt+'</div><div class="rt">จาก <b>'+esc3(c.start||'-')+'</b> ไป <b>'+esc3(c.dest||'-')+'</b>'+(c.speed?' ความเร็ว '+esc3(c.speed):'')+(c.cab?' ขับจาก '+esc3(c.cab):'')+'</div>'
@@ -9800,6 +9818,101 @@ function mfGroup(c){var t=c.cause||'';
     var b=e.target.closest('[data-mf3]');if(b){e.stopPropagation();if(window.pk3dx)window.pk3dx.manf(+b.getAttribute('data-mf3'));return}
     var h=e.target.closest('.hd');if(h)h.parentNode.classList.toggle('open')});
 })();
+
+/* ================= ฉายซ้ำเหตุการณ์ Man-F ทีละกรณี (มดสั่งพัฒนา 23 ธ.ค. 69) =================
+   ตำแหน่งในแต่ละขั้นอ่านจากข้อความไลน์ของกรณีนั้น กรณีเก่า 12 กรณีตรวจทีละข้อความแล้วใส่ใน MFPOS กรณีใหม่ใช้ mfAuto อ่านให้เอง
+   เลน E = EB, W = WB, M = Pocket Track, D = Depot   s: stop จอด, fail เคลื่อนที่ไม่ได้   b: ขบวนที่สอง ('c' = พ่วงอยู่กับขบวนแรก) */
+var MFPOS={
+ '2026-06-29|04:16':[{a:[[1.5,'E'],[1,'E']]}],
+ '2026-07-16|04:10':[{a:[[6,'E'],[12.5,'M']]}],
+ '2026-07-17|08:30':[{a:[[30,'W']],s:'stop'},{a:[[30,'W']],s:'fail'},{a:[[30,'W'],[32,'D']]}],
+ '2026-07-20|17:17':[{a:[[29,'W']],s:'stop'},{a:[[29,'W'],[30,'W'],[32,'D']]},{a:[[32,'D']],s:'stop'},{a:[[32,'D']],s:'stop'}],
+ '2026-07-21|04:06':[{a:[[15,'E'],[30,'E'],[32,'D']]}],
+ '2026-07-24|05:38':[{b:[[.2,'E']],s:'stop'},{b:[[.2,'E']],s:'stop'},{b:[[.2,'E']],s:'stop'},{b:[[.2,'E']],s:'stop'},{b:[[.2,'E'],[1,'E']]},{b:[[1,'E']],s:'stop'},{b:[[1,'E']],s:'stop'},{a:[[4,'E'],[2.2,'E']],b:[[1,'E']]},{a:[[1.6,'E']],b:'c',s:'stop'},{a:[[1.6,'E'],[3,'E']],b:'c'},{a:[[3,'E'],[15,'E']],b:'c'},{a:[[17,'E']],b:'c'},{a:[[19,'E']],b:'c'},{a:[[21,'E']],b:'c'},{a:[[23,'E']],b:'c'},{a:[[25,'E']],b:'c'},{a:[[27,'E']],b:'c'},{a:[[29,'E']],b:'c'},{a:[[30,'E']],b:'c'}],
+ '2026-08-10|01:32':[{b:[[.2,'W']],s:'stop'},{b:[[.2,'W']],s:'stop'},{b:[[.2,'W']],s:'stop'},{b:[[.2,'W']],s:'stop'},{b:[[.2,'W']],s:'stop'},{b:[[.2,'W']],s:'stop'},{a:[[4,'W'],[1.8,'W']],b:[[.2,'W']]},{a:[[1.2,'W']],b:'c',s:'stop'},{a:[[1.2,'W'],[3,'W']],b:'c'},{a:[[16,'W']],b:'c'},{a:[[30,'W']],b:'c'},{a:[[30,'W'],[32,'D']],b:'c'}],
+ '2026-08-20|22:36':[{a:[[10,'E'],[11,'E']]},{a:[[12.5,'M']]},{a:[[13,'W'],[12.5,'M']]},{a:[[13,'E']]},{a:[[30,'E'],[31.3,'D']]},{a:[[32,'D']]}],
+ '2026-08-28|14:40':[{a:[[31.3,'D'],[32,'D']]}],
+ '2026-09-21|13:00':[{a:[[9,'E']],s:'stop'},{a:[[9,'E'],[11,'E']]},{a:[[12.5,'M']]},{a:[[12.5,'M'],[13,'E'],[30,'E'],[32,'D']]},{a:[[32,'D']],s:'stop'}],
+ '2026-09-22|00:59':[{a:[[29,'E']],s:'fail'},{a:[[29,'E']],s:'fail'},{a:[[29,'E']],s:'stop'},{a:[[29,'E']],s:'stop'},{a:[[29,'E']],s:'stop'},{a:[[29,'E'],[30,'E']]},{a:[[30,'E']]},{a:[[30,'E']],s:'stop'},{a:[[30,'E'],[32,'D']]},{a:[[32,'D']],s:'stop'},{a:[[32,'D']],s:'stop'}],
+ '2026-09-22|11:50':[{a:[[31.3,'D'],[31.7,'D']],s:'fail'},{a:[[31.7,'D'],[32,'D']],b:'c',who:'PM30'}]
+};
+(function(){
+var box=el('mfS');if(!box)return;var MF=DATA.mf||[];if(!MF.length){box.style.display='none';return}
+var KC={self:'#5eead4',rescue:'#fbbf24',test:'#93c5fd'},W=1200,H=352,YW=92,YM=148,YE=204,YD=276,cur=MF.length-1,F=[],st=0,t=0,play=false,raf=0,last=0,spd=1,vis=true,PA=0,PB=33,LV=null;
+var RMO=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function E(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function mfAuto(c){var prev=null;return c.tl.map(function(m){var P=[],re=/Turnback[^,]{0,18}?(?:PK)?(01|30)|Pocket|Handover|Depot|Stabling|Tr\.? ?[MS]\d|PK(\d\d)(?:\s*-\s*PK(\d\d))?(?:\/(EB|WB))?/g,q;
+    while((q=re.exec(m.x))){var s=q[0],p;if(/^Turn/.test(s))p=q[1]==='30'?[30.6,'E']:[.2,'E'];else if(/^Pocket/.test(s))p=[12.5,'M'];else if(/^Handover/.test(s))p=[31.3,'D'];else if(/^PK/.test(s))p=[q[3]?(+q[2]+ +q[3])/2:+q[2],q[4]==='WB'?'W':'E'];else p=[32,'D'];
+      if(/^Pocket/.test(s))re.lastIndex+=(/^ Track PK\d\d-PK\d\d/.exec(m.x.slice(re.lastIndex))||[''])[0].length;var l=P[P.length-1];if(!l||l[0]!==p[0]||l[1]!==p[1])P.push(p)}
+    var f=/ไม่สามารถเคลื่อนที่|เคลื่อนที่ไม่ได้|หยุดเคลื่อนที่/.test(m.x),mv=/เคลื่อนที่|ถึง|เข้าจอด|ลงเก็บ|นำ|Pulling|Pushing/i.test(m.x);if(!P.length||!mv||f)P=P.length?[P[0]]:prev?[prev]:[[15,'E']];if(prev&&P.length>1&&m.mf!==1)P=[P[P.length-1]];prev=P[P.length-1];
+    return {a:P,s:f?'fail':mv?'':'stop',b:c.kind==='rescue'?'c':null}})}
+/* ---------- พิกัด ---------- */
+function X(p){var d=PB>30.6;return 70+(Math.min(p,30.6)-PA)/((d?30.6:PB)-PA)*(W-(d?352:140))}
+function XY(q){if(q[1]==='D'){var k=(q[0]-31.3)/.7;return [xD()+18+k*74,YD-6]}return [X(q[0]),q[1]==='W'?YW:q[1]==='M'?YM:YE]}
+function xD(){return W-186}
+function route(P){var o=[];P.forEach(function(q,i){var a=P[i-1];if(a&&a[1]!=='D'&&q[1]==='D'){o.push([X(30.6),a[1]==='W'?YW:YE]);o.push([xD()-22,YD-6])}else if(a&&a[1]==='D'&&q[1]!=='D'){o.push([xD()-22,YD-6]);o.push([X(30.6),q[1]==='W'?YW:YE])}
+    else if(a&&a[1]!==q[1]&&a[1]!=='D'){var y=q[1]==='M'?XY(a)[1]:XY(q)[1],xm=q[1]==='M'?X(12.12):X(a[1]==='M'&&q[0]>=a[0]?12.88:12.12);if(q[1]==='M'||a[1]==='M')o.push([xm,q[1]==='M'?y:YM])}
+    o.push(XY(q))});return o}
+function at(R,k){if(R.length<2)return {x:R[0][0],y:R[0][1],d:0};var L=[0],i;for(i=1;i<R.length;i++)L.push(L[i-1]+Math.hypot(R[i][0]-R[i-1][0],R[i][1]-R[i-1][1]));var T=L[L.length-1]*k;for(i=1;i<R.length-1&&L[i]<T;i++);var s=L[i]-L[i-1]||1,f=(T-L[i-1])/s;return {x:R[i-1][0]+(R[i][0]-R[i-1][0])*f,y:R[i-1][1]+(R[i][1]-R[i-1][1])*f,d:Math.sign(R[i][0]-R[i-1][0]),len:L[L.length-1]}}
+/* ---------- เตรียมกรณี ---------- */
+function load(i){cur=i;var c=MF[i],P=MFPOS[c.date+'|'+c.time],ok=P&&P.length===c.tl.length;if(!ok)P=mfAuto(c);
+  var pa=null,pb=null,mn=99,mx=0;F=P.map(function(f,j){var a=f.a?f.a.slice():pa?[pa]:null,b=f.b&&f.b!=='c'?f.b.slice():f.b==='c'?'c':null;
+    if(a&&pa&&(a[0][0]!==pa[0]||a[0][1]!==pa[1]))a.unshift(pa);if(a)pa=a[a.length-1];if(b&&b!=='c'){if(pb&&(b[0][0]!==pb[0]||b[0][1]!==pb[1]))b.unshift(pb);pb=b[b.length-1]}
+    (a||[]).concat(b&&b!=='c'?b:[]).forEach(function(q){mn=Math.min(mn,q[0]);mx=Math.max(mx,q[0])});return {a:a,b:b,s:f.s||'',m:c.tl[j],who:f.who}});
+  PA=Math.max(0,Math.floor(mn)-1.2);PB=Math.min(30.6,Math.ceil(mx)+1.2);if(mx>30)PB=33;if(PB-PA<9){var g=9-(PB-PA);if(PB>30.6){PB=33;PA=Math.max(0,Math.min(PA,22.4))}else{PB+=g/2;PA-=g/2;if(PA<0){PB-=PA;PA=0}if(PB>30.6){PA-=PB-30.6;PB=30.6}}}
+  F.forEach(function(f){f.ra=f.a&&route(f.a);f.rb=f.b&&f.b!=='c'?route(f.b):f.b;var L=f.ra&&f.ra.length>1?at(f.ra,1).len:f.rb&&f.rb!=='c'&&f.rb.length>1?at(f.rb,1).len:0;f.mv=L?1.3+L/330:.5;f.hold=1.7+Math.min(3,f.m.x.length/85)});
+  st=0;t=0;scene();ui();draw()}
+/* ---------- ฉาก ---------- */
+function train(id,col,dead){var s='<g id="'+id+'" style="display:none"><g class="tb">';for(var i=0;i<4;i++){var x=-62+i*31;s+='<rect x="'+x+'" y="-34" width="30" height="24" rx="'+(i%3?2:7)+'" fill="'+(dead?'#c7bcc1':'#f7f7fa')+'"/><rect x="'+(x+4)+'" y="-30" width="22" height="9" rx="2" fill="#152029"/><rect x="'+x+'" y="-17" width="30" height="4" fill="'+(dead?'#8d6f7a':'#e6397f')+'"/>'}
+  s+='<path d="M55 -34h2q8 4 9 15v9h-11z" fill="'+(dead?'#8d6f7a':'#e6397f')+'"/><path d="M57 -31q6 3 7 11h-7z" fill="#0d141c"/><path d="M-55 -34h-2q-8 4 -9 15v9h11z" fill="'+(dead?'#8d6f7a':'#e6397f')+'"/><path d="M-57 -31q-6 3 -7 11h7z" fill="#0d141c"/><rect x="-60" y="-10" width="120" height="7" rx="2" fill="#39424b"/></g>';
+  return s+'<g class="nm"><rect x="-31" y="-66" width="62" height="24" rx="12" fill="'+col+'"/><text x="0" y="-49" text-anchor="middle" font-size="15.5" font-weight="800" fill="#1a0a11" style="font-family:var(--num)" id="'+id+'n"></text><path d="M-5 -42h10l-5 6z" fill="'+col+'"/></g></g>'}
+function scene(){var c=MF[cur],k=KC[c.kind],s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="ฉายซ้ำการเคลื่อนที่ด้วย Man-F"><defs><filter id="mfg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter></defs>';
+  var x0=Math.max(40,X(Math.max(PA,.0))),x1=PB>30.6?X(30.6):W-30;
+  function bm(y){return '<rect x="'+x0+'" y="'+(y-3)+'" width="'+(x1-x0)+'" height="9" rx="3" fill="#5b2a3e"/><rect x="'+x0+'" y="'+(y-3)+'" width="'+(x1-x0)+'" height="2.5" rx="1" fill="#ff6fa6"/>'}
+  for(var i=Math.max(1,Math.ceil(PA));i<=Math.min(30,Math.floor(PB));i++){var x=X(i);s+='<rect x="'+(x-13)+'" y="'+(YW-44)+'" width="26" height="'+(YE-YW+60)+'" rx="7" fill="rgba(255,150,185,.07)" stroke="rgba(255,150,185,.28)"/>'
+    +'<text x="'+x+'" y="'+(YE+38)+'" text-anchor="middle" font-size="'+(PB-PA>22?13:15.5)+'" font-weight="700" fill="#ffd9e5" style="font-family:var(--num)">'+(PB-PA>22?(i<10?'0':'')+i:'PK'+(i<10?'0':'')+i)+'</text>'
+    +(PB-PA<12?'<text x="'+x+'" y="'+(YE+57)+'" text-anchor="middle" font-size="12.5" fill="#cf9fae">'+E(PKN['PK'+(i<10?'0':'')+i]||'').slice(0,18)+'</text>':'')}
+  s+=bm(YW)+bm(YE);if(PA<12&&PB>13)s+='<path d="M'+X(11.85)+' '+YW+'L'+X(12.12)+' '+YM+'M'+X(11.85)+' '+YE+'L'+X(12.12)+' '+YM+'H'+X(12.88)+'L'+X(13.15)+' '+YW+'M'+X(12.88)+' '+YM+'L'+X(13.15)+' '+YE+'" fill="none" stroke="#5b2a3e" stroke-width="7"/><text x="'+X(12.5)+'" y="'+(YE+(PB-PA<12?78:58))+'" text-anchor="middle" font-size="13" font-weight="700" fill="#ffc46b">Pocket Track</text>';
+  if(PB>30.6){var d=xD();s+='<path d="M'+X(30.6)+' '+(YW+1)+'L'+(d-22)+' '+(YD-4)+'M'+X(30.6)+' '+(YE+1)+'L'+(d-22)+' '+(YD-4)+'H'+(W-30)+'" fill="none" stroke="#5b2a3e" stroke-width="8" stroke-linejoin="round"/><rect x="'+(d-8)+'" y="'+(YD-64)+'" width="172" height="88" rx="12" fill="rgba(255,200,120,.07)" stroke="rgba(255,200,120,.45)" stroke-dasharray="6 5"/><text x="'+(d+78)+'" y="'+(YD+46)+'" text-anchor="middle" font-size="15" font-weight="700" fill="#ffd9a0">Depot มีนบุรี</text>'}
+  s+='<text x="26" y="'+(YW+5)+'" text-anchor="middle" font-size="14" font-weight="700" fill="#e3b3c1">WB</text><text x="26" y="'+(YE+5)+'" text-anchor="middle" font-size="14" font-weight="700" fill="#e3b3c1">EB</text>';
+  if(PA<=.01)s+='<text x="'+X(.2)+'" y="'+(YE+60)+'" text-anchor="middle" font-size="13" font-weight="700" fill="#ffc46b">Turnback</text>';
+  s+='<g id="mfTr"></g>'+train('mfB',c.kind==='rescue'?'#ff9d9d':'#fbbf24',c.kind==='rescue')+train('mfA',k,false)+'<g id="mfX" style="display:none"><circle r="17" fill="#ff3b4f"/><path d="M-6 -6L6 6M6 -6L-6 6" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g></svg>';
+  el('mfSt').innerHTML=s;el('mfAn').textContent=c.mover;LV={A:el('mfA'),B:el('mfB'),X:el('mfX'),T:el('mfTr')}}
+function put(g,p){if(!p){g.style.display='none';return}g.style.display='';g.setAttribute('transform','translate('+p.x.toFixed(1)+' '+p.y.toFixed(1)+')')}
+function ease(k){return k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2}
+function draw(){var f=F[st],c=MF[cur],k=ease(Math.min(1,t/f.mv)),a=f.ra?at(f.ra,k):null,b=null;
+  if(f.s==='fail'&&k<1&&a)a.x+=Math.sin(t*42)*2.2;
+  if(f.rb==='c'&&a){var dir=1;for(var j=st;j<F.length;j++){var q=F[j].ra;if(q&&q.length>1&&F[j].b==='c'){dir=Math.sign(q[q.length-1][0]-q[0][0])||1;break}}b={x:a.x-dir*134,y:a.y}}else if(f.rb&&f.rb!=='c')b=at(f.rb,k);
+  put(LV.A,a);put(LV.B,b);var sv=el('mfSt'),fo=a||b;if(fo&&sv.scrollWidth>sv.clientWidth+4)sv.scrollLeft=fo.x/W*sv.scrollWidth-sv.clientWidth/2;if(b)el('mfBn').textContent=f.who||c.towed||'';
+  var sh=f.s==='fail'&&t>f.mv*.6;LV.X.style.display=sh?'':'none';if(sh&&a)LV.X.setAttribute('transform','translate('+(a.x+72)+' '+(a.y-40)+')');
+  var tr='';for(var i=0;i<=st;i++){var R=F[i].ra;if(!R||R.length<2)continue;var pts=R;if(i===st){var e=at(R,k);pts=[R[0]];var acc=0,tot=at(R,1).len*k;for(var z=1;z<R.length;z++){acc+=Math.hypot(R[z][0]-R[z-1][0],R[z][1]-R[z-1][1]);if(acc<tot)pts.push(R[z]);else break}pts.push([e.x,e.y])}
+    var D='M'+pts.map(function(p){return p[0].toFixed(1)+' '+p[1].toFixed(1)}).join('L'),mf=F[i].m.mf;tr+=(mf?'<path d="'+D+'" fill="none" stroke="'+KC[c.kind]+'" stroke-width="12" opacity=".35" filter="url(#mfg)"/>':'')+'<path d="'+D+'" fill="none" stroke="'+(mf?KC[c.kind]:'#b79aa4')+'" stroke-width="'+(mf?6:3.5)+'" stroke-linecap="round" stroke-linejoin="round"'+(mf?'':' stroke-dasharray="3 9"')+'/>'}
+  LV.T.innerHTML=tr;var pr=el('mfPg');if(pr)pr.style.width=((st+Math.min(1,t/(f.mv+f.hold)))/F.length*100).toFixed(2)+'%'}
+/* ---------- ข้อความและปุ่ม ---------- */
+function mins(c){var i=0;while(i<c.tl.length&&!c.tl[i].mf)i++;var a=c.tl[i],b=c.tl[c.tl.length-1];if(!a||a===b)return null;return Math.round((Date.parse(b.d+'T'+b.t+':00Z')-Date.parse(a.d+'T'+a.t+':00Z'))/6e4)}
+function dur(m){return m>=60?Math.floor(m/60)+' ชม.'+(m%60?' '+m%60+' นาที':''):m+' นาที'}
+function rs(c){return c.res==='เคลื่อนที่ได้'?['ไปต่อได้','#7ee2a8']:/แก้ไขแล้ว/.test(c.res)?['แก้แล้วไปได้','#ffc46b']:['Man-F ไปไม่ได้','#ff8b95']}
+function ui(){var c=MF[cur],r=rs(c),m=mins(c);
+  el('mfCs').innerHTML=MF.map(function(x,i){return [x,i]}).reverse().map(function(q){var x=q[0],i=q[1],z=rs(x);return '<button type="button" data-mfc="'+i+'" class="'+(i===cur?'on':'')+'" aria-pressed="'+(i===cur)+'"><i style="background:'+KC[x.kind]+'"></i><span class="d">'+fmtD(x.date)+' '+x.time+' น.</span><b>'+x.mover+(x.towed?' ลาก '+x.towed:'')+'</b><em style="color:'+z[1]+'">'+z[0]+'</em></button>'}).join('');
+  el('mfHd').innerHTML='<div class="h1"><b>'+c.mover+(c.towed?' ลาก '+c.towed:'')+'</b><span class="tg" style="color:'+KC[c.kind]+'">'+MFT[c.kind]+'</span><span class="tg" style="color:'+r[1]+'">'+r[0]+'</span></div><div class="h2">'+E(mfGroup(c))+' จาก '+E(c.start||'-')+(c.dest?' ไป '+E(c.dest):'')+'</div>'
+    +'<div class="h3">'+(c.speed?'<span>ความเร็ว <b>'+E(c.speed)+'</b></span>':'')+(c.cab?'<span>ขับจาก <b>'+E(c.cab)+'</b></span>':'')+(m!=null?'<span>จากข้อความที่สั่ง Man-F ถึงข้อความสุดท้าย <b>'+dur(m)+'</b></span>':'<span>ในไลน์มีข้อความเดียว จึงไม่รู้ว่าใช้เวลาเท่าไร</span>')+'</div>';
+  el('mfDt').innerHTML=F.map(function(f,i){return '<button type="button" aria-label="ขั้นที่ '+(i+1)+'" data-mfs="'+i+'" title="'+f.m.t+' น." class="'+(f.m.mf?'mf':'')+(f.s==='fail'?' bad':'')+'"></button>'}).join('');msg();btn()}
+function msg(){var m=F[st].m;el('mfMs').innerHTML='<div class="mfck"><b>'+m.t+'</b><span>'+fmtD(m.d)+'</span></div><div class="tx"><span class="st">ขั้นที่ '+(st+1)+' จาก '+F.length+(m.mf?' <u>ใช้ Man-F</u>':'')+'</span>'+E(m.x.replace(/^\s*(?:เวลา\s*)?\d{1,2}[:.]\s?\d{2}\s*(?:น\s?\.?)?\s*/,'')).replace(/(MAN\s*-?\s*F(?:\s*Mode)?|Mode\s*Man-?F)/gi,'<mark>$1</mark>')+'</div>';
+  [].forEach.call(el('mfDt').children,function(b,i){b.classList.toggle('on',i===st);b.classList.toggle('done',i<st)})}
+function btn(){var b=el('mfPl');b.innerHTML='<svg viewBox="0 0 24 24"><path d="'+(play?'M7 5h3.5v14H7zM13.5 5H17v14h-3.5z':'M8 5.5v13l11-6.5z')+'" fill="currentColor"/></svg>'+(play?'หยุด':st===F.length-1&&t>1?'ดูอีกครั้ง':'เล่น');el('mfSp').textContent='ความเร็ว x'+spd}
+function go(i){st=Math.max(0,Math.min(F.length-1,i));t=0;msg();draw()}
+function start(){if(st===F.length-1&&t>=F[st].mv){st=0;t=0;msg()}play=true;last=0;btn();if(!raf)raf=requestAnimationFrame(tick)}
+function stop(){play=false;btn()}
+function tick(ts){raf=0;if(!play)return;var dt=last?Math.min(.06,(ts-last)/1e3):0;last=ts;if(vis&&!document.hidden){t+=dt*spd;if(RMO)t=Math.max(t,F[st].mv);var f=F[st];if(t>=f.mv+f.hold){if(st<F.length-1){st++;t=0;msg()}else{t=f.mv;draw();stop();return}}draw()}raf=requestAnimationFrame(tick)}
+box.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+  if(b.hasAttribute('data-mfc')){load(+b.getAttribute('data-mfc'));start();var o=el('mfCs').querySelector('.on');if(o&&el('mfCs').scrollWidth>el('mfCs').clientWidth+4)el('mfCs').scrollLeft=o.offsetLeft-20}
+  else if(b.hasAttribute('data-mfs')){stop();go(+b.getAttribute('data-mfs'));t=F[st].mv;draw();btn()}
+  else if(b.id==='mfPl'){play?stop():start()}else if(b.id==='mfPv'||b.id==='mfNx'){stop();go(st+(b.id==='mfNx'?1:-1));play=false;t=F[st].mv;draw();btn()}
+  else if(b.id==='mfSp'){spd=spd===1?2:spd===2?4:1;btn()}});
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-mfr]');if(!b)return;e.stopPropagation();load(+b.getAttribute('data-mfr'));try{v7go('mfS')}catch(x){box.scrollIntoView()}start()},true);
+if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting}).observe(box);
+window.pkMF={load:load,start:start,stop:stop,go:function(i,k){go(i);t=F[st].mv*(k==null?1:k);draw()},n:function(){return F.length},state:function(){return {cur:cur,st:st,play:play}}};
+setTimeout(function(){load(cur)},0)})();
 
 /* ================= PK Line Digital Twin 3D (Dashboard ฉบับเต็ม) ================= */
 (function(){
